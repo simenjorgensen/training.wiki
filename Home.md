@@ -100,9 +100,9 @@ For other types of sources there are other properties to define, but we will sti
 ***
 ## Namespaces
 
-In the configuration above we have given the datasets namespaces in the source config for easy referencing later. As we added the store-customer dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
+In the configuration above we have given the datasets namespaces in the source config for easy referencing later. As we added the ```store-customer``` dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
 
-You can read about more types of sources and how to use them in the source documentation
+You can read about more types of sources and how to use them in the source documentation.
 
 ***
 
