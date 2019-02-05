@@ -109,3 +109,13 @@ It is inside the transformation you, among others, can add, remove, copy propert
 Here we have the same system setup as before, but we have added some functions inside the transform. 
 The ```["copy","*"]``` copies everything from the dataset into the sink.\
 The second ```"add"``` creates a new column named ```Firstname``` which is constructed by using the function  concatenate (```"concat"```).
+
+msmfoisndifonsd
+sjdinjsiodng
+sipdjngisdngin
+sdigs
+dgsd\kajsksjd
+
+
+ksdnksnd
+
