@@ -95,14 +95,17 @@ It is inside the transformation you, among others, can add, remove, copy propert
       "default": [
         ["copy", "*"],
         ["add", "Type", "customer"],
-        ["remove", "Username"],
         ["add", "Fullname",
         	["concat","_S.FirstName"," ","_S.LastName"]],
         ["add","Firstname-lower",
         	["lower","_S.FirstName"]],
         ["add", "part-of-string",
-        	["substring",0,4,"_S.FirstName"]]
+        	["substring",0,4,"_S.FirstName"]],
+        ["remove", "Username"]
       ]
     }
   }
 ```
+Here we have the same system setup as before, but we have added some functions inside the transform. 
+The ```["copy","*"]``` copies everything from the dataset into the sink.
+The first ```["add",...``` creates a new column named ```Firstname``` which is constructed by using the function  concatenate (```["concat",...```).
