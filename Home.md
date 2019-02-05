@@ -1,18 +1,26 @@
-Welcome to Intro to Sesam! This is meant as a basic course and will guide you through what Sesam is, what we do and how it works.
+# SESAM Basic Course.
+***
+
+Welcome to Intro to Sesam! This is meant as a basic course and will guide you through what Sesam is, what we do and how it works. 
+
+Sesam is an Integration Platform that uses a unique Datahub approach for collection, connecting and sharing data. The platform is optimized for collecting or receiving data from source systems, transforming data and pushing or providing data to target systems.
+
 
 ***
-Point-to-point
+## Point-to-point
 
 Point-to-point integration is easy to understand and works well for businesses were there are just a few systems involved. As you can see in figure ?? the number of connections increase rapidly when adding systems. There are also the risk that applications might break when changes has been made in another application. More cons:
 
 the lack of reuse is significantly higher as solutions are adopted locally, not globally.​
 It only takes one legacy integration point to restrict applications from necessary upgrades, staying current becomes even more challenging.​
 customers are handcuffed at both ends when not enough abstraction is built into the integration layer.
-Enterprise Service Bus (ESB)
+
+
+## Enterprise Service Bus (ESB)
 
 ESB is designed to integrate applications that could not previously work together in flexible and easily changeable ways. Some advantages with ESB: Makes it easy to change or add components. Can provide failover support in case if a component or resource failure. The challenge in the ESB concept is there are no single accepted standard for features or behavior. It is not designed for frequent iterations.
 
-Data oriented Integration
+## Data oriented Integration
 
 Copies all the data in to the systems. It is data driven, so we can look past the systems. Get what we really want and focus on it. ​ Mass collaboration :​ A multitude of data sources connected, thus freeing them from being manually queried at individual level.​ Internally we translate everything to JSON. You can read more about this in our documentation.
 
@@ -20,6 +28,81 @@ Sesam collects raw data from source systems and stores it in datasets.
 
 A golden record is a single, well-defined version of all the data entities in an organizational ecosystem.
 
- Add a custom footer
 
+## Pipes, sources, datasets and sinks.
+Pipes is a key concept in Sesam. A pipe consists of a source, a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink. 
 
+Sources are configured to expose data as streams of entities from source systems such as REST APIs and SQL databases. We’ll revisit this later on.
+
+Let’s say you have an external source, for instance an SQL database. The data is piped into a dataset sink, which writes data into your dataset. This dataset consists of entities. Datasets also act as sources and are used as a source for to the transformation. 
+
+Transformations are described using the Data Transformation Language (DTL). It is here you transform your data from many datasets to construct new entities into new datasets. 
+
+For more on this see documentation. 
+
+## Pipes
+
+Pipes are the driving components of Sesam and their configuration defines sources, data transformation and sinks.
+Below is a basic sample pipe configuration:
+
+```json
+{
+  "_id": "test-pipe-person",
+  "type": "pipe",
+  "source": {
+    "type": "dataset",
+    "dataset": "crm-person"
+  },
+  "transform": {
+    "type": "dtl",
+    "rules": {
+      "default": [
+        ["copy", "*"]  //This copies the whole crm-person dataset into the sink
+      ]
+    }
+  }
+}
+```
+***
+
+## Transformation
+```json
+{
+  "_id": "test-pipe-person",
+  "type": "pipe",
+  "source": {
+    "type": "dataset",
+    "dataset": "crm-person"
+  },
+ "transform": {
+    "type": "dtl",
+    "rules": {
+      "default": [
+        ["copy", "_id"]
+      ]
+    } 
+}
+```
+Explanation:
+The ```dtl``` transform will receive source entities from the ```crm-person``` dataset. It will transform them and they’ll be written to the ```test-pipe-person``` dataset.
+There are one named rule specified in the DTL transform: ```default```. The default rule is mandatory and is the one that is applied to the entities in the person dataset.
+```["copy", "_id"]``` copies the ```_id``` property from the source entity to the target entity. If you want to copy all the properties from the source to the target you can write ```[“copy”,”*”]```.
+It is inside the transformation you, among others, can add, remove, copy properties. Let’s look at some examples.
+```json
+"transform": {
+    "type": "dtl",
+    "rules": {
+      "default": [
+        ["copy", "*"],
+        ["add", "Type", "customer"],
+        ["remove", "Username"],
+        ["add", "Fullname",
+        	["concat","_S.FirstName"," ","_S.LastName"]],
+        ["add","Firstname-lower",
+        	["lower","_S.FirstName"]],
+        ["add", "part-of-string",
+        	["substring",0,4,"_S.FirstName"]]
+      ]
+    }
+  }
+```
