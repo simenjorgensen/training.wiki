@@ -152,7 +152,7 @@ In this transform we first copy everything from the dataset into the target. To 
 
 ## apply-hops
 
-We also have another function called ```"apply-hops"```. This is a combined ```"apply"``` and ```"hops"``` function. You can read more about the ```"apply"``` function here.\
+We also have another function called ```"apply-hops"```. This is a combined ```"apply"``` and ```"hops"``` function. You can read more about the ```"apply"``` function here.
 
 ```json
 ["apply-hops", "order", {
