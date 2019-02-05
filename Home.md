@@ -83,10 +83,10 @@ Below is a basic sample pipe configuration:
     } 
 }
 ```
-Explanation:
-The ```dtl``` transform will receive source entities from the ```crm-person``` dataset. It will transform them and they’ll be written to the ```test-pipe-person``` dataset.
-There are one named rule specified in the DTL transform: ```default```. The default rule is mandatory and is the one that is applied to the entities in the person dataset.
-```["copy", "_id"]``` copies the ```_id``` property from the source entity to the target entity. If you want to copy all the properties from the source to the target you can write ```[“copy”,”*”]```.
+Explanation:\
+The ```dtl``` transform will receive source entities from the ```crm-person``` dataset. It will transform them and they’ll be written to the ```test-pipe-person``` dataset.\
+There are one named rule specified in the DTL transform: ```default```. The default rule is mandatory and is the one that is applied to the entities in the person dataset.\
+```["copy", "_id"]``` copies the ```_id``` property from the source entity to the target entity. If you want to copy all the properties from the source to the target you can write ```[“copy”,”*”]```.\
 It is inside the transformation you, among others, can add, remove, copy properties. Let’s look at some examples.
 ```json
 "transform": {
@@ -107,5 +107,5 @@ It is inside the transformation you, among others, can add, remove, copy propert
   }
 ```
 Here we have the same system setup as before, but we have added some functions inside the transform. 
-The ```["copy","*"]``` copies everything from the dataset into the sink.
-The first ```["add",...``` creates a new column named ```Firstname``` which is constructed by using the function  concatenate (```["concat",...```).
+The ```["copy","*"]``` copies everything from the dataset into the sink.\
+The second ```"add"``` creates a new column named ```Firstname``` which is constructed by using the function  concatenate (```"concat"```).
