@@ -44,7 +44,6 @@ For more on this see documentation.
 
 Pipes are the driving components of Sesam and their configuration defines sources, data transformation and sinks.
 Below is a basic sample pipe configuration:
-
 ```json
 {
   "_id": "test-pipe-person",
@@ -57,12 +56,54 @@ Below is a basic sample pipe configuration:
     "type": "dtl",
     "rules": {
       "default": [
-        ["copy", "*"]  //This copies the whole crm-person dataset into the sink
+        ["copy", "*"]
       ]
     }
   }
 }
 ```
+The first bracket in this code defines the pipe and it’s source. The ```“_id”``` property sets the name of the pipe and must be unique within a Sesam service instance. The ```“type”``` property is always set to ```“pipe”```. Note that the DTL is case sensitive.
+
+ 
+Systems
+
+Systems in the Sesam environment are the external endpoints from which Sesam can receive or send data. This is both source systems that provide the data input and the external systems that receive the processed data.
+
+Sources
+
+Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others. Small numbers of entities can also be embedded directly in the configuration of the source in Sesam. There is also the option to set a conditional source that will access specific sources for different environments (i.e. development, staging and production) through environment variables..
+
+Source definitions are made in the pipe config upon creating a new pipe. In the sample pipe configuration above we can see that the ```“sources”``` property defines the type of source. When working with dataset sources you also specify the name of the dataset. In the sample above we set the dataset reference to ```“crm-person”```.
+
+We can access multiple source datasets through the use of ```“union_datasets”``` as seen below.
+```json
+{
+    "type": "union_datasets",
+    "datasets": ["id-of-dataset1", "id-of-dataset2"],
+}
+```
+If we want to join multiple datasets together through entities with identical values can use the “merge” type. This will give us entities with data from all the datasets. This way you can for example combine a customer dataset with an order dataset through the customer_id and work with entities that contain both the customer info and that customer’s orders as seen below.
+```json
+  "source": {
+	"type": "merge",
+	"datasets": ["store-customer c", "store-orders o"],
+	"equality": [
+  	["eq", "c.id", "o.customer_id"]
+	],
+	"identity": "first",
+	"version": 2
+  }
+```
+The “identity” property specifies the ID of the resulting entity. Set to “first” it will use a single ID value from one dataset. This ID will be copied from the first dataset that contains one, in the order that the datasets are listed in the ```“source”``` property. Set to ```“composite”``` it will instead make a custom id composed of all the different IDs in the datasets.
+
+For other types of sources there are other properties to define, but we will stick to dataset sources in this guide.
+
+## Namespaces
+
+In the configuration above we have given the datasets namespaces in the source config for easy referencing later. As we added the store-customer dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
+
+You can read about more types of sources and how to use them in the source documentation
+
 ***
 
 ## Transformation
@@ -110,14 +151,14 @@ It is inside the transformation you, among others, can add, remove, copy propert
 ```
 Here we have the same system setup as before, but we have added some functions inside the transform. 
 The ```["copy","*"]``` copies everything from the dataset into the sink.\
-The first ```"add"``` creates a new column named ```Type``` that has the value ```customer```.\
-The second ```"add"``` creates a new column named ```Firstname``` which is constructed by using the function  concatenate (```"concat"```).\
+The first ```"add"``` creates a new property named ```Type``` that has the value ```customer```.\
+The second ```"add"``` creates a new property named ```Firstname``` which is constructed by using the function  concatenate (```"concat"```).\
 The third ```"add"``` uses the function ```"lower"``` to make all characters lower case.\
 The fourth ```"add"``` uses the function ```"substring"``` to make a substring of the ```"FirstName"```.\
 The fifth ```"add"``` uses the function ```"concat"``` to combine the lower cased first name with the last name.\
-The ```"remove"``` function removes the selected column. 
+The ```"remove"``` function removes the selected property. 
 
-Notice the ```"_S.[Column1]"``` and ```"_T.[Column2]"```. The ```_S.``` and ```_T.``` are called variables. There are five built-in variables in the Data Transformation Language. These are ```_S```, ```_T```, ```_P```, ```_B``` and ```_```. They refer to the source entity, the target entity, the parent context, bound endpoint variables and the current value respectively. 
+Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S.``` and ```_T.``` are called variables. There are five built-in variables in the Data Transformation Language. These are ```_S```, ```_T```, ```_P```, ```_B``` and ```_```. They refer to the source entity, the target entity, the parent context, bound endpoint variables and the current value respectively. 
 
 ***
 
@@ -148,7 +189,7 @@ The ```"hops"```function is the same as a left join. The ```"hops"``` function r
     }
   }​
 ```
-In this transform we first copy everything from the dataset into the target. To do a ```"hops"``` you first add a now column to the dataset. Then, in that ```"add"``` you call on the ```"hops"``` function. 
+In this transform we first copy everything from the dataset into the target. To do a ```"hops"``` you first add a now property to the dataset. Then, in that ```"add"``` you call on the ```"hops"``` function. 
 
 ## apply-hops
 
