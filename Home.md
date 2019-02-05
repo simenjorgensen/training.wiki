@@ -15,11 +15,12 @@ the lack of reuse is significantly higher as solutions are adopted locally, not 
 It only takes one legacy integration point to restrict applications from necessary upgrades, staying current becomes even more challenging.​
 customers are handcuffed at both ends when not enough abstraction is built into the integration layer.
 
-
+***
 ## Enterprise Service Bus (ESB)
 
-ESB is designed to integrate applications that could not previously work together in flexible and easily changeable ways. Some advantages with ESB: Makes it easy to change or add components. Can provide failover support in case if a component or resource failure. The challenge in the ESB concept is there are no single accepted standard for features or behavior. It is not designed for frequent iterations.
+ESB is designed to integrate applications that could not previously work together in flexible and easily changeable ways. Some advantages with ESB: Makes it easy to change or add components. Can provide failover support in case if a component or resource failure. The challenge in the ESB concept is there are no single accepted standard for features or behaviour. It is not designed for frequent iterations.
 
+***
 ## Data oriented Integration
 
 Copies all the data in to the systems. It is data driven, so we can look past the systems. Get what we really want and focus on it. ​ Mass collaboration :​ A multitude of data sources connected, thus freeing them from being manually queried at individual level.​ Internally we translate everything to JSON. You can read more about this in our documentation.
@@ -28,7 +29,7 @@ Sesam collects raw data from source systems and stores it in datasets.
 
 A golden record is a single, well-defined version of all the data entities in an organizational ecosystem.
 
-
+***
 ## Pipes, sources, datasets and sinks.
 Pipes is a key concept in Sesam. A pipe consists of a source, a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink. 
 
@@ -40,6 +41,7 @@ Transformations are described using the Data Transformation Language (DTL). It i
 
 For more on this see documentation. 
 
+***
 ## Pipes
 
 Pipes are the driving components of Sesam and their configuration defines sources, data transformation and sinks.
@@ -64,12 +66,9 @@ Below is a basic sample pipe configuration:
 ```
 The first bracket in this code defines the pipe and it’s source. The ```“_id”``` property sets the name of the pipe and must be unique within a Sesam service instance. The ```“type”``` property is always set to ```“pipe”```. Note that the DTL is case sensitive.
 
- 
-Systems
 
-Systems in the Sesam environment are the external endpoints from which Sesam can receive or send data. This is both source systems that provide the data input and the external systems that receive the processed data.
-
-Sources
+***
+## Sources
 
 Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others. Small numbers of entities can also be embedded directly in the configuration of the source in Sesam. There is also the option to set a conditional source that will access specific sources for different environments (i.e. development, staging and production) through environment variables..
 
@@ -82,7 +81,7 @@ We can access multiple source datasets through the use of ```“union_datasets�
     "datasets": ["id-of-dataset1", "id-of-dataset2"],
 }
 ```
-If we want to join multiple datasets together through entities with identical values can use the “merge” type. This will give us entities with data from all the datasets. This way you can for example combine a customer dataset with an order dataset through the customer_id and work with entities that contain both the customer info and that customer’s orders as seen below.
+If we want to join multiple datasets together through entities with identical values can use the ```“merge”``` type. This will give us entities with data from all the datasets. This way you can for example combine a customer dataset with an order dataset through the ```"customer_id"``` and work with entities that contain both the customer info and that customer’s orders as seen below.
 ```json
   "source": {
 	"type": "merge",
@@ -94,10 +93,11 @@ If we want to join multiple datasets together through entities with identical va
 	"version": 2
   }
 ```
-The “identity” property specifies the ID of the resulting entity. Set to “first” it will use a single ID value from one dataset. This ID will be copied from the first dataset that contains one, in the order that the datasets are listed in the ```“source”``` property. Set to ```“composite”``` it will instead make a custom id composed of all the different IDs in the datasets.
+The ```“identity”``` property specifies the ID of the resulting entity. Set to ```“first”``` it will use a single ID value from one dataset. This ID will be copied from the first dataset that contains one, in the order that the datasets are listed in the ```“source”``` property. Set to ```“composite”``` it will instead make a custom id composed of all the different IDs in the datasets.
 
 For other types of sources there are other properties to define, but we will stick to dataset sources in this guide.
 
+***
 ## Namespaces
 
 In the configuration above we have given the datasets namespaces in the source config for easy referencing later. As we added the store-customer dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
@@ -204,5 +204,6 @@ We also have another function called ```"apply-hops"```. This is a combined ```"
 This will retrieve orders from the hops expression and then transform them using the order transformation rule. The output is the transformed order entities.
 
 ***
-
+## Dependency Tracking
+Read about it here.
 
