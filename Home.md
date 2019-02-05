@@ -121,13 +121,13 @@ Notice the ```"_S.[Column1]"``` and ```"_T.[Column2]"```. The ```_S.``` and ```_
 
 ***
 
-## Merge
+## merge
 In this next section we will go through how you can merge (join) datasets and the different types of merging in DTL.\
 So, why merge?\
 Merging gives us an aggregated representation of an object​​. It also gives us the possibility to define a "golden record"​​. Further it gives an option to find reusable properties for an object​​ and grouping of data by concept, without using a canonical data model​.\
 
 
-### Hops
+### hops
 
 The ```"hops"```function is the same as a left join. The ```"hops"``` function returns all records from the left dataset (A), and the matched records from the right dataset (B). 
 ```json
@@ -149,4 +149,19 @@ The ```"hops"```function is the same as a left join. The ```"hops"``` function r
   }​
 ```
 In this transform we first copy everything from the dataset into the target. To do a ```"hops"``` you first add a now column to the dataset. Then, in that ```"add"``` you call on the ```"hops"``` function. 
+
+## apply-hops
+
+We also have another function called ```"apply-hops"```. This is a combined ```"apply"``` and ```"hops"``` function. You can read more about the ```"apply"``` function here.\
+
+```json
+["apply-hops", "order", {
+"datasets": ["orders o"],
+"where": ["eq", "_S._id", "o.cust_id"]
+}]
+```
+This will retrieve orders from the hops expression and then transform them using the order transformation rule. The output is the transformed order entities.
+
+***
+
 
