@@ -240,19 +240,20 @@ In this transform we first copy everything from the dataset into the target. To 
 We also have another function called ```"apply-hops"```. This is a combined ```"apply"``` and ```"hops"``` function. You can read more about the ```"apply"``` function [here](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations).
 
 ```json
- "rules": {
-      "default": [
+"rules": {
+    "default": [
         ["copy", "*"],
         ["merge",
-        ["apply-hops", "order", {
-        "datasets": ["orders o"],
-        "where": ["eq", "_S._id", "o.cust_id"]
-        }]
+            ["apply-hops", "order", {
+            "datasets": ["orders o"],
+            "where": ["eq", "_S._id", "o.cust_id"]
+            }
+            ]
         ]
       ],
-       "order": [
-       ["add","ID","_S._id"]
-        ]
+      "order": [
+          ["add","ID","_S._id"]
+      ]
 }
 ```
 This will retrieve orders from the hops expression and then transform them using the order transformation rule. The output is the transformed order entities.
