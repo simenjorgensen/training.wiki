@@ -1,8 +1,20 @@
 # SESAM Basic Course.
 ***
 ## Table of contents
-#### 1
-#### 2
+#### [Point-to-point integration]
+#### [Enterprise Service Bus]
+#### [Data Oriented Integration]
+#### [Introduction]
+#### [Pipes]
+#### [Sources]
+#### [Namespaces]
+#### [Transformation]
+#### [Merge]
+#### [Hops]
+#### [Apply-hops]
+#### [Sinks]
+#### [Dependency Tracking]
+
 ***
 
 Welcome to Intro to Sesam! This is meant as a basic course and will guide you through what Sesam is, what we do and how it works. 
@@ -11,7 +23,7 @@ Sesam is an Integration Platform that uses a unique Datahub approach for collect
 
 
 ***
-## Point-to-point
+## Point-to-point integration
 
 Point-to-point integration is easy to understand and works well for businesses were there are just a few systems involved. As you can see in figure 1 the number of connections increase rapidly when adding systems. There are also the risk that applications might break when changes has been made in another application.
 
@@ -24,7 +36,7 @@ customers are handcuffed at both ends when not enough abstraction is built into 
 ESB is designed to integrate applications that could not previously work together in flexible and easily changeable ways. Some advantages with ESB: Makes it easy to change or add components. Can provide failover support in case if a component or resource failure. The challenge in the ESB concept is there are no single accepted standard for features or behaviour. It is not designed for frequent iterations.
 
 ***
-## Data oriented Integration
+## Data Oriented Integration
 
 Copies all the data in to the systems. It is data driven, so we can look past the systems. Get what we really want and focus on it. ​ Mass collaboration :​ A multitude of data sources connected, thus freeing them from being manually queried at individual level.​ Internally we translate everything to JSON. You can read more about this in our documentation.
 
@@ -33,7 +45,7 @@ Sesam collects raw data from source systems and stores it in datasets.
 A golden record is a single, well-defined version of all the data entities in an organizational ecosystem.
 
 ***
-## Pipes, sources, datasets and sinks.
+## Introduction
 Pipes is a key concept in Sesam. A pipe consists of a source, a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink. 
 
 Sources are configured to expose data as streams of entities from source systems such as REST APIs and SQL databases. We’ll revisit this later on.
@@ -42,7 +54,7 @@ Let’s say you have an external source, for instance an SQL database. The data 
 
 Transformations are described using the Data Transformation Language (DTL). It is here you transform your data from many datasets to construct new entities into new datasets. 
 
-For more on this see documentation. 
+For more on this see [documentation](https://docs.sesam.io/concepts.html#introduction). 
 
 ***
 ## Pipes
@@ -194,7 +206,7 @@ The ```"hops"```function is the same as a left join. The ```"hops"``` function r
 ```
 In this transform we first copy everything from the dataset into the target. To do a ```"hops"``` you first add a now property to the dataset. Then, in that ```"add"``` you call on the ```"hops"``` function. 
 
-## Apply-hops
+### Apply-hops
 
 We also have another function called ```"apply-hops"```. This is a combined ```"apply"``` and ```"hops"``` function. You can read more about the ```"apply"``` function here.
 
@@ -207,7 +219,7 @@ We also have another function called ```"apply-hops"```. This is a combined ```"
 This will retrieve orders from the hops expression and then transform them using the order transformation rule. The output is the transformed order entities.
 
 ***
-## Sink
+## Sinks
 Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.
 
 Sinks can support batching by implementing specific methods and accumulating entities in a buffer before writing the batch. The size of each batch can be specified using the batch_size property on the pipe. See the section on batching for more information. We also recommend that you read about the [sinks](https://docs.sesam.io/configuration.html#sinks) in the documentation.
