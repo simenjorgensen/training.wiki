@@ -15,6 +15,7 @@
 #### [Apply-hops](https://github.com/simenjorgensen/training/wiki#apply-hops-1)
 #### [Sinks](https://github.com/simenjorgensen/training/wiki#sinks-1)
 #### [Dependency Tracking](https://github.com/simenjorgensen/training/wiki#dependency-tracking-1)
+#### [More Examples](https://github.com/simenjorgensen/training/wiki#more-examples)
 
 ***
 
@@ -349,7 +350,7 @@ In this example we want to create a SQL dataset containing data from the ```"crm
 ## Dependency Tracking
 Read about it here.
 
-## Some more examples:
+## More examples:
 Merge, apply-hops, case, add, integer, concat, substring
 
 ```json
