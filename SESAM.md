@@ -139,7 +139,8 @@ There are multiple comparison statements available. These return a boolean based
 - ```[“gt”]``` - greater than
 - ```[“gte”]``` - greater than or equal
 - ```[“lt”]``` - less than
-More comparisons are listed found in the [documentation](https://docs.sesam.io/DTLReferenceGuide.html#comparisons).
+
+More comparisons are liste in the [documentation](https://docs.sesam.io/DTLReferenceGuide.html#comparisons).
 
 
 ***
