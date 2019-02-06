@@ -351,7 +351,8 @@ In this example we want to create a SQL dataset containing data from the ```"crm
 Read about it here.
 
 ## More examples:
-Merge, apply-hops, case, add, integer, concat, substring
+
+#### Merge, apply-hops, case, add, integer, concat, substring
 
 ```json
 {
@@ -398,3 +399,41 @@ Merge, apply-hops, case, add, integer, concat, substring
 In this example we want to take all the properties from the dataset ```”firebase-person”``` and just add the ```"Personalnummer”``` from ```"crm-person crm"```. This is done by using the [```"apply-hops”```](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations) function. 
 
 We then want to create a ```"Birthday”``` property which we use in the [```"case”```](https://docs.sesam.io/DTLReferenceGuide.html#if-then-else) function to create age groups. (As you can see we’re just adding the string “19” to the substring from the ```"SocialSecurity”```. This works here because none of the entities in this test set is born after 2000.)
+
+
+#### filter
+
+In the next example we want to filter the data on people that are in the age group 61-80 years old. We start by selecting data from our new dataset ```"simen-person-age”``` and create a new pipe. 
+You can read more about filters and other values / collections [here](https://docs.sesam.io/DTLReferenceGuide.html#values-collections)
+```json
+{
+  "_id": "simen-age-person",
+  "type": "pipe",
+  "source": {
+    "type": "dataset",
+    "dataset": "simen-person-age"
+  },
+  "transform": {
+    "type": "dtl",
+    "rules": {
+      "default": [
+        ["copy",
+          ["list", "_S.GivenName", "_S.Surname", "_S.StreetAddress", "_S.ZipCode", "_S.EmailAddress", "_S.Birthday", "_S.age-group"]
+        ],
+        ["add", "FirstName", "_S.GivenName"],
+        ["add", "LastName", "_S.Surname"],
+        ["add", "Gender", "_S.Gender"],
+        ["add", "Address", "_S.StreetAddress"],
+        ["add", "ZipCode", "_S.ZipCode"],
+        ["add", "Email", "_S.EmailAddress"],
+        ["add", "Birthday", "_S.Birthday"],
+        ["add", "age-group", "_S.age-group"],
+        ["filter",
+          ["eq", "_S.age-group", "61-80 years old"]
+        ]
+      ]
+    }
+  }
+}
+```
+
