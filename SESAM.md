@@ -187,13 +187,13 @@ It is inside the transformation you, among others, can add, remove, copy propert
   }
 ```
 Here we have the same system setup as before, but we have added some functions inside the transform. 
-The ```["copy","*"]``` copies everything from the dataset into the sink.\
-The first ```"add"``` creates a new property named ```Type``` that has the value ```customer```.\
-The second ```"add"``` creates a new property named ```Firstname``` which is constructed by using the function  concatenate (```"concat"```).\
-The third ```"add"``` uses the function ```"lower"``` to make all characters lower case.\
-The fourth ```"add"``` uses the function ```"substring"``` to make a substring of the ```"FirstName"```.\
-The fifth ```"add"``` uses the function ```"concat"``` to combine the lower cased first name with the last name.\
-The ```"remove"``` function removes the selected property. 
+- The ```["copy","*"]``` copies everything from the dataset into the sink.
+- The first ```"add"``` creates a new property named ```Type``` that has the value ```customer```.
+- The second ```"add"``` creates a new property named ```Firstname``` which is constructed by using the function  concatenate (```"concat"```).
+- The third ```"add"``` uses the function ```"lower"``` to make all characters lower case.
+- The fourth ```"add"``` uses the function ```"substring"``` to make a substring of the ```"FirstName"```.
+- The fifth ```"add"``` uses the function ```"concat"``` to combine the lower cased first name with the last name.
+- The ```"remove"``` function removes the selected property. 
 
 Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables. There are five built-in variables in the Data Transformation Language. These are ```_S```, ```_T```, ```_P```, ```_B``` and ```_```. They refer to the source entity, the target entity, the parent context, bound endpoint variables and the current value respectively. 
 ***
