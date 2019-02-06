@@ -9,7 +9,10 @@ Scope : Get data from a source system – through a pipe – in to a dataset in 
 
 (ii). Run pipe and look at dataset.​
 
-​***
+​
+***
+
+
 ## Lesson 2
 
 Scope : Merge multiple datasets.​
