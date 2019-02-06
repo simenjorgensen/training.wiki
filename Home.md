@@ -5,6 +5,7 @@
 #### [Enterprise Service Bus](https://github.com/simenjorgensen/training/wiki#enterprise-service-bus-esb)
 #### [Data Oriented Integration](https://github.com/simenjorgensen/training/wiki#data-oriented-integration-1)
 #### [Introduction](https://github.com/simenjorgensen/training/wiki#introduction-1)
+#### [Systems]
 #### [Pipes](https://github.com/simenjorgensen/training/wiki#pipes-1)
 #### [Sources](https://github.com/simenjorgensen/training/wiki#sources-1)
 #### [Namespaces](https://github.com/simenjorgensen/training/wiki#namespaces-1)
@@ -55,7 +56,11 @@ Let’s say you have an external source, for instance an SQL database. The data 
 Transformations are described using the Data Transformation Language (DTL). It is here you transform your data from many datasets to construct new entities into new datasets. 
 
 For more on this see [documentation](https://docs.sesam.io/concepts.html#introduction). 
+***
+## Systems
+A system is any database or API that could be used as a source of data Sesam or as the target of entities coming out of Sesam. The system components provide a way to represent the actual systems being connected, or integrated.
 
+The system component has a couple of uses. Firstly it can be used to introspect the underlying system and provide back lists of possible ‘source’ or ‘sink’ targets.
 ***
 ## Pipes
 
