@@ -349,4 +349,52 @@ In this example we want to create a SQL dataset containing data from the ```"crm
 ## Dependency Tracking
 Read about it here.
 
+## Some more examples:
+Merge, apply-hops, case, add, integer, concat, substring
 
+```json
+{
+  "_id": "simen-person-age",
+  "type": "pipe",
+  "source": {
+    "type": "dataset",
+    "dataset": "firebase-person"
+  },
+  "transform": {
+    "type": "dtl",
+    "rules": {
+      "default": [
+        ["copy", "*"],
+        ["merge",
+          ["apply-hops", "foobar", {
+            "datasets": ["crm-person crm"],
+            "where": ["eq", "_S.EmailAddress", "crm.EmailAddress"]
+          }]
+        ]
+      ],
+      "foobar": [
+        ["add", "SocialSecurity", "_S.Personalnummer"],
+        ["add", "Birthday",
+          ["integer",
+            ["concat", "19",
+              ["substring", 4, 6, "_T.SocialSecurity"]
+            ]
+          ]
+        ],
+        ["add", "age-group",
+          ["case",
+            ["gte", "_T.Birthday", 2000], "0-18 years old",
+            ["gte", "_T.Birthday", 1979], "19-40 years old",
+            ["gte", "_T.Birthday", 1959], "41-60 years old",
+            ["gte", "_T.Birthday", 1939], "61-80 years old",
+            ["gte", "_T.Birthday", 1919], "81-100 years old", "over 100"]
+        ]
+      ]
+    }
+  }
+}
+```
+In this example we want to take all the properties from the dataset ```”firebase-person”``` and just add the ```"Personalnummer”``` from ```"crm-person crm"```. This is done by using the [```"apply-hops”```](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations) function. 
+
+
+https://docs.sesam.io/DTLReferenceGuide.html#if-then-else
