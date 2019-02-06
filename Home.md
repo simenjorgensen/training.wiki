@@ -7,22 +7,23 @@ Sesam is an Integration Platform that uses a unique Datahub approach for collect
 
 ***
 ## Table of contents
-#### [Point-to-point integration](https://github.com/simenjorgensen/training/wiki#point-to-point-integration-1)
-#### [Enterprise Service Bus](https://github.com/simenjorgensen/training/wiki#enterprise-service-bus-esb)
-#### [Data Oriented Integration](https://github.com/simenjorgensen/training/wiki#data-oriented-integration-1)
-#### [Introduction](https://github.com/simenjorgensen/training/wiki#introduction-1)
-#### [Systems](https://github.com/simenjorgensen/training/wiki#systems-1)
-#### [Pipes](https://github.com/simenjorgensen/training/wiki#pipes-1)
-#### [Sources](https://github.com/simenjorgensen/training/wiki#sources-1)
-#### [Namespaces](https://github.com/simenjorgensen/training/wiki#namespaces-1)
-#### [Transformation](https://github.com/simenjorgensen/training/wiki#transformation-1)
-#### [Merge](https://github.com/simenjorgensen/training/wiki#merge-1)
-#### [Hops](https://github.com/simenjorgensen/training/wiki#hops-1)
-#### [Apply-hops](https://github.com/simenjorgensen/training/wiki#apply-hops-1)
-#### [Sinks](https://github.com/simenjorgensen/training/wiki#sinks-1)
-#### [Dependency Tracking](https://github.com/simenjorgensen/training/wiki#dependency-tracking-1)
-#### [More Examples](https://github.com/simenjorgensen/training/wiki#more-examples-1)
-#### [Notifications](https://github.com/simenjorgensen/training/wiki#notifications-1)
+###### [Point-to-point integration](https://github.com/simenjorgensen/training/wiki#point-to-point-integration-1)
+###### [Enterprise Service Bus](https://github.com/simenjorgensen/training/wiki#enterprise-service-bus-esb)
+###### [Data Oriented Integration](https://github.com/simenjorgensen/training/wiki#data-oriented-integration-1)
+###### [Introduction](https://github.com/simenjorgensen/training/wiki#introduction-1)
+###### [Systems](https://github.com/simenjorgensen/training/wiki#systems-1)
+###### [Pipes](https://github.com/simenjorgensen/training/wiki#pipes-1)
+###### [Sources](https://github.com/simenjorgensen/training/wiki#sources-1)
+###### [Namespaces](https://github.com/simenjorgensen/training/wiki#namespaces-1)
+###### [Comparisons](https://github.com/simenjorgensen/training/wiki#comparisons-1)
+###### [Transformation](https://github.com/simenjorgensen/training/wiki#transformation-1)
+###### [Merge](https://github.com/simenjorgensen/training/wiki#merge-1)
+###### [Hops](https://github.com/simenjorgensen/training/wiki#hops-1)
+###### [Apply-hops](https://github.com/simenjorgensen/training/wiki#apply-hops-1)
+###### [Sinks](https://github.com/simenjorgensen/training/wiki#sinks-1)
+###### [Dependency Tracking](https://github.com/simenjorgensen/training/wiki#dependency-tracking-1)
+###### [More Examples](https://github.com/simenjorgensen/training/wiki#more-examples-1)
+###### [Notifications](https://github.com/simenjorgensen/training/wiki#notifications-1)
 
 
 
@@ -129,7 +130,17 @@ In the configuration above we have given the datasets namespaces in the source c
 You can read about more types of sources and how to use them in the source documentation.
 
 ***
+## Comparisons
+There are multiple comparison statements available. These return a boolean based on the parameters of the statement. ```[“eq”, “_S.title”, “consultant”]``` will return ```“true”``` if the title property of the source dataset has the value “consultant”.
+- ```[“eq”]``` - equal to
+- ```[“neq”]``` - not equal to
+- ```[“gt”]``` - greater than
+- ```[“gte”]``` - greater than or equal
+- ```[“lt”]``` - less than
+More comparisons are listed found in the [documentation](https://docs.sesam.io/DTLReferenceGuide.html#comparisons).
 
+
+***
 ## Transformation
 ```json
 {
