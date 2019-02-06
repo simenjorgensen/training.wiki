@@ -396,5 +396,4 @@ Merge, apply-hops, case, add, integer, concat, substring
 ```
 In this example we want to take all the properties from the dataset ```”firebase-person”``` and just add the ```"Personalnummer”``` from ```"crm-person crm"```. This is done by using the [```"apply-hops”```](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations) function. 
 
-
-https://docs.sesam.io/DTLReferenceGuide.html#if-then-else
+We then want to create a ```"Birthday”``` property which we use in the [```"case”```](https://docs.sesam.io/DTLReferenceGuide.html#if-then-else) function to create age groups. (As you can see we’re just adding the string “19” to the substring from the ```"SocialSecurity”```. This works here because none of the entities in this test set is born after 2000.)
