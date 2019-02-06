@@ -207,7 +207,7 @@ This will retrieve orders from the hops expression and then transform them using
 ## Sink
 Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.
 
-Sinks can support batching by implementing specific methods and accumulating entities in a buffer before writing the batch. The size of each batch can be specified using the batch_size property on the pipe. See the section on batching for more information. We also recommend that you read about the [SQL sink](https://docs.sesam.io/configuration.html#the-sql-sink) in the documentation.
+Sinks can support batching by implementing specific methods and accumulating entities in a buffer before writing the batch. The size of each batch can be specified using the batch_size property on the pipe. See the section on batching for more information. We also recommend that you read about the [sinks](https://docs.sesam.io/configuration.html#sinks) in the documentation.
 
 Example configuration\
 The outermost object would be your pipe configuration, which is omitted here for brevity:
