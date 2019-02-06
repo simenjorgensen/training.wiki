@@ -1,5 +1,11 @@
 # SESAM Basic Course.
 ***
+
+Welcome to Intro to Sesam! This is meant as a basic course and will guide you through what Sesam is, what we do and how it works. 
+
+Sesam is an Integration Platform that uses a unique Datahub approach for collection, connecting and sharing data. The platform is optimized for collecting or receiving data from source systems, transforming data and pushing or providing data to target systems.
+
+***
 ## Table of contents
 #### [Point-to-point integration](https://github.com/simenjorgensen/training/wiki#point-to-point-integration-1)
 #### [Enterprise Service Bus](https://github.com/simenjorgensen/training/wiki#enterprise-service-bus-esb)
@@ -18,11 +24,6 @@
 #### [More Examples](https://github.com/simenjorgensen/training/wiki#more-examples-1)
 #### [Notifications](https://github.com/simenjorgensen/training/wiki#notifications-1)
 
-***
-
-Welcome to Intro to Sesam! This is meant as a basic course and will guide you through what Sesam is, what we do and how it works. 
-
-Sesam is an Integration Platform that uses a unique Datahub approach for collection, connecting and sharing data. The platform is optimized for collecting or receiving data from source systems, transforming data and pushing or providing data to target systems.
 
 
 ***
