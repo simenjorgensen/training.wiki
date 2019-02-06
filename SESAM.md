@@ -7,7 +7,7 @@ Sesam is an Integration Platform that uses a unique Datahub approach for collect
 
 ***
 ## Table of contents
-[Point-to-point integration](https://github.com/simenjorgensen/training/wiki#point-to-point-integration)\
+[Point-to-point integration](https://github.com/simenjorgensen/training/wiki/SESAM#point-to-point-integration)\
 [Enterprise Service Bus](https://github.com/simenjorgensen/training/wiki#enterprise-service-bus-esb)\
 [Data Oriented Integration](https://github.com/simenjorgensen/training/wiki#data-oriented-integration)\
 [Introduction](https://github.com/simenjorgensen/training/wiki#introduction)\
