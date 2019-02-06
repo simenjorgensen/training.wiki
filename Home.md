@@ -1,5 +1,9 @@
 # SESAM Basic Course.
 ***
+## Table of contents
+#### 1
+#### 2
+***
 
 Welcome to Intro to Sesam! This is meant as a basic course and will guide you through what Sesam is, what we do and how it works. 
 
@@ -9,10 +13,9 @@ Sesam is an Integration Platform that uses a unique Datahub approach for collect
 ***
 ## Point-to-point
 
-Point-to-point integration is easy to understand and works well for businesses were there are just a few systems involved. As you can see in figure ?? the number of connections increase rapidly when adding systems. There are also the risk that applications might break when changes has been made in another application. More cons:
+Point-to-point integration is easy to understand and works well for businesses were there are just a few systems involved. As you can see in figure ?? the number of connections increase rapidly when adding systems. There are also the risk that applications might break when changes has been made in another application.
 
-the lack of reuse is significantly higher as solutions are adopted locally, not globally.​
-It only takes one legacy integration point to restrict applications from necessary upgrades, staying current becomes even more challenging.​
+More cons on this integration method is the lack of reuse is significantly higher as solutions are adopted locally, not globally.​ It only takes one legacy integration point to restrict applications from necessary upgrades, staying current becomes even more challenging.​
 customers are handcuffed at both ends when not enough abstraction is built into the integration layer.
 
 ***
