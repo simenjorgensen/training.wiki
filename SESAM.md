@@ -8,22 +8,22 @@ Sesam is an Integration Platform that uses a unique Datahub approach for collect
 ***
 ## Table of contents
 [Point-to-point integration](https://github.com/simenjorgensen/training/wiki/SESAM#point-to-point-integration)\
-[Enterprise Service Bus](https://github.com/simenjorgensen/training/wiki#enterprise-service-bus-esb)\
-[Data Oriented Integration](https://github.com/simenjorgensen/training/wiki#data-oriented-integration)\
-[Introduction](https://github.com/simenjorgensen/training/wiki#introduction)\
-[Systems](https://github.com/simenjorgensen/training/wiki#systems)\
-[Pipes](https://github.com/simenjorgensen/training/wiki#pipes)\
-[Sources](https://github.com/simenjorgensen/training/wiki#sources)\
-[Namespaces](https://github.com/simenjorgensen/training/wiki#namespaces)\
-[Comparisons](https://github.com/simenjorgensen/training/wiki#comparisons)\
-[Transformation](https://github.com/simenjorgensen/training/wiki#transformation)\
-[Merge](https://github.com/simenjorgensen/training/wiki#merge)\
-[Hops](https://github.com/simenjorgensen/training/wiki#hops)\
-[Apply-hops](https://github.com/simenjorgensen/training/wiki#apply-hops)\
-[Sinks](https://github.com/simenjorgensen/training/wiki#sinks)\
-[Dependency Tracking](https://github.com/simenjorgensen/training/wiki#dependency-tracking)\
-[More Examples](https://github.com/simenjorgensen/training/wiki#more-examples)\
-[Notifications](https://github.com/simenjorgensen/training/wiki#notifications)
+[Enterprise Service Bus](https://github.com/simenjorgensen/training/wiki/SESAM#enterprise-service-bus-esb)\
+[Data Oriented Integration](https://github.com/simenjorgensen/training/wiki/SESAM#data-oriented-integration)\
+[Introduction](https://github.com/simenjorgensen/training/wiki/SESAM#introduction)\
+[Systems](https://github.com/simenjorgensen/training/wiki/SESAM#systems)\
+[Pipes](https://github.com/simenjorgensen/training/wiki/SESAM#pipes)\
+[Sources](https://github.com/simenjorgensen/training/wiki/SESAM#sources)\
+[Namespaces](https://github.com/simenjorgensen/training/wiki/SESAM#namespaces)\
+[Comparisons](https://github.com/simenjorgensen/training/wiki/SESAM#comparisons)\
+[Transformation](https://github.com/simenjorgensen/training/wiki/SESAM#transformation)\
+[Merge](https://github.com/simenjorgensen/training/wiki/SESAM#merge)\
+[Hops](https://github.com/simenjorgensen/training/wiki/SESAM#hops)\
+[Apply-hops](https://github.com/simenjorgensen/training/wiki/SESAM#apply-hops)\
+[Sinks](https://github.com/simenjorgensen/training/wiki/SESAM#sinks)\
+[Dependency Tracking](https://github.com/simenjorgensen/training/wiki/SESAM#dependency-tracking)\
+[More Examples](https://github.com/simenjorgensen/training/wiki/SESAM#more-examples)\
+[Notifications](https://github.com/simenjorgensen/training/wiki/SESAM#notifications)
 
 ***
 ## Point-to-point integration
