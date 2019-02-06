@@ -486,12 +486,12 @@ Sesam let you specify notification rules. These rules trigger alerts when certai
 Notification rules are added under the “Notifications” tab on the “Pipe”-page in the GUI.
 
 You can specify the rules in the notification tab in the pipe. The rules are:
--Pump startet overdue
--Value too high over time
--Value too low over time
--Value too high
--Value too low
--Pattern match
+- Pump startet overdue
+- Value too high over time
+- Value too low over time
+- Value too high
+- Value too low
+- Pattern match
 
 Read all about notifications [here](https://docs.sesam.io/notifications.html)
 
