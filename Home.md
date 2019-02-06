@@ -180,10 +180,10 @@ The fourth ```"add"``` uses the function ```"substring"``` to make a substring o
 The fifth ```"add"``` uses the function ```"concat"``` to combine the lower cased first name with the last name.\
 The ```"remove"``` function removes the selected property. 
 
-Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S.``` and ```_T.``` are called variables. There are five built-in variables in the Data Transformation Language. These are ```_S```, ```_T```, ```_P```, ```_B``` and ```_```. They refer to the source entity, the target entity, the parent context, bound endpoint variables and the current value respectively. 
+Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables. There are five built-in variables in the Data Transformation Language. These are ```_S```, ```_T```, ```_P```, ```_B``` and ```_```. They refer to the source entity, the target entity, the parent context, bound endpoint variables and the current value respectively. 
 ***
 ## Coalesce
-```[“coalesce”]``` is a handy function that returns the first value of the given parameters in the entity that is not null. In the example below it will return the value of _S.FirstName if not null. Else it will return the value of  _S.GivenName, the next parameter. If there are multiple fields with the same name (which can be the case in a merged dataset) only the first value is returned.
+```[“coalesce”]``` is a handy function that returns the first value of the given parameters in the entity that is not null. In the example below it will return the value of ```"_S.FirstName"``` if not null. Else it will return the value of  ```"_S.GivenName"```, the next parameter. If there are multiple fields with the same name (which can be the case in a merged dataset) only the first value is returned.
 ```json
 ["add", "firstname",
       ["coalesce", "_S.FirstName", "_S.GivenName"]
