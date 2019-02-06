@@ -41,11 +41,15 @@ ESB is designed to integrate applications that could not previously work togethe
 ***
 ## Data Oriented Integration
 
-Copies all the data in to the systems. It is data driven, so we can look past the systems. Get what we really want and focus on it. ​ Mass collaboration :​ A multitude of data sources connected, thus freeing them from being manually queried at individual level.​ Internally we translate everything to JSON. You can read more about this in our documentation.
+We use Sesam as the general name for a Sesam service instance. A given service instance exposes a single API endpoint and user interface. Internally, the service instance consists of configuration for all the pipe definitions, processes to execute the pumps and datasets for the storage of data.
 
-Sesam collects raw data from source systems and stores it in datasets.
+A service instance is configured via the API. Configuration in Sesam is quite cool. It is entity based. This means that we can track and understand if the configuration has changed in the same way we understand if any data has changed.
 
-A golden record is a single, well-defined version of all the data entities in an organizational ecosystem.
+It is data driven, so we can look past the systems, and get what we really want and focus on it. ​ 
+
+Mass collaboration:​ A multitude of data sources connected, thus freeing them from being manually queried at individual level.​ Internally we translate everything to JSON. 
+
+You can read more about this in our [documentation](https://docs.sesam.io/concepts.html#introduction).
 
 ***
 ## Introduction
