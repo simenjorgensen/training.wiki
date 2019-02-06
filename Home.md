@@ -162,13 +162,13 @@ Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S.``` and 
 
 ***
 
-## merge
+## Merge
 In this next section we will go through how you can merge (join) datasets and the different types of merging in DTL.\
 So, why merge?\
 Merging gives us an aggregated representation of an object​​. It also gives us the possibility to define a "golden record"​​. Further it gives an option to find reusable properties for an object​​ and grouping of data by concept, without using a canonical data model​.\
 
 
-### hops
+### Hops
 
 The ```"hops"```function is the same as a left join. The ```"hops"``` function returns all records from the left dataset (A), and the matched records from the right dataset (B). 
 ```json
@@ -191,7 +191,7 @@ The ```"hops"```function is the same as a left join. The ```"hops"``` function r
 ```
 In this transform we first copy everything from the dataset into the target. To do a ```"hops"``` you first add a now property to the dataset. Then, in that ```"add"``` you call on the ```"hops"``` function. 
 
-## apply-hops
+## Apply-hops
 
 We also have another function called ```"apply-hops"```. This is a combined ```"apply"``` and ```"hops"``` function. You can read more about the ```"apply"``` function here.
 
@@ -205,6 +205,10 @@ This will retrieve orders from the hops expression and then transform them using
 
 ***
 ## Sink
+Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.
+
+Sinks can support batching by implementing specific methods and accumulating entities in a buffer before writing the batch. The size of each batch can be specified using the batch_size property on the pipe. See the section on batching for more information. We also recommend that you read about the [SQL sink](https://docs.sesam.io/configuration.html#the-sql-sink) in the documentation.
+
 Example configuration\
 The outermost object would be your pipe configuration, which is omitted here for brevity:
 ```json
@@ -229,9 +233,9 @@ Each object is on the form:
     "min_size|min_value": 1234,
     "precision": 10,
     "scale": 2,
-    "allow_null": true|false,
-    "primary_key": true|false,
-    "index": true|false,
+    "allow_null": true|false ,
+    "primary_key": true|false ,
+    "index": true|false ,
     "default": "default-value"
 }
 ```
