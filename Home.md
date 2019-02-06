@@ -16,6 +16,7 @@
 #### [Sinks](https://github.com/simenjorgensen/training/wiki#sinks-1)
 #### [Dependency Tracking](https://github.com/simenjorgensen/training/wiki#dependency-tracking-1)
 #### [More Examples](https://github.com/simenjorgensen/training/wiki#more-examples-1)
+#### [Notifications](https://github.com/simenjorgensen/training/wiki#notifications-1)
 
 ***
 
@@ -476,4 +477,22 @@ You can read more about filters and other values / collections [here](https://do
   }
 }
 ```
+
+
+***
+## Notifications
+
+Sesam let you specify notification rules. These rules trigger alerts when certain conditions occur. When a notification rule triggers, the user(s) get notified in the GUI and optionally by email.
+Notification rules are added under the “Notifications” tab on the “Pipe”-page in the GUI.
+
+You can specify the rules in the notification tab in the pipe. The rules are:
+-Pump startet overdue
+-Value too high over time
+-Value too low over time
+-Value too high
+-Value too low
+-Pattern match
+
+Read all about notifications [here](https://docs.sesam.io/notifications.html)
+
 
