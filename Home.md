@@ -205,6 +205,38 @@ This will retrieve orders from the hops expression and then transform them using
 
 ***
 ## Sink
+Example configuration\
+The outermost object would be your pipe configuration, which is omitted here for brevity:
+```json
+{
+    "sink": {
+        "type": "sql",
+        "system": "my-sql-system",
+        "table": "customers"
+    }
+}
+```
+
+
+Each object is on the form:
+
+```json
+{
+    "source_property": "name_of_property",
+    "name": "name_of_column",
+    "type": "string|integer|decimal|float|bytes|datetime|date|time|uuid|boolean",
+    "max_size|max_value": 1234,
+    "min_size|min_value": 1234,
+    "precision": 10,
+    "scale": 2,
+    "allow_null": true|false,
+    "primary_key": true|false,
+    "index": true|false,
+    "default": "default-value"
+}
+```
+
+Let's look at an example:
 ```json
 {
   "_id": "store-crm-endpoint",
@@ -248,43 +280,10 @@ This will retrieve orders from the hops expression and then transform them using
       "primary_key": false,
       "scale": 2,
       "source_property": "new-zip-code"
-    }, {
-      "type": "string",
-      "name": "post",
-      "default": "",
-      "allow_null": true,
-      "index": false,
-      "max_size": 50,
-      "min_size": 0,
-      "precision": 10,
-      "primary_key": false,
-      "scale": 2,
-      "source_property": "post"
-    }, {
-      "type": "string",
-      "name": "Email",
-      "default": "",
-      "allow_null": true,
-      "index": false,
-      "max_size": 50,
-      "min_size": 0,
-      "precision": 10,
-      "primary_key": false,
-      "scale": 2,
-      "source_property": "Email"
-    }, {
-      "type": "string",
-      "name": "Userid",
-      "default": "",
-      "allow_null": true,
-      "index": false,
-      "max_size": 50,
-      "min_size": 0,
-      "precision": 10,
-      "primary_key": false,
-      "scale": 2,
-      "source_property": "Userid"
-    }, {
+    },{
+    ....
+    ....
+    },{
       "type": "string",
       "name": "StoreName",
       "default": "",
