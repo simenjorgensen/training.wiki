@@ -1,19 +1,19 @@
 # SESAM Basic Course.
 ***
 ## Table of contents
-#### [Point-to-point integration]
-#### [Enterprise Service Bus]
-#### [Data Oriented Integration]
-#### [Introduction]
-#### [Pipes]
-#### [Sources]
-#### [Namespaces]
-#### [Transformation]
-#### [Merge]
-#### [Hops]
-#### [Apply-hops]
-#### [Sinks]
-#### [Dependency Tracking]
+#### [Point-to-point integration](https://github.com/simenjorgensen/training/wiki#point-to-point-integration-1)
+#### [Enterprise Service Bus](https://github.com/simenjorgensen/training/wiki#enterprise-service-bus-esb)
+#### [Data Oriented Integration](https://github.com/simenjorgensen/training/wiki#data-oriented-integration-1)
+#### [Introduction](https://github.com/simenjorgensen/training/wiki#introduction-1)
+#### [Pipes](https://github.com/simenjorgensen/training/wiki#pipes-1)
+#### [Sources](https://github.com/simenjorgensen/training/wiki#sources-1)
+#### [Namespaces](https://github.com/simenjorgensen/training/wiki#namespaces-1)
+#### [Transformation](https://github.com/simenjorgensen/training/wiki#transformation-1)
+#### [Merge](https://github.com/simenjorgensen/training/wiki#merge-1)
+#### [Hops](https://github.com/simenjorgensen/training/wiki#hops-1)
+#### [Apply-hops](https://github.com/simenjorgensen/training/wiki#apply-hops-1)
+#### [Sinks](https://github.com/simenjorgensen/training/wiki#sinks-1)
+#### [Dependency Tracking](https://github.com/simenjorgensen/training/wiki#dependency-tracking-1)
 
 ***
 
@@ -206,7 +206,7 @@ The ```"hops"```function is the same as a left join. The ```"hops"``` function r
 ```
 In this transform we first copy everything from the dataset into the target. To do a ```"hops"``` you first add a now property to the dataset. Then, in that ```"add"``` you call on the ```"hops"``` function. 
 
-### Apply-hops
+## Apply-hops
 
 We also have another function called ```"apply-hops"```. This is a combined ```"apply"``` and ```"hops"``` function. You can read more about the ```"apply"``` function here.
 
