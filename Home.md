@@ -5,7 +5,7 @@
 #### [Enterprise Service Bus](https://github.com/simenjorgensen/training/wiki#enterprise-service-bus-esb)
 #### [Data Oriented Integration](https://github.com/simenjorgensen/training/wiki#data-oriented-integration-1)
 #### [Introduction](https://github.com/simenjorgensen/training/wiki#introduction-1)
-#### [Systems]
+#### [Systems](https://github.com/simenjorgensen/training/wiki#systems-1)
 #### [Pipes](https://github.com/simenjorgensen/training/wiki#pipes-1)
 #### [Sources](https://github.com/simenjorgensen/training/wiki#sources-1)
 #### [Namespaces](https://github.com/simenjorgensen/training/wiki#namespaces-1)
@@ -180,7 +180,14 @@ The fifth ```"add"``` uses the function ```"concat"``` to combine the lower case
 The ```"remove"``` function removes the selected property. 
 
 Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S.``` and ```_T.``` are called variables. There are five built-in variables in the Data Transformation Language. These are ```_S```, ```_T```, ```_P```, ```_B``` and ```_```. They refer to the source entity, the target entity, the parent context, bound endpoint variables and the current value respectively. 
-
+***
+## Coalesce
+```[“coalesce”]``` is a handy function that returns the first value of the given parameters in the entity that is not null. In the example below it will return the value of _S.FirstName if not null. Else it will return the value of  _S.GivenName, the next parameter. If there are multiple fields with the same name (which can be the case in a merged dataset) only the first value is returned.
+```json
+["add", "firstname",
+      ["coalesce", "_S.FirstName", "_S.GivenName"]
+]
+```
 ***
 
 ## Merge
@@ -189,7 +196,7 @@ So, why merge?\
 Merging gives us an aggregated representation of an object​​. It also gives us the possibility to define a "golden record"​​. Further it gives an option to find reusable properties for an object​​ and grouping of data by concept, without using a canonical data model​.\
 
 
-### Hops
+## Hops
 
 The ```"hops"```function is the same as a left join. The ```"hops"``` function returns all records from the left dataset (A), and the matched records from the right dataset (B). 
 ```json
@@ -382,13 +389,6 @@ Read about it here.
 ```
 We can use the transform function  ```[“if”]``` to modify the target entity based on a condition. In the example above  ```["eq", "_S.FirstName", "_S.GivenName"]``` is the condition and ```["remove", "GivenName"]``` is the statement that is THEN executed if the condition is true. An ELSE statement can be added as a fourth parameter of the ```[“if”, , ,]``` function, just like the third parameter.
 
-### Coalesce
-```[“coalesce”]``` is a handy function that returns the first value of the given parameters in the entity that is not null. In the example below it will return the value of _S.FirstName if not null. Else it will return the value of  _S.GivenName, the next parameter. If there are multiple fields with the same name (which can be the case in a merged dataset) only the first value is returned.
-```json
-["add", "firstname",
-      ["coalesce", "_S.FirstName", "_S.GivenName"]
-]
-```
 ***
 
 
