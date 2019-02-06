@@ -352,6 +352,46 @@ Read about it here.
 
 ## More examples:
 
+#### If
+```json
+{
+  "_id": "paal-global-person",
+  "type": "pipe",
+  "source": {
+	"type": "merge",
+	"datasets": ["crm-person crm", "firebase-person fib"],
+	"equality": [
+  	["eq", "crm.EmailAddress", "fib.EmailAddress"]
+	],
+	"identity": "first",
+	"version": 2
+  },
+  "transform": {
+	"type": "dtl",
+	"rules": {
+  	"default": [
+    	["copy", "*"],
+        	["if",
+      		["eq", "_S.FirstName", "_S.GivenName"],
+      		["remove", "GivenName"]
+    	]
+  	]
+	}
+  }
+}
+```
+We can use the transform function  ```[“if”]``` to modify the target entity based on a condition. In the example above  ```["eq", "_S.FirstName", "_S.GivenName"]``` is the condition and ```["remove", "GivenName"]``` is the statement that is THEN executed if the condition is true. An ELSE statement can be added as a fourth parameter of the ```[“if”, , ,]``` function, just like the third parameter.
+
+### Coalesce
+```[“coalesce”]``` is a handy function that returns the first value of the given parameters in the entity that is not null. In the example below it will return the value of _S.FirstName if not null. Else it will return the value of  _S.GivenName, the next parameter. If there are multiple fields with the same name (which can be the case in a merged dataset) only the first value is returned.
+```json
+["add", "firstname",
+      ["coalesce", "_S.FirstName", "_S.GivenName"]
+]
+```
+***
+
+
 #### Merge, apply-hops, case, add, integer, concat, substring
 
 ```json
@@ -401,7 +441,7 @@ In this example we want to take all the properties from the dataset ```”fireba
 We then want to create a ```"Birthday”``` property which we use in the [```"case”```](https://docs.sesam.io/DTLReferenceGuide.html#if-then-else) function to create age groups. (As you can see we’re just adding the string “19” to the substring from the ```"SocialSecurity”```. This works here because none of the entities in this test set is born after 2000.)
 
 
-#### filter
+#### Filter
 
 In the next example we want to filter the data on people that are in the age group 61-80 years old. We start by selecting data from our new dataset ```"simen-person-age”``` and create a new pipe. 
 You can read more about filters and other values / collections [here](https://docs.sesam.io/DTLReferenceGuide.html#values-collections)
