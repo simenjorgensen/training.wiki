@@ -13,7 +13,7 @@ Sesam is an Integration Platform that uses a unique Datahub approach for collect
 ***
 ## Point-to-point
 
-Point-to-point integration is easy to understand and works well for businesses were there are just a few systems involved. As you can see in figure ?? the number of connections increase rapidly when adding systems. There are also the risk that applications might break when changes has been made in another application.
+Point-to-point integration is easy to understand and works well for businesses were there are just a few systems involved. As you can see in figure 1 the number of connections increase rapidly when adding systems. There are also the risk that applications might break when changes has been made in another application.
 
 More cons on this integration method is the lack of reuse is significantly higher as solutions are adopted locally, not globally.​ It only takes one legacy integration point to restrict applications from necessary upgrades, staying current becomes even more challenging.​
 customers are handcuffed at both ends when not enough abstraction is built into the integration layer.
@@ -226,7 +226,6 @@ The outermost object would be your pipe configuration, which is omitted here for
 
 
 Each object is on the form:
-
 ```json
 {
     "source_property": "name_of_property",
@@ -236,9 +235,9 @@ Each object is on the form:
     "min_size|min_value": 1234,
     "precision": 10,
     "scale": 2,
-    "allow_null": true|false ,
-    "primary_key": true|false ,
-    "index": true|false ,
+    "allow_null": true|false,
+    "primary_key": true|false,
+    "index": true|false,
     "default": "default-value"
 }
 ```
@@ -277,7 +276,7 @@ Let's look at an example:
       "source_property": "SerialNumber"
     }, {
       "type": "string",
-      "name": "new-zip-code",
+      "name": "zip-code",
       "default": "0000",
       "allow_null": true,
       "index": false,
@@ -286,7 +285,7 @@ Let's look at an example:
       "precision": 10,
       "primary_key": false,
       "scale": 2,
-      "source_property": "new-zip-code"
+      "source_property": "zip-code"
     },{
     ....
     ....
@@ -307,14 +306,14 @@ Let's look at an example:
     "timestamp": "time_added",
     "truncate_table_on_first_run": false,
     "use_bulk_operations": false,
-    "whitelist": ["new-zip-code", "post", "Email", "SerialNumber", "StoreName", "Userid"]
+    "whitelist": ["zip-code", "SerialNumber", "StoreName"]
   },
   "transform": {
     "type": "dtl",
     "rules": {
       "default": [
         ["copy",
-          ["list", "new-zip-code", "post", "Email", "SerialNumber", "StoreName", "Userid"]
+          ["list", "zip-code", "SerialNumber", "StoreName"]
         ]
       ]
     }
@@ -325,6 +324,7 @@ Let's look at an example:
   "remove_namespaces": true
 }
 ```
+In this example we want to create a SQL dataset containing data from the ```"crm-store-zipfix"``` dataset. As you can see in the sink, we use the functions ```"blacklist"``` and ```"whitelist"```. These functions remove the properties we don't want in the sink and selects the ones we want, respectively. 
 
 
 
