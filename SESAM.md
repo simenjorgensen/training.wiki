@@ -90,10 +90,10 @@ Below is a basic sample pipe configuration:
   }
 }
 ```
-The first bracket in this code defines the pipe and it’s source. The ```“_id”``` property sets the name of the pipe and must be unique within a Sesam service instance. The ```“type”``` property is always set to ```“pipe”```. Note that the DTL is case sensitive.
+The first bracket in this code defines the pipe and it’s source. The ```“_id”``` property sets the name of the pipe and must be unique within a Sesam service instance. The ```“type”``` property is always set to ```“pipe”```. Note that the DTL is case sensitive. We will get back to the ```"transform"``` function later.
 
 [Bilde av "new pipe"]
-This is what it looks like when you 
+This is what it looks like in the GUI. ...
 ***
 ## Sources
 
@@ -103,7 +103,7 @@ Source definitions are made in the pipe config upon creating a new pipe. In the 
 
 We can access multiple source datasets through the use of ```“union_datasets”``` as seen below.
 ```json
-{
+  "source": {
     "type": "union_datasets",
     "datasets": ["id-of-dataset1", "id-of-dataset2"],
 }
