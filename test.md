@@ -27,6 +27,9 @@ In the first case we ```"add"``` a new property called ```"order-data"``` which 
   }
 }
 ```
+Results:
+![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-07%20at%2012.00.51.png)
+***
 In the second example, instead of adding the ```"apply-hops"```, we use ```"merge"```. This will add the "City" and "Municipality" as properties in the source. 
 
 
@@ -54,4 +57,5 @@ In the second example, instead of adding the ```"apply-hops"```, we use ```"merg
   }
 }
 ```
-
+Results:
+![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-07%20at%2012.01.11.png)
