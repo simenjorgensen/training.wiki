@@ -97,7 +97,7 @@ The first bracket in this code defines the pipe and it’s source. The ```“_id
 
 This is what it looks like in the GUI:
 ![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-06%20at%2015.56.09.png)
-
+As you can see there are some predefined templates for you select from. This will set up the configuration as shown above. 
 ***
 ## Sources
 
