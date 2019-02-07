@@ -201,14 +201,7 @@ Here we have the same system setup as before, but we have added some functions i
 
 Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables. There are five built-in variables in the Data Transformation Language. These are ```_S```, ```_T```, ```_P```, ```_B``` and ```_```. They refer to the source entity, the target entity, the parent context, bound endpoint variables and the current value respectively. 
 ***
-## Coalesce
-```[“coalesce”]``` is a handy function that returns the first value of the given parameters in the entity that is not null. In the example below it will return the value of ```"_S.FirstName"``` if not null. Else it will return the value of  ```"_S.GivenName"```, the next parameter. If there are multiple fields with the same name (which can be the case in a merged dataset) only the first value is returned.
-```json
-["add", "firstname",
-      ["coalesce", "_S.FirstName", "_S.GivenName"]
-]
-```
-***
+
 
 ## Merge
 In this next section we will go through how you can merge (join) datasets and the different types of merging in DTL.\
@@ -427,6 +420,14 @@ We can use the transform function  ```[“if”]``` to modify the target entity 
 
 ***
 
+## Coalesce
+```[“coalesce”]``` is a handy function that returns the first value of the given parameters in the entity that is not null. In the example below it will return the value of ```"_S.FirstName"``` if not null. Else it will return the value of  ```"_S.GivenName"```, the next parameter. If there are multiple fields with the same name (which can be the case in a merged dataset) only the first value is returned.
+```json
+["add", "firstname",
+      ["coalesce", "_S.FirstName", "_S.GivenName"]
+]
+```
+***
 
 #### Merge, apply-hops, case, add, integer, concat, substring
 
@@ -465,7 +466,8 @@ We can use the transform function  ```[“if”]``` to modify the target entity 
             ["gte", "_T.Birthday", 1979], "19-40 years old",
             ["gte", "_T.Birthday", 1959], "41-60 years old",
             ["gte", "_T.Birthday", 1939], "61-80 years old",
-            ["gte", "_T.Birthday", 1919], "81-100 years old", "over 100"]
+            ["gte", "_T.Birthday", 1919], "81-100 years old", 
+            "over 100 years old"]
         ]
       ]
     }
@@ -493,9 +495,6 @@ You can read more about filters and other values / collections [here](https://do
     "type": "dtl",
     "rules": {
       "default": [
-        ["copy",
-          ["list", "_S.GivenName", "_S.Surname", "_S.StreetAddress", "_S.ZipCode", "_S.EmailAddress", "_S.Birthday", "_S.age-group"]
-        ],
         ["add", "FirstName", "_S.GivenName"],
         ["add", "LastName", "_S.Surname"],
         ["add", "Gender", "_S.Gender"],
