@@ -2,7 +2,7 @@
 ![<sesam logo](https://github.com/simenjorgensen/training/blob/master/sesamlogo.png)
 ***
 
-Welcome this introduction to Sesam! This is meant as a basic course and will guide you through what Sesam is, what we do and how it works. 
+Welcome to this introduction to Sesam! This is meant as a basic course and will guide you through what Sesam is, what we do and how it works. 
 
 Sesam is an Integration Platform that uses a unique Datahub approach for collection, connecting and sharing data. The platform is optimized for collecting or receiving data from source systems, transforming data and pushing or providing data to target systems.
 
@@ -343,7 +343,7 @@ Sinks are at the receiving end of pipes and are responsible for writing entities
 
 Sinks can support batching by implementing specific methods and accumulating entities in a buffer before writing the batch. The size of each batch can be specified using the batch_size property on the pipe. See the section on batching for more information. We also recommend that you read about the [sinks](https://docs.sesam.io/configuration.html#sinks) in the documentation.
 
-Example configuration\
+#### Example configuration of a sink that outputs to an SQL-database\
 The outermost object would be your pipe configuration, which is omitted here for brevity:
 ```json
 {
