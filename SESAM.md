@@ -231,7 +231,7 @@ Merging gives us an aggregated representation of an object​​.  It also gives
 
 
 ## Hops
-The ```"Hops"```  joins two datasets and return the matched records from first and matched with second dataset.
+The ```"hops"```  joins two datasets and return the records from first and matched with second dataset.
 ```json
 "transform": {​
     "type": "dtl",​
@@ -461,7 +461,7 @@ In this example we want to create a SQL dataset containing data from the ```"crm
 
 ***
 ## Dependency Tracking
-Read about it here.
+Read about it [here](https://docs.sesam.io/concepts.html#dependency-tracking).
 
 ## More examples:
 
