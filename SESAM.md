@@ -257,7 +257,12 @@ We also have another function called ```"apply-hops"```. This is a combined ```"
 }
 ```
 This will retrieve orders from the hops expression and then transform them using the order transformation rule. The output is the transformed order entities.
-
+***
+***
+- Write about the differences between ["merge", ["hops",...]] and ["add", "order",["hops",...]]?
+- Show output?
+***
+***
 ***
 ## Sinks
 Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.
