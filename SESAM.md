@@ -1,3 +1,4 @@
+![<sesam logo](https://github.com/simenjorgensen/training/blob/master/sesamlogo.png)
 # SESAM Basic Course.
 ***
 
