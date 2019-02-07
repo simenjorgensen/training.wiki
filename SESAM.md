@@ -108,7 +108,7 @@ This way you can for example combine a customer dataset with an order dataset th
 	"version": 2
   }
 ```
-With the ```“equality”``` property of the source we set the joining condition for the merge. The join expression ```["eq", "c.id", "o.customer_id"]``` will combine entities where the id from ```”store-customer”``` matches the ```”customer_id”```from store-orders”``. Our source dataset will after the merge contain entities with data for both the customer and the orders registered to that customer.
+With the ```“equality”``` property of the source we set the joining condition for the merge. The join expression ```["eq", "c.id", "o.customer_id"]``` will combine entities where the id from ```”store-customer”``` matches the ```”customer_id”```from ```"store-orders”```. Our source dataset will after the merge contain entities with data for both the customer and the orders registered to that customer.
 
 The ```“identity”``` property specifies the ID of the resulting entity. Set to ```“first”``` it will use a single ID value from one dataset. This ID will be copied from the first dataset that contains one, in the order that the datasets are listed in the ```“source”``` property. Set to ```“composite”``` it will instead make a custom id composed of all the different IDs in the datasets.
 
