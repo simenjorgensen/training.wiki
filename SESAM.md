@@ -2,7 +2,7 @@
 # Basic Course
 ***
 
-Welcome to Intro to Sesam! This is meant as a basic course and will guide you through what Sesam is, what we do and how it works. 
+Welcome this introduction to Sesam! This is meant as a basic course and will guide you through what Sesam is, what we do and how it works. 
 
 Sesam is an Integration Platform that uses a unique Datahub approach for collection, connecting and sharing data. The platform is optimized for collecting or receiving data from source systems, transforming data and pushing or providing data to target systems.
 
