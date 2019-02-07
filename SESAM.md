@@ -94,7 +94,7 @@ Source definitions are made in the pipe config upon creating a new pipe. In the 
   "_id": "test-pipe-person",
   "type": "pipe",
   "source": {
-    <b>"type": "dataset"</b>,
+    "type": "dataset",
     "dataset": "crm-person"
   }
 }
@@ -102,7 +102,7 @@ Source definitions are made in the pipe config upon creating a new pipe. In the 
 We can access multiple source datasets through the use of ```“union_datasets”``` as seen below.
 ```json
   "source": {
-    <b>"type": "union_datasets"</b>,
+    "type": "union_datasets",
     "datasets": ["id-of-dataset1", "id-of-dataset2"],
 }
 ```
@@ -111,7 +111,7 @@ We can create an aggregated dataset source that contains all the data from multi
 This way you can for example combine a customer dataset with an order dataset through the ```"customer_id"``` and work with entities that contain both the customer info and that customer’s orders as seen below.
 ```json
   "source": {
-	<b>"type": "merge"</b>,
+	"type": "merge",
 	"datasets": ["store-customer c", "store-orders o"],
 	"equality": [
   	["eq", "c.id", "o.customer_id"]
