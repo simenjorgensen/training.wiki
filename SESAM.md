@@ -11,7 +11,7 @@ Sesam is an Integration Platform that uses a unique Datahub approach for collect
 [Point-to-point integration](https://github.com/simenjorgensen/training/wiki/SESAM#point-to-point-integration)\
 [Enterprise Service Bus](https://github.com/simenjorgensen/training/wiki/SESAM#enterprise-service-bus-esb)\
 [Data Oriented Integration](https://github.com/simenjorgensen/training/wiki/SESAM#data-oriented-integration)\
-[Introduction](https://github.com/simenjorgensen/training/wiki/SESAM#introduction)\
+[Building Blocks of Sesam](https://github.com/simenjorgensen/training/wiki/SESAM#Building-Blocks-of-Sesam)\
 [Systems](https://github.com/simenjorgensen/training/wiki/SESAM#systems)\
 [Pipes](https://github.com/simenjorgensen/training/wiki/SESAM#pipes)\
 [Sources](https://github.com/simenjorgensen/training/wiki/SESAM#sources)\
@@ -64,7 +64,7 @@ Mass collaboration:​ A multitude of data sources connected, thus freeing them 
 You can read more about this in our [documentation](https://docs.sesam.io/concepts.html#introduction).
 
 ***
-## Introduction
+## Building Blocks of Sesam
 Pipes is a key concept in Sesam. A pipe consists of a source, a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink. 
 
 Sources are configured to expose data as streams of entities from source systems such as REST APIs and SQL databases. We’ll revisit this later on.
