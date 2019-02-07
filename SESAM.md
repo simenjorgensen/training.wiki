@@ -1,4 +1,4 @@
-#Getting started with\
+# Getting started with\
 ![<sesam logo](https://github.com/simenjorgensen/training/blob/master/sesamlogo.png)
 ***
 
@@ -213,8 +213,10 @@ Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and `
 
 
 ## Merge
-In this next section we will go through how you can merge (join) datasets and the different types of merging in the DTL.\
-So, why merge?\
+In this next section we will go through how you can merge (join) datasets in the transformation part of the configuration and the different types of merging.
+
+So, why merge?
+
 Merging gives us an aggregated representation of an object​​.  It also gives us the possibility to define a "golden record"​​. A golden record is a single, well-defined version of all the data entities in an system. Further it gives an option to find reusable properties for an object​​ and grouping of data by concept, without using a canonical data model​.\
 
 
