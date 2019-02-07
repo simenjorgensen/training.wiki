@@ -83,7 +83,9 @@ The system component has a couple of uses. Firstly it can be used to introspect 
 
 ## Sources
 
-Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others. Small numbers of entities can also be embedded directly in the configuration of the source in Sesam. There is also the option to set a conditional source that will access specific sources for different environments (i.e. development, staging and production) through environment variables..
+Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others. Small numbers of entities can also be embedded directly in the configuration of the source in Sesam. There is also the option to set a conditional source that will access specific sources for different environments (i.e. development, staging and production) through environment variables.
+
+We will work with dataset sources in this guide, but there are many other types of sources that we can access from external systems. You can read more about these in the [source documentation](https://docs.sesam.io/configuration.html#sources).
 
 ### Configuration
 Source definitions are made in the pipe config upon creating a new pipe. In the sample pipe configuration below we can see that the ```“sources”``` property defines the type of source. When working with dataset sources you also specify the name of the dataset. In the sample above we set the dataset reference to ```“crm-person”```.
@@ -123,8 +125,6 @@ With the ```“equality”``` property of the source we set the joining conditio
 The ```“identity”``` property specifies the ID of the resulting entity. Set to ```“first”``` it will use a single ID value from one dataset. This ID will be copied from the first dataset that contains one, in the order that the datasets are listed in the ```“source”``` property. Set to ```“composite”``` it will instead make a custom id composed of all the different IDs in the datasets.
 
 The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
-
-For other types of sources there are other properties to define, but we will stick to dataset sources in this guide.
 
 ***
 
