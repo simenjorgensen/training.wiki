@@ -1,4 +1,4 @@
-# Getting started with\
+# Getting started with
 ![<sesam logo](https://github.com/simenjorgensen/training/blob/master/sesamlogo.png)
 ***
 
