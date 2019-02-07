@@ -86,8 +86,17 @@ The system component has a couple of uses. Firstly it can be used to introspect 
 Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others. Small numbers of entities can also be embedded directly in the configuration of the source in Sesam. There is also the option to set a conditional source that will access specific sources for different environments (i.e. development, staging and production) through environment variables..
 
 ### Configuration
-Source definitions are made in the pipe config upon creating a new pipe. In the sample pipe configuration above we can see that the ```“sources”``` property defines the type of source. When working with dataset sources you also specify the name of the dataset. In the sample above we set the dataset reference to ```“crm-person”```.
-
+Source definitions are made in the pipe config upon creating a new pipe. In the sample pipe configuration below we can see that the ```“sources”``` property defines the type of source. When working with dataset sources you also specify the name of the dataset. In the sample above we set the dataset reference to ```“crm-person”```.
+```
+{
+  "_id": "test-pipe-person",
+  "type": "pipe",
+  "source": {
+    "type": "dataset",
+    "dataset": "crm-person"
+  }
+}
+```
 We can access multiple source datasets through the use of ```“union_datasets”``` as seen below.
 ```json
   "source": {
