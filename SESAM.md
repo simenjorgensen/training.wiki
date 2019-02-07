@@ -94,8 +94,10 @@ Below is a basic sample pipe configuration:
 ```
 The first bracket in this code defines the pipe and it’s source. The ```“_id”``` property sets the name of the pipe and must be unique within a Sesam service instance. The ```“type”``` property is always set to ```“pipe”```. Note that the DTL is case sensitive. We will get back to the ```"transform"``` function later.
 
-[Bilde av "new pipe"]
-This is what it looks like in the GUI. ...
+
+This is what it looks like in the GUI:
+![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-06%20at%2015.56.09.png)
+
 ***
 ## Sources
 
