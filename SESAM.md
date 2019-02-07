@@ -48,6 +48,7 @@ We use Sesam as the general name for a Sesam service instance. A given service i
 <p>
     <img src="https://github.com/simenjorgensen/training/blob/master/System%20structure.PNG" height="450" 
     width="450"> 
+
     <em>Diagram showing the Sesam hub as the central component of an architecture connecting to external 
     systems</em>
 </p>
