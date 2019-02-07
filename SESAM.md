@@ -45,7 +45,9 @@ ESB is designed to integrate applications that could not previously work togethe
 
 We use Sesam as the general name for a Sesam service instance. A given service instance exposes a single API endpoint and user interface. Internally, the service instance consists of configuration for all the pipe definitions, processes to execute the pumps and datasets for the storage of data.
 
-<img src="https://github.com/simenjorgensen/training/blob/master/System%20structure.PNG" height="500" width="500" caption="Diagram showing the Sesam hub as the central component of an architecture connecting to external systems">
+<p>
+<img src="https://github.com/simenjorgensen/training/blob/master/System%20structure.PNG" height="450" width="450"> <em>Diagram showing the Sesam hub as the central component of an architecture connecting to external systems</em>
+</p>
 
 All your data, from all your systems, connected together and available as a single shared resource.
 
