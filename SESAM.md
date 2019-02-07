@@ -264,11 +264,68 @@ We also have another function called ```"apply-hops"```. This is a combined ```"
 ```
 This will retrieve orders from the hops expression and then transform them using the order transformation rule. The output is the transformed order entities.
 ***
+
+### Should I "add" or "merge" an apply-hops?
+
+As you can see in the examples below we want to add the "City" and "Municipality" from another dataset to the source. In the two examples we have the same source but the difference lie in how we use the ```"apply-hops"```.
+In the first case we ```"add"``` a new property called ```"order-data"``` which you can see in the results creates a dictionary containing "City" and "Municipality" in ```"order-data"```. 
+```json
+  "transform": {
+    "type": "dtl",
+    "rules": {
+      "default": [
+        ["copy", "*"],
+        ["add","order-data",
+          ["apply-hops", "foobar", {
+            "datasets": ["difi-postnummer dip"],
+            "where": [
+              ["eq", "_S.ZipCode", "dip.postnummer"]
+            ]
+          }]
+        ],
+        ["add", "baz", "_T.foo.postnummer-ni"]
+      ],
+      "foobar": [
+        ["add", "Municipality", "_S.kommunenavn"],
+        ["add", "City", "_S.poststed"]
+      ]
+    }
+  }
+}
+```
+Results:
+![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-07%20at%2012.00.51.png)
 ***
-- Write about the differences between ["merge", ["hops",...]] and ["add", "order",["hops",...]]?
-- Show output?
-***
-***
+In the second example, instead of adding the ```"apply-hops"```, we use ```"merge"```. This will add the "City" and "Municipality" as properties in the source. 
+
+
+```json
+  "transform": {
+    "type": "dtl",
+    "rules": {
+      "default": [
+        ["copy", "*"],
+        ["merge",
+          ["apply-hops", "foobar", {
+            "datasets": ["difi-postnummer dip"],
+            "where": [
+              ["eq", "_S.ZipCode", "dip.postnummer"]
+            ]
+          }]
+        ],
+        ["add", "baz", "_T.foo.postnummer-ni"]
+      ],
+      "foobar": [
+        ["add", "Municipality", "_S.kommunenavn"],
+        ["add", "City", "_S.poststed"]
+      ]
+    }
+  }
+}
+```
+Results:
+![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-07%20at%2012.01.11.png)
+
 ***
 ## Sinks
 Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.
