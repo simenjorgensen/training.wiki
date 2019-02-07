@@ -231,8 +231,7 @@ Merging gives us an aggregated representation of an object​​.  It also gives
 
 
 ## Hops
-
-The ```"hops"```function is the same as a left join. The ```"hops"``` function returns all records from the left dataset (A), and the matched records from the right dataset (B). 
+The ```"Hops"```  joins two datasets and return the matched records from first and matched with second dataset.
 ```json
 "transform": {​
     "type": "dtl",​
