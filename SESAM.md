@@ -1,5 +1,5 @@
+#Getting started with
 ![<sesam logo](https://github.com/simenjorgensen/training/blob/master/sesamlogo.png)
-# Basic Course
 ***
 
 Welcome this introduction to Sesam! This is meant as a basic course and will guide you through what Sesam is, what we do and how it works. 
