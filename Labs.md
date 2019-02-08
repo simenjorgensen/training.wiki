@@ -82,9 +82,9 @@ Scope: Enhancing the Quality of data
 
 Scope : Publishing data to Sink [external system/ endpoint]​
 
-- Create new pipe, add source as dataset, transform & SINK.​
-- Add timestamps (if needed, if supported)​
-- Push data out.​
+* Create new pipe, add source as dataset, transform & SINK.​
+* Add timestamps (if needed, if supported)​
+* Push data out.​
 * Look in the "store-crm-endpoint" pipe and documentation for help.
 
 ***
