@@ -41,7 +41,6 @@ If you want to jump straight into Sesam and get hands-on you can go right to the
   You must sign up using the Sesam Portal to install Sesam. The default installation type is a cloud based installation, but it's also possible to install Sesam on-premise or in a local cloud environment. This document assumes a cloud based installation.You can also access an existing Sesam installation by registering in the Sesam Portal and obtaining an invitation from someone with management permissions for the existing installation.
 
 ## Setting up your Sesam node
-## Getting started
 
 ### Sign up
 
@@ -58,7 +57,7 @@ If you want to jump straight into Sesam and get hands-on you can go right to the
 
 ### Import data
 
-1. The first thing you need to do is to download the Training Node - config.json file from HERE.
+1. The first thing you need to do is to download the Training Node - config.json file from [here](https://github.com/simenjorgensen/training).
 
 2. Go into you Dev Node. Click on Datahub in the left menu, and select the **Tools** tab.
 
@@ -72,6 +71,7 @@ Because the data is password encrypted we need to work around that. Go to **Vari
   "firebase-person:original-or-hardcoded": "hardcoded"
 ```
 
+***
 
 ### Create your first pipe
 
