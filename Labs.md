@@ -38,13 +38,13 @@ Scope : Merge multiple datasets in source.​
 
 - Create New pipe , following naming conventions​
 - Select source system: system:sesam-node.
-- Select source type: merge prototype.​
-- Now list three datasets in the source followed by an alias (e.g. ```"crm-person"```, ```"firebase-person"``` and ```"azure-person"```).
+- Select provider type: merge prototype.​
+- Now list three datasets in the source followed by an alias (e.g. ```"crm-person crm"```, ```"firebase-person fir"``` and ```"azure-person azu"```).
 - Use ```"equality"``` to merge the datasets on matching values.
-- Set ```"identity"``` to ```"first"```
-- Set ```"version"``` to 2​
-- Add transform​
-- ["copy" , "*"]​
+- Set ```"identity"``` to ```"first"```.
+- Set ```"version"``` to 2​.
+- Add transform​.
+- ["copy" , "*"]​.
 
 ***
 
