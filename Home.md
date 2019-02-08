@@ -83,7 +83,7 @@ Because the data is password encrypted we need to work around that. Go to **Vari
 
 3. Select System "system:sesam-node" and Provider "crm-person", then click "Replace" to add a pipe configuration from template
 
-4. Change the name of your pipe to "crm-person-myfirstpipe" in the pipe config
+4. Change the value of the ```"_id"``` property in the pipe config to "crm-person-myfirstpipe" in the pipe config
 
 5. Click "Add DTL transform" to add a transform property to your config
 
