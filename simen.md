@@ -6,8 +6,8 @@
 
 
 
-2. Once you've signed up you'll see this page.\
-(Sette inn bilde av dashboard??)
+2. Once you've signed up you'll see this page.
+<img src="https://github.com/simenjorgensen/training/blob/master/dashboard%20view.PNG" height="290" width="700"> 
 
 3. Click on Request private trail.
 
