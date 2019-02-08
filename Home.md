@@ -12,8 +12,8 @@
  3. [Pipes](https://github.com/simenjorgensen/training/wiki/Home#pipes)\
  4. [Sources](https://github.com/simenjorgensen/training/wiki/Home#sources)\
  5. [Namespaces](https://github.com/simenjorgensen/training/wiki/Home#namespaces)\
- 6.[Comparisons](https://github.com/simenjorgensen/training/wiki/Home#comparisons)\
- 7.[Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)\
+ 6. [Comparisons](https://github.com/simenjorgensen/training/wiki/Home#comparisons)\
+ 7. [Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)\
  8.[Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)\
  9. [Hops](https://github.com/simenjorgensen/training/wiki/Home#hops)\
  10. [Apply-hops](https://github.com/simenjorgensen/training/wiki/Home#apply-hops)\
@@ -29,7 +29,7 @@ Sesam is an Integration Platform that uses a unique Datahub approach for collect
 
 If you want to jump straight into Sesam and get hands-on you can go right to the set of exercises on this page and try them out. If you feel like you need some information before getting started you're on the right page. We'll link you to the exercises as we go along learning Sesam.
 ## Glossary
-**Datasets**   \: It consists of entities. Datasets also act as sources and are used as a source for to the transformation into new datasets.\
+**Datasets**   \: It consists of entities. Datasets also act as sources and are used as a source for the transformation into new datasets (targets).\
 <b>Entity </b>     \: Sesam uses an entity data model as the core representation of data. Each entity is a dictionary of key-value pairs.Each key is a string and the value can be either a literal value, a list or another dictionary.\
 **Pipe**         \: A pipe consists of a source, a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink.\
 **Pumps**         \:A scheduler handles the mechanics of 'pumping' data from a source to a sink. It runs periodically or on a 'cron' schedule and reads entities from a data source and writes them to a data sink.
@@ -167,7 +167,7 @@ We can merge entities in the transform with the ```["merge]``` function. This wi
 ```
   ["merge",
             ["list", {
-              "Age": 1
+              "Age": 40
             }, {
               "CellNumber": 7854216,
               "Salary": 400000
