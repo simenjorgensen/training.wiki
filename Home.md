@@ -132,7 +132,7 @@ Here we have the same system setup as before, but we have added some functions i
 Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables and refer to the source and the target respectively. 
 
 ### Lab
-You can now go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#Labs-2) to get some experience with transforming data with labs 2-5.
+You can now go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#Labs-2) to get some experience with transforming data through Labs 2 and 3.
 
 ***
 
