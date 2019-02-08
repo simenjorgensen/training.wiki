@@ -216,28 +216,6 @@ This is what it looks like in the GUI:
 As you can see there are some predefined templates for you select from. This will set up the configuration as shown above. 
 ***
 
-## Namespaces
-
-In the configuration above we have given the datasets namespaces in the source config for easy referencing later. As we added the ```store-customer``` dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
-
-You can read about more types of sources and how to use them in the source documentation.
-
-***
-## Comparisons
-There are multiple comparison statements available. These return a boolean based on the parameters of the statement. ```[“eq”, “_S.title”, “consultant”]``` will return ```“true”``` if the title property of the source dataset has the value “consultant”.
-- ```[“eq”]``` - equal to
-- ```[“neq”]``` - not equal to
-- ```[“gt”]``` - greater than
-- ```[“gte”]``` - greater than or equal
-- ```[“lt”]``` - less than
-
-More comparisons are listed in the [documentation](https://docs.sesam.io/DTLReferenceGuide.html#comparisons).
-
-
-***
-
-
-
 ## Merge
 In this next section we will go through how you can merge (join) datasets in the transformation part of the configuration and the different types of merging.
 
