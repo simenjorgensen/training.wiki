@@ -10,9 +10,7 @@ If you want to jump straight into Sesam and get hands-on you can go right to the
 
 ***
 ## Table of contents
-[Point-to-point integration](https://github.com/simenjorgensen/training/wiki/SESAM#point-to-point-integration)\
-[Enterprise Service Bus](https://github.com/simenjorgensen/training/wiki/SESAM#enterprise-service-bus-esb)\
-[Data Oriented Integration](https://github.com/simenjorgensen/training/wiki/SESAM#data-oriented-integration)\
+[Setting up](https://github.com/simenjorgensen/training/wiki/SESAM#setting-up)\
 [Building Blocks of Sesam](https://github.com/simenjorgensen/training/wiki/SESAM#Building-Blocks-of-Sesam)\
 [Systems](https://github.com/simenjorgensen/training/wiki/SESAM#systems)\
 [Pipes](https://github.com/simenjorgensen/training/wiki/SESAM#pipes)\
@@ -31,6 +29,7 @@ If you want to jump straight into Sesam and get hands-on you can go right to the
 ***
 
 ## Setting up
+blablabla
 
 ## Building Blocks of Sesam
 Pipes is a key concept in Sesam. A pipe consists of a source, a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink. 
