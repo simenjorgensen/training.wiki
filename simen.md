@@ -17,5 +17,4 @@
 
 1. Go into you Dev Node. Click on Datahub in the left menu, and select the tool tab.
 
-<img src= hight= width= >
-
+<img src="https://github.com/simenjorgensen/training/blob/master/System%20structure.PNG" height="450" width="450"> 
