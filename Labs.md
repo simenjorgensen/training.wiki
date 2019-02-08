@@ -34,14 +34,15 @@ Scope: Remove and add.
 ***
 ## Lab 4
 
-Scope : Merge multiple datasets.​
+Scope : Merge multiple datasets in source.​
 
 - Create New pipe , following naming conventions​
-- Select source system – ad Sesam node from template​
-- Select source type as merge.​
-- Enlist the datasets followed by an alias for ease of ​reference to the dataset.​
-- Best Practices​
-- Select version 2​
+- Select source system: system:sesam-node.
+- Select source type: merge prototype.​
+- Now list three datasets in the source followed by an alias (e.g. ```"crm-person"```, ```"firebase-person"``` and ```"azure-person"```).
+- Use ```"equality"``` to merge the datasets on matching values.
+- Set ```"identity"``` to ```"first"```
+- Set ```"version"``` to 2​
 - Add transform​
 - ["copy" , "*"]​
 
