@@ -1,4 +1,4 @@
-## Create your first pipe
+## Creating our first pipe
 
 1. Go into your new Sesam node
 
