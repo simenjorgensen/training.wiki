@@ -18,4 +18,4 @@
 
 8. Click "Save"
 
-We have now made our first pipe! Feel free to browse the different tabs of this pipe. We can always find the pipe in the pipi list in our "Pipes" view.
+We have now made our first pipe! Feel free to browse the different tabs of this pipe and explore. We can always find the pipe in the pipi list in our "Pipes" view.
