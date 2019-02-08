@@ -17,4 +17,4 @@
 
 1. Go into you Dev Node. Click on Datahub in the left menu, and select the tool tab.
 
-<img src="https://github.com/simenjorgensen/training/blob/master/importdata.png" height="400" width="700"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/importdata.png" height="290" width="700"> 
