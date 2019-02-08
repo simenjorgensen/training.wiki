@@ -89,7 +89,7 @@ Because the data is password encrypted we need to work around that. Go to **Vari
 
 6. Replace the ```"_id"``` value of the ```["copy"]``` property with ```"*"``` to copy all the input data into the output
 
-7. Hit ctrl + enter to run the config and observe that the all the entities from the input are also in the output
+7. Hit ctrl + enter to run the config and observe that the all the entities seen in the "Source data" are also in the "Result" 
 
 8. Click "Save"
 
