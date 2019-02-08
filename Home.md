@@ -131,11 +131,15 @@ Here we have the same system setup as before, but we have added some functions i
 
 Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables and refer to the source and the target respectively. 
 
-### Lab
+### Are you a curius developer, need lab? 
 You can now go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#Labs-2) to get some experience with transforming data through Labs 2 and 3.
 
 ***
-## Merging sources
+## Merge
+
+Merging gives us an aggregated representation of twp or more datasets​​.
+
+### Merging sources
 
 We can create an aggregated dataset source that contains all the data from multiple dataset through using source type ```"merge"```. With this merge type we will join datasets through properties that have corresponding values across different datasets. The resulting aggregated dataset will contain entities with all the properties from the different datasets.
 
@@ -157,14 +161,12 @@ The ```“identity”``` property specifies the ID of the resulting entity. Set 
 
 The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
 
+### Merging through DTL
+
+
 ***
 
-## Merge
-In this next section we will go through how you can merge (join) datasets in the transformation part of the configuration and the different types of merging.
 
-So, why merge?
-
-Merging gives us an aggregated representation of an object​​.  It also gives us the possibility to define a "golden record"​​. A golden record is a single, well-defined version of all the data entities in an system. Further it gives an option to find reusable properties for an object​​ and grouping of data by concept, without using a canonical data model​.\
 
 
 ## Hops
