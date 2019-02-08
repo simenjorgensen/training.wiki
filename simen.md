@@ -7,7 +7,7 @@
 
 
 2. Once you've signed up you'll see this page.
-<img src="https://github.com/simenjorgensen/training/blob/master/dashboard%20view.PNG" height="250" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/dashboard%20view.PNG" height="200" width="650"> 
 
 3. Click on Request private trail.
 
