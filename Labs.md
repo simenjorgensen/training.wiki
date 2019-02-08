@@ -34,7 +34,7 @@ Scope: Remove and add.
 ***
 ## Lab 4
 
-Scope : Merge multiple datasets in source.​
+Scope: Merge multiple datasets in source.​
 
 - Create New pipe , following naming conventions​
 - Select source system: system:sesam-node.
@@ -44,81 +44,48 @@ Scope : Merge multiple datasets in source.​
 - Set ```"identity"``` to ```"first"```.
 - Set ```"version"``` to 2​.
 - Add transform​.
-- ["copy" , "*"]​.
+- ```["copy" , "*"]```​.
+***
+
+## Lab 5
+
+Scope: Hops
+
+* Create new pipe. 
+* Select the dataset from Lab 4 as source. 
+* ```["copy" , "*"]```.
+* Add the property "kommunenavn" from "difi-postnummer" by using ```"hops"```.
+***
+
+## Lab 6
+
+Scope: Apply-hops
+
+* Create new pipe. 
+* Select the dataset from Lab 5 as source. 
+* ```["copy" , "*"]```.
+* Add the property "poststed" from "difi-postnummer" by using ```"apply-hops"```.
 
 ***
 
-## Lesson 3
+Lab 7
 
-Scope : Enhancing the Quality of data ​
+Scope: Enhancing the Quality of data 
 
-- Add transformation to the global pipe​
-- Add  global properties​
-- Make decisions based on source data​
-- Namespaces usage​
-- Best Practices​
+* Create new pipe.
+* Select ... data from source. 
+* 
 
 ***
 
-## Lesson 4
-
-Scope : Shaping data based on receiving system.​
-
-- Create new pipe , add source as dataset, add transform​
-- Add filter, cleaning, transforming.​
-- Add data-structures to match requirements of the receiving system.​
-- Hops​
-- Store output data in a dataset​
-
-***
-
-## Lesson 5
-
-Scope : Get data from a source system – through a pipe – in to a dataset in Sesam. ​
-
-i. Set up pipe​
-- Properties : Blocks  (Source, Transform, Pump)​
-- Name the pipe –  ```”<yourname>-<system>-<content>”​```
-- Select the source type from template​
-- Depending on PK, might have to add transform and ​
-```["copy", "*"]```, ​
-```["add", "_id", "_S.SOMEID"]```​
-
-ii. Run pipe and look at dataset.​
-
-
-***
-
-## Lesson 6
-​
-Scope : Add consents to a pipe with users ​
-
-- Add transformation to the global pipe​
-- Add  global properties​
-- Make decisions based on source data​
-- Namespaces usage​
-- Best Practices​
-
-***
-
-## Lesson 7
-
-​Scope : Create a new table in database (if it doesn't exist) when running output pipe ​
-
-- Create new pipe, add source as dataset, transform & SINK.​
-- Specify the database schema​
-- Look in the docs.​
-
-​
-***
-
-## Lesson 8
+## Lab 8
 
 Scope : Publishing data to Sink [external system/ endpoint]​
 
 - Create new pipe, add source as dataset, transform & SINK.​
 - Add timestamps (if needed, if supported)​
 - Push data out.​
+* Look in the "store-crm-endpoint" pipe and documentation for help.
 
 ***
 ​
