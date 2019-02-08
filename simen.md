@@ -22,10 +22,11 @@
 <img src="https://github.com/simenjorgensen/training/blob/master/importdata.png" height="290" width="650"> 
 
 3. Upload the file. Remember to check the box "Force upload (ignore validation errors)".
-Because the data is password encrypted we need to work around that. Go to **Variables** tab and paste 
+Because the data is password encrypted we need to work around that. Go to **Variables** tab and paste the code below inside the curly brackets.
 ```json
   "azure-person:original-or-hardcoded": "hardcoded",
   "crm-person:original-or-hardcoded": "hardcoded",
   "firebase-person:original-or-hardcoded": "hardcoded"
-````
-inside the curly brackets.
+```
+
+
