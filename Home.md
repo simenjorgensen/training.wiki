@@ -163,6 +163,7 @@ The ```”version”``` property refers to the version of the merge source. The 
 
 ### Merging through DTL
 
+We can merge entities in the transform with the ```["merge]``` function. This will aggregate its input properties as one entity.
 
 ***
 
