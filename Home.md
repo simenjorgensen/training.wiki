@@ -2,25 +2,25 @@
 ![<sesam logo](https://github.com/simenjorgensen/training/blob/master/sesamlogo.png)
 ***
 ## Table of contents
-[Introduction](https://github.com/simenjorgensen/training/wiki/SESAM#Introduction)\
-[Glossary](https://github.com/simenjorgensen/training/wiki/SESAM#Glossary)\
-[Prerequisite and Assumptions](https://github.com/simenjorgensen/training/wiki/SESAM#Prerequisite-and-Assumptions)\
-[Setting up](https://github.com/simenjorgensen/training/wiki/SESAM#setting-up-your-sesam-node)\
-[Create your first pipe](https://github.com/simenjorgensen/training/wiki/SESAM#create-your-first-pipe)\
-[Building Blocks of Sesam](https://github.com/simenjorgensen/training/wiki/SESAM#Building-Blocks-of-Sesam)\
-[Systems](https://github.com/simenjorgensen/training/wiki/SESAM#systems)\
-[Pipes](https://github.com/simenjorgensen/training/wiki/SESAM#pipes)\
-[Sources](https://github.com/simenjorgensen/training/wiki/SESAM#sources)\
-[Namespaces](https://github.com/simenjorgensen/training/wiki/SESAM#namespaces)\
-[Comparisons](https://github.com/simenjorgensen/training/wiki/SESAM#comparisons)\
-[Transformation](https://github.com/simenjorgensen/training/wiki/SESAM#transformation)\
-[Merge](https://github.com/simenjorgensen/training/wiki/SESAM#merge)\
-[Hops](https://github.com/simenjorgensen/training/wiki/SESAM#hops)\
-[Apply-hops](https://github.com/simenjorgensen/training/wiki/SESAM#apply-hops)\
-[Sinks](https://github.com/simenjorgensen/training/wiki/SESAM#sinks)\
-[Dependency Tracking](https://github.com/simenjorgensen/training/wiki/SESAM#dependency-tracking)\
-[More Examples](https://github.com/simenjorgensen/training/wiki/SESAM#more-examples)\
-[Notifications](https://github.com/simenjorgensen/training/wiki/SESAM#notifications)
+[Introduction](https://github.com/simenjorgensen/training/wiki/Home#Introduction)\
+[Glossary](https://github.com/simenjorgensen/training/wiki/Home#Glossary)\
+[Prerequisite and Assumptions](https://github.com/simenjorgensen/training/wiki/Home#Prerequisite-and-Assumptions)\
+[Setting up](https://github.com/simenjorgensen/training/wiki/Home#setting-up-your-sesam-node)\
+[Create your first pipe](https://github.com/simenjorgensen/training/wiki/Home#create-your-first-pipe)\
+[Building Blocks of Sesam](https://github.com/simenjorgensen/training/wiki/Home#Building-Blocks-of-Sesam)\
+[Systems](https://github.com/simenjorgensen/training/wiki/Home#systems)\
+[Pipes](https://github.com/simenjorgensen/training/wiki/Home#pipes)\
+[Sources](https://github.com/simenjorgensen/training/wiki/Home#sources)\
+[Namespaces](https://github.com/simenjorgensen/training/wiki/Home#namespaces)\
+[Comparisons](https://github.com/simenjorgensen/training/wiki/Home#comparisons)\
+[Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)\
+[Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)\
+[Hops](https://github.com/simenjorgensen/training/wiki/Home#hops)\
+[Apply-hops](https://github.com/simenjorgensen/training/wiki/Home#apply-hops)\
+[Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks)\
+[Dependency Tracking](https://github.com/simenjorgensen/training/wiki/Home#dependency-tracking)\
+[More Examples](https://github.com/simenjorgensen/training/wiki/Home#more-examples)\
+[Notifications](https://github.com/simenjorgensen/training/wiki/Home#notifications)
 ***
 ## Introduction
 Welcome to this introduction to Sesam! This is meant as a basic course and will guide you through what Sesam is, what it does and how it works.
