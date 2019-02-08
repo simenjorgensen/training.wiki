@@ -199,27 +199,7 @@ More comparisons are listed in the [documentation](https://docs.sesam.io/DTLRefe
 
 ***
 ## Transformation
-```json
-{
-  "_id": "test-pipe-person",
-  "type": "pipe",
-  "source": {
-    "type": "dataset",
-    "dataset": "crm-person"
-  },
- "transform": {
-    "type": "dtl",
-    "rules": {
-      "default": [
-        ["copy", "_id"]
-      ]
-    } 
-}
-```
-The ```dtl``` transform will receive source entities from the ```crm-person``` dataset. It will transform them and they’ll be written to the ```test-pipe-person``` dataset.\
-There are one named rule specified in the DTL transform: ```default```. The default rule is mandatory and is the one that is applied to the entities in the person dataset.\
-```["copy", "_id"]``` copies the ```_id``` property from the source entity to the target entity. If you want to copy all the properties from the source to the target you can write ```[“copy”,”*”]```.\
-It is inside the transformation you, among others, can add, remove, copy properties. Let’s look at some examples.
+
 ```json
 "transform": {
     "type": "dtl",
