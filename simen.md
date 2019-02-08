@@ -7,7 +7,7 @@
 
 
 2. Once you've signed up you'll see this page.
-<img src="https://github.com/simenjorgensen/training/blob/master/dashboard%20view.PNG" height="290" width="700"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/dashboard%20view.PNG" height="250" width="650"> 
 
 3. Click on Request private trail.
 
@@ -19,7 +19,7 @@
 
 2. Go into you Dev Node. Click on Datahub in the left menu, and select the **Tools** tab.
 
-<img src="https://github.com/simenjorgensen/training/blob/master/importdata.png" height="290" width="700"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/importdata.png" height="290" width="650"> 
 
 3. Upload the file. Remember to check the box "Force upload (ignore validation errors)".
 Because the data is password encrypted we need to work around that. Go to **Variables** tab and paste 
