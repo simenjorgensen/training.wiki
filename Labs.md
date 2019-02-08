@@ -88,5 +88,5 @@ Scope : Publishing data to Sink [external system/ endpoint]​
 
 ***
 ​
-
+For more exercises click [here]()
 ​
