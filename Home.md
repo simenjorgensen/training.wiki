@@ -163,7 +163,7 @@ The ```”version”``` property refers to the version of the merge source. The 
 
 ### Merging through DTL
 
-We can merge entities in the transform with the ```["merge]``` function. This will aggregate its input properties and 
+We can merge entities in the transform section (DTL) with the ```["merge]``` as a function. This will combine its input properties(for example Age,cellNumber and salary) into target dataset .
 ```
   ["merge",
             ["list", {
