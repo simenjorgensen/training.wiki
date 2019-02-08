@@ -15,6 +15,11 @@
 
 ### Import data
 
-1. Go into you Dev Node. Click on Datahub in the left menu, and select the tool tab.
+1. The first thing you need to do is to download the Training Node - config.json file from HERE.
+
+Go into you Dev Node. Click on Datahub in the left menu, and select the tool tab.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/importdata.png" height="290" width="700"> 
+
+Upload the file.
+
