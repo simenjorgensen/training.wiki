@@ -97,5 +97,6 @@ Scope : Publishing data to Sink [external system/ endpoint]​
 
 3. Use the dataset you created in exercise 2 as source. Add "FirstName", "LastName", "Gender", "Address", "ZipCode", "Email", "Birthday", "age-group". Filter so that you only get the people in the age-group "61-80 years old".
 
+4. Merge two datasets as source in pipe. In this exercise we don't want properties that have the same value to be shown in the output. Use ```["coalesce"]``` to do this.
 ***
 ​
