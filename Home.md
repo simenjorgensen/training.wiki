@@ -4,20 +4,20 @@
 ## Table of contents 
 [Introduction](https://github.com/simenjorgensen/training/wiki/Home#Introduction)\
 [Glossary](https://github.com/simenjorgensen/training/wiki/Home#Glossary)\
-[Prerequisite and Assumptions](https://github.com/simenjorgensen/training/wiki/Home#Prerequisite-and-Assumptions)\
-[Setting up](https://github.com/simenjorgensen/training/wiki/Home#setting-up-your-sesam-node)\
-[Creating our first pipe](https://github.com/simenjorgensen/training/wiki/Home#creating-our-first-pipe)\
-[Building Blocks of Sesam](https://github.com/simenjorgensen/training/wiki/Home#Building-Blocks-of-Sesam)\
-[Systems](https://github.com/simenjorgensen/training/wiki/Home#systems)\
-[Pipes](https://github.com/simenjorgensen/training/wiki/Home#pipes)\
-[Sources](https://github.com/simenjorgensen/training/wiki/Home#sources)\
-[Namespaces](https://github.com/simenjorgensen/training/wiki/Home#namespaces)\
-[Comparisons](https://github.com/simenjorgensen/training/wiki/Home#comparisons)\
-[Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)\
-[Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)\
-[Hops](https://github.com/simenjorgensen/training/wiki/Home#hops)\
-[Apply-hops](https://github.com/simenjorgensen/training/wiki/Home#apply-hops)\
-[Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks)\
+[Prerequisite for Installation](https://github.com/simenjorgensen/training/wiki/Home#Prerequisite-for-Installation)\
+[Setting up your Sesam](https://github.com/simenjorgensen/training/wiki/Home#Setting-up-your-Sesam)\
+[Implementation of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Implementation-of-some-basic -functions)\
+ 1.  [Creating our first pipe](https://github.com/simenjorgensen/training/wiki/Home#creating-our-first-pipe)\
+ 2.  [Systems](https://github.com/simenjorgensen/training/wiki/Home#systems)\
+ 3. [Pipes](https://github.com/simenjorgensen/training/wiki/Home#pipes)\
+ 4. [Sources](https://github.com/simenjorgensen/training/wiki/Home#sources)\
+ 5. [Namespaces](https://github.com/simenjorgensen/training/wiki/Home#namespaces)\
+ 6.[Comparisons](https://github.com/simenjorgensen/training/wiki/Home#comparisons)\
+ 7.[Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)\
+ 8.[Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)\
+ 9. [Hops](https://github.com/simenjorgensen/training/wiki/Home#hops)\
+ 10. [Apply-hops](https://github.com/simenjorgensen/training/wiki/Home#apply-hops)\
+ 11.[Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks)\
 [Dependency Tracking](https://github.com/simenjorgensen/training/wiki/Home#dependency-tracking)\
 [More Examples](https://github.com/simenjorgensen/training/wiki/Home#more-examples)\
 [Notifications](https://github.com/simenjorgensen/training/wiki/Home#notifications)
@@ -32,8 +32,9 @@ If you want to jump straight into Sesam and get hands-on you can go right to the
 **Datasets**   \: It consists of entities. Datasets also act as sources and are used as a source for to the transformation into new datasets.\
 <b>Entity </b>     \: Sesam uses an entity data model as the core representation of data. Each entity is a dictionary of key-value pairs.Each key is a string and the value can be either a literal value, a list or another dictionary.\
 **Pipe**         \: A pipe consists of a source, a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink.\
-<b>Sources</b>       \:  Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others.\
+**Pups**         \:A scheduler handles the mechanics of 'pumping' data from a source to a sink. It runs periodically or on a 'cron' schedule and reads entities from a data source and writes them to a data sink.
 <b>Sink</b>          \:Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.\
+<b>Sources</b>       \:  Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others.\
 <b>System</b>         \: A system component represents a computer system that can provide data entities. Its task is to provide common properties and services that can be used by several data sources, such as connection pooling, authentication settings, communication protocol settings and so on.\
 <b>Transformation</b>\: These are described using the Data Transformation Language (DTL). It is here you transform your data from many datasets to construct new entities into new datasets.
 
