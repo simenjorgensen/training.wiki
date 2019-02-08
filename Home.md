@@ -21,6 +21,8 @@
 [Notifications](https://github.com/simenjorgensen/training/wiki/SESAM#notifications)
 
 ***
+##Introduction
+
 
 ## Setting up your Sesam node
 blablabla
