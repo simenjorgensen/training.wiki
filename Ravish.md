@@ -34,10 +34,11 @@ If you want to jump straight into Sesam and get hands-on you can go right to the
 <b>Pipe</b>         \: A pipe consists of a source, a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink.\
 <b>Sources</b>       \:  Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others.\
 <b>Sink</b>          \:Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.\
-<b>system</b>         \: A system component represents a computer system that can provide data entities. Its task is to provide common properties and services that can be used by several data sources, such as connection pooling, authentication settings, communication protocol settings and so on.\
+<b>System</b>         \: A system component represents a computer system that can provide data entities. Its task is to provide common properties and services that can be used by several data sources, such as connection pooling, authentication settings, communication protocol settings and so on.\
 <b>Transformation</b>\: These are described using the Data Transformation Language (DTL). It is here you transform your data from many datasets to construct new entities into new datasets.\ 
 
-## Prerequisite and Assumptions
+## Prerequisite and Assumptions for Installation
+  You must sign up using the Sesam Portal to install Sesam. The default installation type is a cloud based installation, but it's also possible to install Sesam on-premise or in a local cloud environment. This document assumes a cloud based installation.You can also access an existing Sesam installation by registering in the Sesam Portal and obtaining an invitation from someone with management permissions for the existing installation.
 
 ## Setting up your Sesam node
 blablabla
