@@ -2,7 +2,10 @@
 ![<sesam logo](https://github.com/simenjorgensen/training/blob/master/sesamlogo.png)
 ***
 ## Table of contents
-[Setting up](https://github.com/simenjorgensen/training/wiki/SESAM#Introduction)\
+[Introduction](https://github.com/simenjorgensen/training/wiki/SESAM#Introduction)\
+[Glossary](https://github.com/simenjorgensen/training/wiki/SESAM#Glossary)\
+[Prerequisite and Assumptions](https://github.com/simenjorgensen/training/wiki/SESAM#Prerequisite and Assumptions)\
+
 [Setting up](https://github.com/simenjorgensen/training/wiki/SESAM#setting-up-your-sesam-node)\
 [Create your first pipe](https://github.com/simenjorgensen/training/wiki/SESAM#create-your-first-pipe)\
 [Building Blocks of Sesam](https://github.com/simenjorgensen/training/wiki/SESAM#Building-Blocks-of-Sesam)\
@@ -23,6 +26,9 @@
 ***
 ##Introduction
 
+##Glossary
+
+##Prerequisite and Assumptions
 
 ## Setting up your Sesam node
 blablabla
