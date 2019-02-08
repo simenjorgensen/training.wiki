@@ -6,7 +6,7 @@
 
 ![Pipe creation](https://github.com/simenjorgensen/training/blob/master/pipe%20config%20first%20pipe.PNG)
 
-3. Select System "system:sesam-node" and Provider "crm-person", then click Replace to add a pipe configuration from template
+3. Select System "system:sesam-node" and Provider "crm-person", then click "Replace" to add a pipe configuration from template
 
 4. Change the name of your pipe to "crm-person-myfirstpipe" in the pipe config
 
