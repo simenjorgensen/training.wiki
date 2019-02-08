@@ -16,7 +16,7 @@ Scope: Transforming data.
 * Create a new pipe​.
 * Use the ```"crm-person"``` as source.
 * Name it "[yourname]-crm-person".
-* Create a new property called "FullName" by using the functions ```"add"``` and ```"concat"```.
+* Create a new property called "FullName" by using the functions ```["add"]``` and ```["concat"]```.
 * Run pipe and look at dataset.​
 ​
 
@@ -28,7 +28,7 @@ Scope: Remove and add.
 * Use the source that contains the property "Personalnummer".
 * Copy all the properties.
 * Remove the property "Personalnummer".
-* By using the ```"add"``` function, add a new property called "Birthday" by using the ```"substring"```function.
+* By using the ```["add"]``` function, add a new property called "Birthday" by using the ```["substring"]```function.
 
 
 ***
@@ -40,7 +40,7 @@ Scope: Merge multiple datasets in source.​
 - Select source system: system:sesam-node.
 - Select provider type: merge prototype.​
 - Now list three datasets in the source followed by an alias (e.g. ```"crm-person crm"```, ```"firebase-person fir"``` and ```"azure-person azu"```).
-- Use ```"equality"``` to merge the datasets on matching values.
+- Use ```["equality"]``` to merge the datasets on matching values.
 - Set ```"identity"``` to ```"first"```.
 - Set ```"version"``` to 2​.
 - Add transform​.
@@ -54,7 +54,7 @@ Scope: Hops
 * Create new pipe. 
 * Select the dataset from Lab 4 as source. 
 * ```["copy" , "*"]```.
-* Add the property "kommunenavn" from "difi-postnummer" by using ```"hops"```.
+* Add the property "kommunenavn" from "difi-postnummer" by using ```["hops"]```.
 ***
 
 ## Lab 6
@@ -64,7 +64,7 @@ Scope: Apply-hops
 * Create new pipe. 
 * Select the dataset from Lab 5 as source. 
 * ```["copy" , "*"]```.
-* Add the property "poststed" from "difi-postnummer" by using ```"apply-hops"```.
+* Add the property "poststed" from "difi-postnummer" by using ```["apply-hops"]```.
 
 ***
 
@@ -91,9 +91,9 @@ Scope : Publishing data to Sink [external system/ endpoint]​
 ***
 ## More exercises
 
-1. Create a pipe that uses "crm-person" and "firebase-person" as source. Use the ```"if"``` function to check if the "FirstName" and the "GivenName" are equal. If so, remove "GivenName". 
+1. Create a pipe that uses "crm-person" and "firebase-person" as source. Use the ```["if"]``` function to check if the "FirstName" and the "GivenName" are equal. If so, remove "GivenName". 
 
-2. Create a pipe that use "firebase-person" as source. In the transform do an ```"apply-hops"``` with the "crm-person". In the new rule create a new property called "Birthyear" from the "Personalnummer" by adding "19" to the year in the "Personalnummer" (i.e. using ```"substring"```). Then add a property "age-group" and use the function ```"case"``` to group the entities by "Birthyear" (Check solutions for help).
+2. Create a pipe that use "firebase-person" as source. In the transform do an ```["apply-hops"]``` with the "crm-person". In the new rule create a new property called "Birthyear" from the "Personalnummer" by adding "19" to the year in the "Personalnummer" (i.e. using ```["substring"]```). Then add a property "age-group" and use the function ```["case"]``` to group the entities by "Birthyear" (Check solutions for help).
 
 3. Use the dataset you created in exercise 2 as source. Add "FirstName", "LastName", "Gender", "Address", "ZipCode", "Email", "Birthday", "age-group". Filter so that you only get the people in the age-group "61-80 years old".
 
