@@ -1,4 +1,4 @@
-## Lesson 1
+## Lab 1
 
 Scope: Get data from a source system – through a pipe – in to a dataset in Sesam.
 
@@ -10,7 +10,7 @@ Scope: Get data from a source system – through a pipe – in to a dataset in S
 ​
 ***
 
-## Lesson 2
+## Lab 2
 Scope: Transforming data.
 
 * Create a new pipe​.
@@ -21,7 +21,18 @@ Scope: Transforming data.
 ​
 
 ***
-## Lesson 3
+## Lab 3
+Scope: Remove and add.
+
+* Create a new pipe.
+* Use the source that contains the property "Personalnummer".
+* Copy all the properties.
+* Remove the property "Personalnummer".
+* By using the ```"add"``` function, add a new property called "Birthday" by using the ```"substring"```function.
+
+
+***
+## Lab 4
 
 Scope : Merge multiple datasets.​
 
