@@ -14,7 +14,7 @@ Scope: Get data from a source system – through a pipe – in to a dataset in S
 Scope: Transforming data.
 
 * Create a new pipe​.
-* Use the ```"firebase-person"``` as source.
+* Use the ```"crm-person"``` as source.
 * Name it "[yourname]-crm-person".
 * Create a new property called "FullName" by using the functions ```"add"``` and ```"concat"```.
 * Run pipe and look at dataset.​
