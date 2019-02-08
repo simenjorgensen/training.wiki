@@ -68,13 +68,12 @@ Scope: Apply-hops
 
 ***
 
-Lab 7
+## Lab 7
 
 Scope: Enhancing the Quality of data 
 
 * Create new pipe.
-* Select ... data from source. 
-* 
+* Select the properties you want in output dataset. 
 
 ***
 
