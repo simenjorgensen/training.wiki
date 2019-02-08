@@ -32,7 +32,7 @@ If you want to jump straight into Sesam and get hands-on you can go right to the
 **Datasets**   \: It consists of entities. Datasets also act as sources and are used as a source for to the transformation into new datasets.\
 <b>Entity </b>     \: Sesam uses an entity data model as the core representation of data. Each entity is a dictionary of key-value pairs.Each key is a string and the value can be either a literal value, a list or another dictionary.\
 **Pipe**         \: A pipe consists of a source, a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink.\
-**Pups**         \:A scheduler handles the mechanics of 'pumping' data from a source to a sink. It runs periodically or on a 'cron' schedule and reads entities from a data source and writes them to a data sink.
+**Pumps**         \:A scheduler handles the mechanics of 'pumping' data from a source to a sink. It runs periodically or on a 'cron' schedule and reads entities from a data source and writes them to a data sink.
 <b>Sink</b>          \:Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.\
 <b>Sources</b>       \:  Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others.\
 <b>System</b>         \: A system component represents a computer system that can provide data entities. Its task is to provide common properties and services that can be used by several data sources, such as connection pooling, authentication settings, communication protocol settings and so on.\
@@ -133,6 +133,27 @@ Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and `
 
 ### Lab
 You can now go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#Labs-2) to get some experience with transforming data through Labs 2 and 3.
+
+***
+We can create an aggregated dataset source that contains all the data from multiple dataset through using source type ```"merge"```. With this merge type we will join datasets through properties that have corresponding values across different datasets. The resulting aggregated dataset will contain entities with all the properties from the different datasets.
+
+This way you can for example combine a customer dataset with an order dataset through the ```"customer_id"``` and work with entities that contain both the customer info and that customer’s orders as seen below.
+```json
+  "source": {
+	"type": "merge",
+	"datasets": ["store-customer c", "store-orders o"],
+	"equality": [
+  	["eq", "c.id", "o.customer_id"]
+	],
+	"identity": "first",
+	"version": 2
+  }
+```
+With the ```“equality”``` property of the source we set the joining condition for the merge. The join expression ```["eq", "c.id", "o.customer_id"]``` will combine entities where the id from ```”store-customer”``` matches the ```”customer_id”```from ```"store-orders”```. Our source dataset will after the merge contain entities with data for both the customer and the orders registered to that customer.
+
+The ```“identity”``` property specifies the ID of the resulting entity. Set to ```“first”``` it will use a single ID value from one dataset. This ID will be copied from the first dataset that contains one, in the order that the datasets are listed in the ```“source”``` property. Set to ```“composite”``` it will instead make a custom id composed of all the different IDs in the datasets.
+
+The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
 
 ***
 
@@ -396,27 +417,7 @@ We can access multiple source datasets through the use of ```“union_datasets�
     "datasets": ["id-of-dataset1", "id-of-dataset2"],
 }
 ```
-We can create an aggregated dataset source that contains all the data from multiple dataset through using source type ```"merge"```. With this merge type we will join datasets through properties that have corresponding values across different datasets. The resulting aggregated dataset will contain entities with all the properties from the different datasets.
 
-This way you can for example combine a customer dataset with an order dataset through the ```"customer_id"``` and work with entities that contain both the customer info and that customer’s orders as seen below.
-```json
-  "source": {
-	"type": "merge",
-	"datasets": ["store-customer c", "store-orders o"],
-	"equality": [
-  	["eq", "c.id", "o.customer_id"]
-	],
-	"identity": "first",
-	"version": 2
-  }
-```
-With the ```“equality”``` property of the source we set the joining condition for the merge. The join expression ```["eq", "c.id", "o.customer_id"]``` will combine entities where the id from ```”store-customer”``` matches the ```”customer_id”```from ```"store-orders”```. Our source dataset will after the merge contain entities with data for both the customer and the orders registered to that customer.
-
-The ```“identity”``` property specifies the ID of the resulting entity. Set to ```“first”``` it will use a single ID value from one dataset. This ID will be copied from the first dataset that contains one, in the order that the datasets are listed in the ```“source”``` property. Set to ```“composite”``` it will instead make a custom id composed of all the different IDs in the datasets.
-
-The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
-
-***
 
 ## Pipes
 
