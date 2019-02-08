@@ -17,11 +17,11 @@
 
 1. The first thing you need to do is to download the Training Node - config.json file from HERE.
 
-Go into you Dev Node. Click on Datahub in the left menu, and select the **Tools** tab.
+2. Go into you Dev Node. Click on Datahub in the left menu, and select the **Tools** tab.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/importdata.png" height="290" width="700"> 
 
-Upload the file. Remember to check the box "Force upload (ignore validation errors)".
+3. Upload the file. Remember to check the box "Force upload (ignore validation errors)".
 Because the data is password encrypted we need to work around that. Go to **Variables** tab and paste 
 ```json
   "azure-person:original-or-hardcoded": "hardcoded",
