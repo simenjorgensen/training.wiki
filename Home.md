@@ -136,86 +136,6 @@ You can now go to the [Labs page](https://github.com/simenjorgensen/training/wik
 
 ***
 
-The system component has a couple of uses. Firstly it can be used to introspect the underlying system and provide back lists of possible ‘source’ or ‘sink’ targets.
-***
-
-## Sources
-
-Small numbers of entities can also be embedded directly in the configuration of the source in Sesam. There is also the option to set a conditional source that will access specific sources for different environments (i.e. development, staging and production) through environment variables.
-
-We will work with dataset sources in this guide, but there are many other types of sources that we can access from external systems. You can read more about these in the [source documentation](https://docs.sesam.io/configuration.html#sources).
-
-### Configuration
-Source definitions are made in the pipe config upon creating a new pipe. In the sample pipe configuration below we can see that the ```“sources”``` property defines the type of source. When working with dataset sources you also specify the name of the dataset. In the sample above we set the dataset reference to ```“crm-person”```.
-```
-{
-  "_id": "test-pipe-person",
-  "type": "pipe",
-  "source": {
-    "type": "dataset",
-    "dataset": "crm-person"
-  }
-}
-```
-We can access multiple source datasets through the use of ```“union_datasets”``` as seen below.
-```json
-  "source": {
-    "type": "union_datasets",
-    "datasets": ["id-of-dataset1", "id-of-dataset2"],
-}
-```
-We can create an aggregated dataset source that contains all the data from multiple dataset through using source type ```"merge"```. With this merge type we will join datasets through properties that have corresponding values across different datasets. The resulting aggregated dataset will contain entities with all the properties from the different datasets.
-
-This way you can for example combine a customer dataset with an order dataset through the ```"customer_id"``` and work with entities that contain both the customer info and that customer’s orders as seen below.
-```json
-  "source": {
-	"type": "merge",
-	"datasets": ["store-customer c", "store-orders o"],
-	"equality": [
-  	["eq", "c.id", "o.customer_id"]
-	],
-	"identity": "first",
-	"version": 2
-  }
-```
-With the ```“equality”``` property of the source we set the joining condition for the merge. The join expression ```["eq", "c.id", "o.customer_id"]``` will combine entities where the id from ```”store-customer”``` matches the ```”customer_id”```from ```"store-orders”```. Our source dataset will after the merge contain entities with data for both the customer and the orders registered to that customer.
-
-The ```“identity”``` property specifies the ID of the resulting entity. Set to ```“first”``` it will use a single ID value from one dataset. This ID will be copied from the first dataset that contains one, in the order that the datasets are listed in the ```“source”``` property. Set to ```“composite”``` it will instead make a custom id composed of all the different IDs in the datasets.
-
-The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
-
-***
-
-## Pipes
-
-Pipes are the driving components of Sesam and their configuration defines sources, data transformation and sinks.
-Below is a basic sample pipe configuration:
-```json
-{
-  "_id": "test-pipe-person",
-  "type": "pipe",
-  "source": {
-    "type": "dataset",
-    "dataset": "crm-person"
-  },
-  "transform": {
-    "type": "dtl",
-    "rules": {
-      "default": [
-        ["copy", "*"]
-      ]
-    }
-  }
-}
-```
-The first bracket in this code defines the pipe and it’s source. The ```“_id”``` property sets the name of the pipe and must be unique within a Sesam service instance. The ```“type”``` property is always set to ```“pipe”```. Note that the DTL is case sensitive. We will get back to the ```"transform"``` function later.
-
-
-This is what it looks like in the GUI:
-![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-06%20at%2015.56.09.png)
-As you can see there are some predefined templates for you select from. This will set up the configuration as shown above. 
-***
-
 ## Merge
 In this next section we will go through how you can merge (join) datasets in the transformation part of the configuration and the different types of merging.
 
@@ -454,6 +374,81 @@ In this example we want to create a SQL dataset containing data from the ```"crm
 
 
 ***
+***
+
+
+### Configuration
+Source definitions are made in the pipe config upon creating a new pipe. In the sample pipe configuration below we can see that the ```“sources”``` property defines the type of source. When working with dataset sources you also specify the name of the dataset. In the sample above we set the dataset reference to ```“crm-person”```.
+```
+{
+  "_id": "test-pipe-person",
+  "type": "pipe",
+  "source": {
+    "type": "dataset",
+    "dataset": "crm-person"
+  }
+}
+```
+We can access multiple source datasets through the use of ```“union_datasets”``` as seen below.
+```json
+  "source": {
+    "type": "union_datasets",
+    "datasets": ["id-of-dataset1", "id-of-dataset2"],
+}
+```
+We can create an aggregated dataset source that contains all the data from multiple dataset through using source type ```"merge"```. With this merge type we will join datasets through properties that have corresponding values across different datasets. The resulting aggregated dataset will contain entities with all the properties from the different datasets.
+
+This way you can for example combine a customer dataset with an order dataset through the ```"customer_id"``` and work with entities that contain both the customer info and that customer’s orders as seen below.
+```json
+  "source": {
+	"type": "merge",
+	"datasets": ["store-customer c", "store-orders o"],
+	"equality": [
+  	["eq", "c.id", "o.customer_id"]
+	],
+	"identity": "first",
+	"version": 2
+  }
+```
+With the ```“equality”``` property of the source we set the joining condition for the merge. The join expression ```["eq", "c.id", "o.customer_id"]``` will combine entities where the id from ```”store-customer”``` matches the ```”customer_id”```from ```"store-orders”```. Our source dataset will after the merge contain entities with data for both the customer and the orders registered to that customer.
+
+The ```“identity”``` property specifies the ID of the resulting entity. Set to ```“first”``` it will use a single ID value from one dataset. This ID will be copied from the first dataset that contains one, in the order that the datasets are listed in the ```“source”``` property. Set to ```“composite”``` it will instead make a custom id composed of all the different IDs in the datasets.
+
+The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
+
+***
+
+## Pipes
+
+Pipes are the driving components of Sesam and their configuration defines sources, data transformation and sinks.
+Below is a basic sample pipe configuration:
+```json
+{
+  "_id": "test-pipe-person",
+  "type": "pipe",
+  "source": {
+    "type": "dataset",
+    "dataset": "crm-person"
+  },
+  "transform": {
+    "type": "dtl",
+    "rules": {
+      "default": [
+        ["copy", "*"]
+      ]
+    }
+  }
+}
+```
+The first bracket in this code defines the pipe and it’s source. The ```“_id”``` property sets the name of the pipe and must be unique within a Sesam service instance. The ```“type”``` property is always set to ```“pipe”```. Note that the DTL is case sensitive. We will get back to the ```"transform"``` function later.
+
+
+This is what it looks like in the GUI:
+![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-06%20at%2015.56.09.png)
+As you can see there are some predefined templates for you select from. This will set up the configuration as shown above. 
+***
+
+
 ## Dependency Tracking
 Read about it [here](https://docs.sesam.io/concepts.html#dependency-tracking).
 
