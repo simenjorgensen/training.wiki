@@ -1,17 +1,27 @@
 ## Lesson 1
 
-Scope : Get data from a source system – through a pipe – in to a dataset in Sesam.
+Scope: Get data from a source system – through a pipe – in to a dataset in Sesam.
 
-(i). Set up pipe​
-- Properties : Blocks  (Source, Pump)​
-- Name the pipe –  ```”<yourname>-<system>-<content>”​```
-- Select the source type from template​
-
-(ii). Run pipe and look at dataset.​
+* Create a new pipe​.
+* Use the ```"firebase-person"``` as source.
+* Name it "[yourname]-firebase-person".
+* Add the transform and copy everything from the source.
+* Run pipe and look at dataset.​
 ​
 ***
 
 ## Lesson 2
+Scope: Transforming data.
+
+* Create a new pipe​.
+* Use the ```"firebase-person"``` as source.
+* Name it "[yourname]-crm-person".
+* Create a new property called "FullName" by using the functions ```"add"``` and ```"concat"```.
+* Run pipe and look at dataset.​
+​
+
+***
+## Lesson 3
 
 Scope : Merge multiple datasets.​
 
