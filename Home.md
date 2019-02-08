@@ -1,7 +1,7 @@
 # Getting started with
 ![<sesam logo](https://github.com/simenjorgensen/training/blob/master/sesamlogo.png)
 ***
-## Table of contents
+## Table of contents 
 [Introduction](https://github.com/simenjorgensen/training/wiki/Home#Introduction)\
 [Glossary](https://github.com/simenjorgensen/training/wiki/Home#Glossary)\
 [Prerequisite and Assumptions](https://github.com/simenjorgensen/training/wiki/Home#Prerequisite-and-Assumptions)\
@@ -29,7 +29,12 @@ Sesam is an Integration Platform that uses a unique Datahub approach for collect
 
 If you want to jump straight into Sesam and get hands-on you can go right to the set of exercises on this page and try them out. If you feel like you need some information before getting started you're on the right page. We'll link you to the exercises as we go along learning Sesam.
 ## Glossary
- ### Pipe 👍 
+ <b>Datasets </b>   \: It consists of entities. Datasets also act as sources and are used as a source for to the transformation into new datasets.\
+<b>Pipe</b>         \: A pipe consists of a source, a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink.\
+<b>Sources<b>       \:  Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others.
+<b>Sink<b>          \:
+<b>Transformation<b>\: These are described using the Data Transformation Language (DTL). It is here you transform your data from many datasets to construct new entities into new datasets. 
+
 ## Prerequisite and Assumptions
 
 ## Setting up your Sesam node
@@ -37,27 +42,16 @@ blablabla
 
 ### Create your first pipe
 
-
-## Building Blocks of Sesam
-Pipes is a key concept in Sesam. A pipe consists of a source, a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink. 
-
-Sources are configured to expose data as streams of entities from source systems such as REST APIs and SQL databases. We’ll revisit this later on.
-
-Let’s say you have an external source, for instance an SQL database. The data is piped into a dataset sink, which writes data into your dataset. This dataset consists of entities. Datasets also act as sources and are used as a source for to the transformation. 
-
-Transformations are described using the Data Transformation Language (DTL). It is here you transform your data from many datasets to construct new entities into new datasets. 
-
 For more on this see [documentation](https://docs.sesam.io/concepts.html#introduction). 
 ***
-## Systems
-A system is any database or API that could be used as a source of data Sesam or as the target of entities coming out of Sesam. The system components provide a way to represent the actual systems being connected, or integrated.
+
 
 The system component has a couple of uses. Firstly it can be used to introspect the underlying system and provide back lists of possible ‘source’ or ‘sink’ targets.
 ***
 
 ## Sources
 
-Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others. Small numbers of entities can also be embedded directly in the configuration of the source in Sesam. There is also the option to set a conditional source that will access specific sources for different environments (i.e. development, staging and production) through environment variables.
+Small numbers of entities can also be embedded directly in the configuration of the source in Sesam. There is also the option to set a conditional source that will access specific sources for different environments (i.e. development, staging and production) through environment variables.
 
 We will work with dataset sources in this guide, but there are many other types of sources that we can access from external systems. You can read more about these in the [source documentation](https://docs.sesam.io/configuration.html#sources).
 
