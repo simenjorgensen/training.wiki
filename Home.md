@@ -6,7 +6,7 @@
 [Glossary](https://github.com/simenjorgensen/training/wiki/Home#Glossary)\
 [Prerequisite for Installation](https://github.com/simenjorgensen/training/wiki/Home#Prerequisite-for-Installation)\
 [Setting up your Sesam](https://github.com/simenjorgensen/training/wiki/Home#Setting-up-your-Sesam)\
-[Implementation of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Implementation-of-some-basic -functions)\
+[Implementation of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Implementation-of-some-basic-functions)\
  1.  [Creating our first pipe](https://github.com/simenjorgensen/training/wiki/Home#creating-our-first-pipe)\
  2.  [Systems](https://github.com/simenjorgensen/training/wiki/Home#systems)\
  3. [Pipes](https://github.com/simenjorgensen/training/wiki/Home#pipes)\
