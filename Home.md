@@ -98,7 +98,7 @@ Because the data is password encrypted and we need to fix that. Go to **Variable
 
 We have now made our first pipe! Feel free to browse the different tabs of this pipe and explore. We can always find the pipe in the pipe list in our "Pipes" view.
 
-## Check out the Lab
+### Check out the Lab
 The [Labs page](https://github.com/simenjorgensen/training/wiki/Labs) let's you get more hands on with Sesam. Head over there and do the first task to get more experience creating a fresh pipe.
 ***
 ## Transformation
