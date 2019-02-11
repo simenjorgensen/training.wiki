@@ -1,3 +1,5 @@
+These tasks will make you familiar with the basics of data transformation with Sesam. We recommend keeping the [documentation](https://docs.sesam.io/DTLReferenceGuide.html) at hand to look up syntax and concepts when needed.
+
 ## Lab 1
 
 Scope: Get data from a dataset – through a pipe – into a new dataset in Sesam.
