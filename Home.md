@@ -98,7 +98,8 @@ Because the data is password encrypted and we need to fix that. Go to **Variable
 
 We have now made our first pipe! Feel free to browse the different tabs of this pipe and explore. We can always find the pipe in the pipe list in our "Pipes" view.
 
-
+## Check out the Lab
+The [Labs page](https://github.com/simenjorgensen/training/wiki/Labs) let's you get more hands on with Sesam. Head over there and do the first task to get more experience creating a fresh pipe.
 ***
 ## Transformation
 
@@ -133,8 +134,8 @@ Here we have the same system setup as before, but we have added some functions i
 
 Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables and refer to the source and the target respectively. 
 
-### Are you a curious developer, need lab? 
-You can now go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#Labs-2) to get some experience with transforming data through Labs 2 and 3.
+### More labtime 
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#Labs-2) to get try transforming data through tasks 2 and 3.
 
 ***
 ## Merge
