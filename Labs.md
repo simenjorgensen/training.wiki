@@ -89,7 +89,7 @@ Scope : Publishing data to Sink [external system/ endpoint]​
 ***
 ​
 ***
-## More exercises
+## More labs
 
 1. Create a pipe that uses "crm-person" and "firebase-person" as source. Use the ```["if"]``` function to check if the "FirstName" and the "GivenName" are equal. If so, remove "GivenName". 
 
