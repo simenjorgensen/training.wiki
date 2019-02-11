@@ -72,6 +72,8 @@ Because the data is password encrypted and we need to fix that. Go to **Variable
   "firebase-person:original-or-hardcoded": "hardcoded"
 ```
 
+4. Select **Pipes** in the menu on the left. Select the ```crm-person``` pipe and go to the **Config** tab. Run the pipe by hitting "ctrl + Enter". In the top right corner press **Start** then **Refresh**. It should look like the picture below. Do the same for the ```azure-person```, ```firebase-person``` and ```salesforce-userprofile```.
+
 ***
 
 ## Creating our first pipe
@@ -90,7 +92,7 @@ Because the data is password encrypted and we need to fix that. Go to **Variable
 
 6. Replace the ```"_id"``` value of the ```["copy"]``` property with ```"*"``` to copy all the input data into the output
 
-7. Hit ctrl + enter to run the config and observe that the all the entities seen in the "Source data" are also in the "Result" 
+7. Hit "ctrl + Enter" to run the config and observe that the all the entities seen in the "Source data" are also in the "Result" 
 
 8. Click "Save"
 
