@@ -2,25 +2,24 @@
 ![<sesam logo](https://github.com/simenjorgensen/training/blob/master/sesamlogo.png)
 ***
 ## Table of contents 
-[Introduction](https://github.com/simenjorgensen/training/wiki/Home#Introduction)\
-[Glossary](https://github.com/simenjorgensen/training/wiki/Home#Glossary)\
-[Prerequisite for Installation](https://github.com/simenjorgensen/training/wiki/Home#Prerequisite-for-Installation)\
-[Setting up your Sesam](https://github.com/simenjorgensen/training/wiki/Home#Setting-up-your-Sesam)\
-[Implementation of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Implementation-of-some-basic-functions)\
- 1.  [Creating our first pipe](https://github.com/simenjorgensen/training/wiki/Home#creating-our-first-pipe)\
- 2.  [Systems](https://github.com/simenjorgensen/training/wiki/Home#systems)\
- 3. [Pipes](https://github.com/simenjorgensen/training/wiki/Home#pipes)\
- 4. [Sources](https://github.com/simenjorgensen/training/wiki/Home#sources)\
- 5. [Namespaces](https://github.com/simenjorgensen/training/wiki/Home#namespaces)\
- 6. [Comparisons](https://github.com/simenjorgensen/training/wiki/Home#comparisons)\
- 7. [Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)\
- 8.[Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)\
- 9. [Hops](https://github.com/simenjorgensen/training/wiki/Home#hops)\
- 10. [Apply-hops](https://github.com/simenjorgensen/training/wiki/Home#apply-hops)\
- 11.[Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks)\
-[Dependency Tracking](https://github.com/simenjorgensen/training/wiki/Home#dependency-tracking)\
-[More Examples](https://github.com/simenjorgensen/training/wiki/Home#more-examples)\
-[Notifications](https://github.com/simenjorgensen/training/wiki/Home#notifications)
+[1. Introduction](https://github.com/simenjorgensen/training/wiki/Home#Introduction)\
+[2. Glossary](https://github.com/simenjorgensen/training/wiki/Home#Glossary)\
+[3. Prerequisite for Installation](https://github.com/simenjorgensen/training/wiki/Home#Prerequisite-for-Installation)\
+[4. Setting up your Sesam](https://github.com/simenjorgensen/training/wiki/Home#Setting-up-your-Sesam)\
+- [4.1 Sign up](https://github.com/simenjorgensen/training/wiki#sign-up)
+- [4.2 Import data](https://github.com/simenjorgensen/training/wiki#import-data)
+[5. Create your first pipe](https://github.com/simenjorgensen/training/wiki/Home#creating-your-first-pipe)
+- [5.1 Lab 1](https://github.com/simenjorgensen/training/wiki#check-out-the-lab)
+[6. Understanding of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Understanding-of-some-basic-functions)\
+- [6.1 Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)
+- [6.1.1 Lab 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
+- [6.2 Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)
+- [6.2.1 Merging sources](https://github.com/simenjorgensen/training/wiki#merging-sources)
+- [6.2.2 Merging with DTL](https://github.com/simenjorgensen/training/wiki#merging-with-dtl)
+- [6.3 Hops](https://github.com/simenjorgensen/training/wiki/Home#hops)
+- [6.4 Apply-hops](https://github.com/simenjorgensen/training/wiki/Home#apply-hops)
+- [6.4.1 Add or merge apply-hops?](https://github.com/simenjorgensen/training/wiki#should-i-add-or-merge-an-apply-hops)
+- [6.5 Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks)
 ***
 ## Introduction
 Welcome to this introduction to Sesam! This is meant as a basic course and will guide you through what Sesam is, what it does and how it works.
@@ -76,7 +75,7 @@ Because the data is password encrypted and we need to fix that. Go to **Variable
 
 ***
 
-## Creating our first pipe
+## Creating your first pipe
 
 1. Go into your new Sesam node
 
@@ -101,7 +100,10 @@ If you click "start" on the pipe it will run with the config you have created. A
 ### Check out the Lab
 The [Labs page](https://github.com/simenjorgensen/training/wiki/Labs) let's you get more hands on with Sesam. Head over there and do the first task to get more experience creating a fresh pipe.
 ***
-## Transformation
+
+
+## Understanding of some basic functions
+### Transformation
 
 ```json
 "transform": {
@@ -164,7 +166,7 @@ The ```“identity”``` property specifies the ID of the resulting entity. Set 
 
 The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
 
-### Merging through DTL
+### Merging with DTL
 
 We can merge entities in the transform section (DTL) with the ```["merge"]``` as a function. This will combine its input properties(for example Age, cellNumber and salary) into target dataset .
 ```
