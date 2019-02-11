@@ -166,6 +166,9 @@ The ```“identity”``` property specifies the ID of the resulting entity. Set 
 
 The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
 
+#### Labs
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-4) and do Labs 4.
+
 ### Merging with DTL
 
 We can merge entities in the transform section (DTL) with the ```["merge"]``` as a function. This will combine its input properties(for example Age, cellNumber and salary) into target dataset .
@@ -207,6 +210,9 @@ The ```["hops"]``` joins two datasets and return the records from first and matc
 ```
 In this transform we first copy everything from the dataset into the target. To do a ```["hops"]``` you first add a now property to the dataset. Then, in that ```["add"]``` you call on the ```["hops"]``` function. 
 
+### Labs
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-5) and do Labs 5.
+
 ## Apply-hops
 
 We also have another function called ```["apply-hops"]```. This is a combined ```["apply"]``` and ```["hops"]``` function. You can read more about the ```["apply"]``` function [here](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations).
@@ -229,6 +235,9 @@ We also have another function called ```["apply-hops"]```. This is a combined ``
 }
 ```
 This will retrieve orders from the hops expression and then transform them using the order transformation rule. The output is the transformed order entities.
+
+### Labs
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-6) and do Labs 6.
 ***
 
 ### Should I "add" or "merge" an apply-hops?
@@ -413,7 +422,7 @@ Let's look at an example:
 ```
 In this example we want to create a SQL dataset containing data from the ```"crm-store-zipfix"``` dataset. As you can see in the sink, we use the functions ```["blacklist"]``` and ```["whitelist"]```. These functions remove the properties we don't want in the sink and selects the ones we want, respectively. 
 
+### Labs
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7) and do the last two tasks, 7 and 8.
 
-
-***
 ***
