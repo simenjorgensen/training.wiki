@@ -10,7 +10,7 @@
 - [4.2 Import data](https://github.com/simenjorgensen/training/wiki#import-data)
 #### [5. Create your first pipe](https://github.com/simenjorgensen/training/wiki/Home#creating-your-first-pipe)
 - [5.1 Lab 1](https://github.com/simenjorgensen/training/wiki#check-out-the-lab)
-#### [6. Understanding of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Understanding-of-some-basic-functions)\
+#### [6. Understanding of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Understanding-of-some-basic-functions)
 - [6.1 Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)
 - [6.1.1 Lab 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
 - [6.2 Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)
