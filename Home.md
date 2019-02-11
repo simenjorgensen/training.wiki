@@ -293,7 +293,8 @@ Sinks are at the receiving end of pipes and are responsible for writing entities
 
 Sinks can support batching by implementing specific methods and accumulating entities in a buffer before writing the batch. The size of each batch can be specified using the batch_size property on the pipe. See the section on batching for more information. We also recommend that you read about the [sinks](https://docs.sesam.io/configuration.html#sinks) in the documentation.
 
-#### Example configuration of a sink that outputs to an SQL-database\
+#### Example configuration of a sink that outputs to an SQL-database.
+
 The outermost object would be your pipe configuration, which is omitted here for brevity:
 ```json
 {
@@ -405,7 +406,7 @@ Let's look at an example:
   "remove_namespaces": true
 }
 ```
-In this example we want to create a SQL dataset containing data from the ```"crm-store-zipfix"``` dataset. As you can see in the sink, we use the functions ```"blacklist"``` and ```"whitelist"```. These functions remove the properties we don't want in the sink and selects the ones we want, respectively. 
+In this example we want to create a SQL dataset containing data from the ```"crm-store-zipfix"``` dataset. As you can see in the sink, we use the functions ```["blacklist"]``` and ```["whitelist"]```. These functions remove the properties we don't want in the sink and selects the ones we want, respectively. 
 
 
 
