@@ -90,11 +90,9 @@ Because the data is password encrypted and we need to fix that. Go to **Variable
 
 5. Click "Add DTL transform" to add a transform property to your config
 
-6. Replace the ```"_id"``` value of the ```["copy"]``` property with ```"*"``` to copy all the input data into the output
+6. Hit "ctrl + Enter" to run the config and observe that the all the entities seen in the "Source data" are also in the "Result" 
 
-7. Hit "ctrl + Enter" to run the config and observe that the all the entities seen in the "Source data" are also in the "Result" 
-
-8. Click "Save"
+7. Click "Save"
 
 We have now made our first pipe! Feel free to browse the different tabs of this pipe and explore. We can always find the pipe in the pipe list in our "Pipes" view.
 
