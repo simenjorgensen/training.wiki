@@ -12,14 +12,18 @@
 - [5.1 Lab 1](https://github.com/simenjorgensen/training/wiki#check-out-the-lab)
 #### [6. Understanding of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Understanding-of-some-basic-functions)
 - [6.1 Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)
-- [6.1.1 Lab 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
+- [6.1.1 Labs 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
 - [6.2 Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)
 - [6.2.1 Merging sources](https://github.com/simenjorgensen/training/wiki#merging-sources)
-- [6.2.2 Merging with DTL](https://github.com/simenjorgensen/training/wiki#merging-with-dtl)
+- [6.2.2 Labs 4](https://github.com/simenjorgensen/training/wiki#labs-4)
+- [6.2.3 Merging with DTL](https://github.com/simenjorgensen/training/wiki#merging-with-dtl)
 - [6.3 Hops](https://github.com/simenjorgensen/training/wiki/Home#hops)
+- [6.3.2 Labs 5](https://github.com/simenjorgensen/training/wiki#labs-5)
 - [6.4 Apply-hops](https://github.com/simenjorgensen/training/wiki/Home#apply-hops)
-- [6.4.1 Add or merge apply-hops?](https://github.com/simenjorgensen/training/wiki#should-i-add-or-merge-an-apply-hops)
+- [6.4.1 Labs 6](https://github.com/simenjorgensen/training/wiki#labs-6)
+- [6.4.2 Add or merge apply-hops?](https://github.com/simenjorgensen/training/wiki#should-i-add-or-merge-an-apply-hops)
 - [6.5 Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks)
+- [6.5.2 Labs 7 and 8](https://github.com/simenjorgensen/training/wiki#labs-7-and-8)
 ***
 ## Introduction
 Welcome to this introduction to Sesam! This is meant as a basic course and will guide you through what Sesam is, what it does and how it works.
@@ -166,7 +170,7 @@ The ```“identity”``` property specifies the ID of the resulting entity. Set 
 
 The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
 
-#### Labs
+#### Labs 4
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-4) and do Labs 4.
 
 ### Merging with DTL
@@ -210,7 +214,7 @@ The ```["hops"]``` joins two datasets and return the records from first and matc
 ```
 In this transform we first copy everything from the dataset into the target. To do a ```["hops"]``` you first add a now property to the dataset. Then, in that ```["add"]``` you call on the ```["hops"]``` function. 
 
-### Labs
+### Labs 5
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-5) and do Labs 5.
 
 ## Apply-hops
@@ -236,7 +240,7 @@ We also have another function called ```["apply-hops"]```. This is a combined ``
 ```
 This will retrieve orders from the hops expression and then transform them using the order transformation rule. The output is the transformed order entities.
 
-### Labs
+### Labs 6
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-6) and do Labs 6.
 ***
 
@@ -422,7 +426,7 @@ Let's look at an example:
 ```
 In this example we want to create a SQL dataset containing data from the ```"crm-store-zipfix"``` dataset. As you can see in the sink, we use the functions ```["blacklist"]``` and ```["whitelist"]```. These functions remove the properties we don't want in the sink and selects the ones we want, respectively. 
 
-### Labs
+### Labs 7 and 8
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7) and do the last two tasks, 7 and 8.
 
 ***
