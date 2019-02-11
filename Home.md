@@ -156,6 +156,7 @@ Merging gives us an aggregated representation of two or more datasets​​.
 We can create an aggregated dataset source that contains all the data from multiple dataset through using source type ```"merge"```. With this merge type we will join datasets through properties that have corresponding values across different datasets. The resulting aggregated dataset will contain entities with all the properties from the different datasets.
 
 ![Database tables showing that only entities with some identical parameter value will combine into the same entity in our merged dataset](https://github.com/simenjorgensen/training/blob/master/db%20table%20after%20merge.PNG)
+When merging datasets we need to combine entities through identical values across datasets. In the image above we merge datasets A and B through their "lastname" properties and B and C through their "email" properties. As we can see, the resulting dataset will have "null" values in the fields that can not be populated through entities with matching values.
 
 This way you can for example combine a customer dataset with an order dataset through the ```"customer_id"``` and work with entities that contain both the customer info and that customer’s orders as seen below.
 ```json
