@@ -15,7 +15,8 @@
 - [6.1.1 Labs 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
 - [6.2 Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)
 - [6.2.1 Merging sources](https://github.com/simenjorgensen/training/wiki#merging-sources)
-- [6.2.2 Labs 4](https://github.com/simenjorgensen/training/wiki#labs-4)
+- [6.2.1.1 Namespace identifiers](https://github.com/simenjorgensen/training/wiki#Namespace-identifiers)
+- [6.2.1.2 Labs 4](https://github.com/simenjorgensen/training/wiki#labs-4)
 - [6.2.3 Merging with DTL](https://github.com/simenjorgensen/training/wiki#merging-with-dtl)
 - [6.3 Hops](https://github.com/simenjorgensen/training/wiki/Home#hops)
 - [6.3.2 Labs 5](https://github.com/simenjorgensen/training/wiki#labs-5)
@@ -173,7 +174,7 @@ The ```“identity”``` property specifies the ID of the resulting entity. Set 
 The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
 
 
-#### Namespaces
+#### Namespace identifiers
 
 In the configuration above we have given the datasets namespaces in the source config for easy referencing later. As we added the ```store-customer``` dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
 
