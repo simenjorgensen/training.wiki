@@ -60,11 +60,11 @@ If you want to jump straight into Sesam and get hands-on you can go right to the
 
 1. The first thing you need to do is to download the Training Node - config.json file from [here](https://github.com/simenjorgensen/training).
 
-2. Go into you Dev Node. Click on Datahub in the left menu, and select the **Tools** tab.
+2. Go into you Dev Node. Click on **Datahub** in the left menu, and select the **Tools** tab.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/importdata.png" height="290" width="650"> 
 
-3. Upload the file. Remember to check the box "Force upload (ignore validation errors)".
+3. Upload the file. Remember to check the box **"Force upload (ignore validation errors)"**.
 Because the data is password encrypted and we need to fix that. Go to **Variables** tab and paste the code below inside the curly brackets.
 ```json
   "azure-person:original-or-hardcoded": "hardcoded",
@@ -122,12 +122,12 @@ We have now made our first pipe! Feel free to browse the different tabs of this 
 ```
 Here we have the same system setup as before, but we have added some functions inside the transform. 
 - The ```["copy","*"]``` copies everything from the dataset into the sink.
-- The first ```"add"``` creates a new property named ```Type``` that has the value ```customer```.
-- The second ```"add"``` creates a new property named ```Firstname``` which is constructed by using the function  concatenate (```"concat"```).
-- The third ```"add"``` uses the function ```"lower"``` to make all characters lower case.
-- The fourth ```"add"``` uses the function ```"substring"``` to make a substring of the ```"FirstName"```.
-- The fifth ```"add"``` uses the function ```"concat"``` to combine the lower cased first name with the last name.
-- The ```"remove"``` function removes the selected property. 
+- The first ```["add"]``` creates a new property named ```Type``` that has the value ```customer```.
+- The second ```["add"]``` creates a new property named ```Firstname``` which is constructed by using the function  concatenate (```["concat"]```).
+- The third ```["add"]``` uses the function ```"lower"``` to make all characters lower case.
+- The fourth ```["add"]``` uses the function ```"substring"``` to make a substring of the ```"FirstName"```.
+- The fifth ```["add"]``` uses the function ```"concat"``` to combine the lower cased first name with the last name.
+- The ```["remove"]``` function removes the selected property. 
 
 Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables and refer to the source and the target respectively. 
 
