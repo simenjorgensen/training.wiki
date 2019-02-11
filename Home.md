@@ -90,11 +90,13 @@ Because the data is password encrypted and we need to fix that. Go to **Variable
 
 5. Click "Add DTL transform" to add a transform property to your config
 
-6. Hit "ctrl + Enter" to run the config and observe that the all the entities seen in the "Source data" are also in the "Result" 
+6. Hit "ctrl + Enter" to preview the result of the config and observe that the ´´´"_id"``` of the entity seen in the "Source data" is the same as the one in in the "Result" 
 
 7. Click "Save"
 
 We have now made our first pipe! Feel free to browse the different tabs of this pipe and explore. We can always find the pipe in the pipe list in our "Pipes" view.
+
+If you click "start" on the pipe it will run with the config you have created. After this you can find all the resulting entities in the "Output" tab of the pipe.
 
 ### Check out the Lab
 The [Labs page](https://github.com/simenjorgensen/training/wiki/Labs) let's you get more hands on with Sesam. Head over there and do the first task to get more experience creating a fresh pipe.
