@@ -77,6 +77,8 @@ Because the data is password encrypted and we need to fix that. Go to **Variable
 
 4. Select **Pipes** in the menu on the left. Select the ```crm-person``` pipe and go to the **Config** tab. Run the pipe by hitting "ctrl + Enter". In the top right corner press **Start** then **Refresh**. It should look like the picture below. Do the same for the ```azure-person```, ```firebase-person``` and ```salesforce-userprofile```.
 
+<img src="https://github.com/simenjorgensen/training/blob/master/CreateDatasets.png" height="370" width="700"> 
+
 ***
 
 ## Creating your first pipe
