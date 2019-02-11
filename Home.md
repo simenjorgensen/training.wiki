@@ -122,22 +122,22 @@ We have now made our first pipe! Feel free to browse the different tabs of this 
 ```
 Here we have the same system setup as before, but we have added some functions inside the transform. 
 - The ```["copy","*"]``` copies everything from the dataset into the sink.
-- The first ```["add"]``` creates a new property named ```Type``` that has the value ```customer```.
-- The second ```["add"]``` creates a new property named ```Firstname``` which is constructed by using the function  concatenate (```["concat"]```).
-- The third ```["add"]``` uses the function ```"lower"``` to make all characters lower case.
-- The fourth ```["add"]``` uses the function ```"substring"``` to make a substring of the ```"FirstName"```.
-- The fifth ```["add"]``` uses the function ```"concat"``` to combine the lower cased first name with the last name.
+- The first ```["add"]``` creates a new property named ```"Type"``` that has the value ```"customer"```.
+- The second ```["add"]``` creates a new property named ```"Firstname"``` which is constructed by using the function  concatenate (```["concat"]```).
+- The third ```["add"]``` uses the function ```["lower"]``` to make all characters lower case.
+- The fourth ```["add"]``` uses the function ```["substring"]``` to make a substring of the ```"FirstName"```.
+- The fifth ```["add"]``` uses the function ```["concat"]``` to combine the lower cased first name with the last name.
 - The ```["remove"]``` function removes the selected property. 
 
 Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables and refer to the source and the target respectively. 
 
-### Are you a curius developer, need lab? 
+### Are you a curious developer, need lab? 
 You can now go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#Labs-2) to get some experience with transforming data through Labs 2 and 3.
 
 ***
 ## Merge
 
-Merging gives us an aggregated representation of twp or more datasets​​.
+Merging gives us an aggregated representation of two or more datasets​​.
 
 ### Merging sources
 
@@ -163,7 +163,7 @@ The ```”version”``` property refers to the version of the merge source. The 
 
 ### Merging through DTL
 
-We can merge entities in the transform section (DTL) with the ```["merge"]``` as a function. This will combine its input properties(for example Age,cellNumber and salary) into target dataset .
+We can merge entities in the transform section (DTL) with the ```["merge"]``` as a function. This will combine its input properties(for example Age, cellNumber and salary) into target dataset .
 ```
     ["merge",
             ["list", {
@@ -181,7 +181,7 @@ We will later see  the use of the ```["merge"]``` function in combination with f
 
 
 ## Hops
-The ```"hops"```  joins two datasets and return the records from first and matched with second dataset.
+The ```["hops"]``` joins two datasets and return the records from first and matched with second dataset.
 ```json
 "transform": {​
     "type": "dtl",​
@@ -200,11 +200,11 @@ The ```"hops"```  joins two datasets and return the records from first and match
     }
   }​
 ```
-In this transform we first copy everything from the dataset into the target. To do a ```"hops"``` you first add a now property to the dataset. Then, in that ```"add"``` you call on the ```"hops"``` function. 
+In this transform we first copy everything from the dataset into the target. To do a ```["hops"]``` you first add a now property to the dataset. Then, in that ```["add"]``` you call on the ```["hops"]``` function. 
 
 ## Apply-hops
 
-We also have another function called ```"apply-hops"```. This is a combined ```"apply"``` and ```"hops"``` function. You can read more about the ```"apply"``` function [here](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations).
+We also have another function called ```["apply-hops"]```. This is a combined ```["apply"]``` and ```["hops"]``` function. You can read more about the ```["apply"]``` function [here](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations).
 
 ```json
 "rules": {
@@ -228,8 +228,8 @@ This will retrieve orders from the hops expression and then transform them using
 
 ### Should I "add" or "merge" an apply-hops?
 
-As you can see in the examples below we want to add the "City" and "Municipality" from another dataset to the source. In the two examples we have the same source but the difference lie in how we use the ```"apply-hops"```.
-In the first case we ```"add"``` a new property called ```"order-data"``` which you can see in the results creates a dictionary containing "City" and "Municipality" in ```"order-data"```. 
+As you can see in the examples below we want to add the "City" and "Municipality" from another dataset to the source. In the two examples we have the same source but the difference lie in how we use the ```["apply-hops"]```.
+In the first case we ```["add"]``` a new property called ```"order-data"``` which you can see in the results creates a dictionary containing "City" and "Municipality" in ```"order-data"```. 
 ```json
   "transform": {
     "type": "dtl",
@@ -257,7 +257,7 @@ In the first case we ```"add"``` a new property called ```"order-data"``` which 
 Results:
 ![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-07%20at%2012.00.51.png)
 ***
-In the second example, instead of adding the ```"apply-hops"```, we use ```"merge"```. This will add the "City" and "Municipality" as properties in the source. 
+In the second example, instead of adding the ```["apply-hops"]```, we use ```["merge"]```. This will add the "City" and "Municipality" as properties in the source. 
 
 
 ```json
