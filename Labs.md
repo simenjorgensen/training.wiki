@@ -1,3 +1,4 @@
+## Welcome to the lab!
 These tasks will make you familiar with the basics of data transformation with Sesam. We recommend keeping the [documentation](https://docs.sesam.io/DTLReferenceGuide.html) at hand to look up syntax and concepts when needed.
 
 ## Lab 1
