@@ -1,6 +1,6 @@
 ## Lab 1
 
-Scope: Get data from a source system – through a pipe – in to a dataset in Sesam.
+Scope: Get data from a dataset – through a pipe – into a new dataset in Sesam.
 
 * Create a new pipe​.
 * Use the ```"firebase-person"``` as source.
