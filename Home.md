@@ -96,7 +96,7 @@ Because the data is password encrypted and we need to fix that. Go to **Variable
 
 8. Click "Save"
 
-We have now made our first pipe! Feel free to browse the different tabs of this pipe and explore. We can always find the pipe in the pipi list in our "Pipes" view.
+We have now made our first pipe! Feel free to browse the different tabs of this pipe and explore. We can always find the pipe in the pipe list in our "Pipes" view.
 
 
 ***
