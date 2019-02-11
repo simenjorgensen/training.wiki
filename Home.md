@@ -172,6 +172,14 @@ The ```“identity”``` property specifies the ID of the resulting entity. Set 
 
 The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
 
+
+#### Namespaces
+
+In the configuration above we have given the datasets namespaces in the source config for easy referencing later. As we added the ```store-customer``` dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
+
+You can read about more types of sources and how to use them in the source documentation.
+
+
 #### Labs 4
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-4) and do Labs 4.
 
