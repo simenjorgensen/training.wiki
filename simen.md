@@ -30,6 +30,9 @@ Because the data is password encrypted we need to work around that. Go to **Vari
 ```
 
 
+<img src="https://github.com/simenjorgensen/training/blob/master/CreateDatasets.png" height="370" width="700"> 
+
+
 
 ## Transform
 ```json
