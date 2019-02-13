@@ -24,7 +24,7 @@
 - [6.4.1 Labs 6](https://github.com/simenjorgensen/training/wiki#labs-6)
 - [6.4.2 Add or merge apply-hops?](https://github.com/simenjorgensen/training/wiki#should-i-add-or-merge-an-apply-hops)
 - [6.5 Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks)
-- [6.5.1 Sinks](https://github.com/simenjorgensen/training/wiki/Home#CSV-endpoint-sink)
+- [6.5.1 CSV endpoint sink](https://github.com/simenjorgensen/training/wiki/Home#CSV-endpoint-sink)
 - [6.5.2 Labs 7 and 8](https://github.com/simenjorgensen/training/wiki#labs-7-and-8)
 ***
 ## Introduction
