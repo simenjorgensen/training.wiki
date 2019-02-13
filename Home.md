@@ -338,7 +338,19 @@ Sinks are at the receiving end of pipes and are responsible for writing entities
 
 Sinks can support batching by implementing specific methods and accumulating entities in a buffer before writing the batch. The size of each batch can be specified using the batch_size property on the pipe. See the section on batching for more information. We also recommend that you read about the [sinks](https://docs.sesam.io/configuration.html#sinks) in the documentation.
 
-#### Example configuration of a sink that outputs to an SQL-database.
+### CSV endpoint sink
+We will first look at setting up a sink to expose the output for a .csv (comma separated values) file.
+```
+"sink": {
+  "type": "csv_endpoint",
+  "columns": ["_id", "lastname", address"],
+  "filename": "test.csv"
+}
+```
+The sink config can include more parameters, but their default values are OK for our example and do not need to be listed and changed. For example ```"delimiter"```is set as ```","``` by default. The values listed in ```"columns"``` correspond to values in the output of the DTL.
+
+
+### Example configuration of a sink that outputs to an SQL-database.
 
 The outermost object would be your pipe configuration, which is omitted here for brevity:
 ```json
