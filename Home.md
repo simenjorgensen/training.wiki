@@ -340,7 +340,7 @@ Sinks are at the receiving end of pipes and are responsible for writing entities
 Sinks can support batching by implementing specific methods and accumulating entities in a buffer before writing the batch. The size of each batch can be specified using the batch_size property on the pipe. See the section on batching for more information. We also recommend that you read about the [sinks](https://docs.sesam.io/configuration.html#sinks) in the documentation.
 
 ### CSV endpoint sink
-We will first look at setting up a sink to expose the output for a .csv (comma separated values) file.
+We will first look at setting up a sink to expose the output for a .csv (comma separated values) file. The CSV endpoint sink does not support pumping and the batching explained above. The only way to have entities flow through the pipe is by requesting the output as explained below.
 ```
 "sink": {
   "type": "csv_endpoint",
