@@ -471,9 +471,83 @@ In this example we want to create a SQL dataset containing data from the ```"crm
 ### Labs 7 and 8
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7) and do the last two tasks, 7 and 8.
 
+
 ***
 
-## CSV source to CSV sink
-We can also use other sources that the embedded data used previously. Let's have a look at how we can use a CSV-file as the source, do something with the data, then push it back out to a CSV.
+## SQL table to CSV file
+
+In this next chapter we will walk you through the steps of using a SQL database as a source and create a CSV endpoint. First, if you don't have access to a SQL server you can sign up at [ElephantSQL](https://elephantsql.com) and select free trail. 
+
+Once you've set up you account click on details in the left menu. It should look like this:
+<img src="https://github.com/simenjorgensen/training/blob/master/Elephant_SQL.png" height="400" width="600"> 
+
+Now you are ready to create a new system. In [Sesam](https://portal.sesam.io/) go to **Systems** and select **New system**. In the **Choose template** select ```postgresql prototype``` (Because we're using ElephantSQL. Will be different for other sources). 
+
+To fill inn the ```"database"```, ```"host"```, ```"password"``` and ```"username"``` go to your ElephantSQL and select details. From the figure above you'll see that you have the **Server**, **User & Default database** and **Password**. 
+
+In the ```"_id"``` you'll create the name of the system (the same as creating a pipe). 
+- ```"type"```: "system:postgresql" 
+- ```"database"```: **User & Default database** 
+- ```"host"```: **Server**
+- ```"password"```: **Password**
+- ```"username"```: **User & Default database**
+
+### Using secrets
+
+<img src="https://github.com/simenjorgensen/training/blob/master/new_system2.png" height="400" width="600">
+
+As you can see we are using secrets for the database, password and username. To do this go into the **Secrets** tab, click **Add secret**, give it a name (e.g. "password" for the password and "username" for the username) and paste the values from ElephantSQL. Read more about secrets [here](https://docs.sesam.io/security.html).
+
+### Creating a table in the database
+
+Until now your database has been empty. If you are not familiar with SQL do not worry. We have created some sample data for you. In ElephantSQL, click on **Browser** in the left menu. 
+
+<img src="https://github.com/simenjorgensen/training/blob/master/elephantQuery.png" height="150" width="700">
+
+1. Copy/paste:
+```
+CREATE TABLE EmployeeTable (
+id SERIAL PRIMARY KEY,
+firstname varchar(40),
+lastname varchar(40),
+DateOfBirth varchar(10),
+Address varchar(40),
+Sallary int,
+Department varchar(40)
+);
+```
+Then click on **Execute**.
+
+2. Copy/paste:
+```
+INSERT INTO EmployeeTable (id, firstname ,lastname ,DateOfBirth ,address,Sallary,Department)
+VALUES (1,'Larry','Johnson','27-05-1989','Country road 1',58000,'Sales'),
+(2,'Mike', 'Jensen','05-27-1989','Upper street 3',62000, 'Marketing'),
+(3,'Hannah', 'Jackson','10-12-1982','East road 5',60000,'Production'),
+(4,'Phillip', 'Blackstone','08-02-1978','Sourt Street 23',49000,'Sales'),
+(5,'Otto', 'Greene','03-20-1969','North street 65',48000,'HR'),
+(6,'Siri', 'Stone','03-05-1989','Middle street 5',62000, 'Marketing'),
+(7,'Olav', 'Olsen','11-30-1989','Down street 2',54000, 'Accounting');
+```
+
+Then click on **Execute**. We have now created a sample table with some properties with values. 
+
+Head back to your Dev node. Now you can create a new pipe that pulls this table from the database. 
+
+<img src="https://github.com/simenjorgensen/training/blob/master/new-pipe-db.png" height="400" width="500">
+
+You are now free to transform the data as you want, but we will just go straight to the sink here. 
+
+### CSV sink
+
+See section [6.5.1 CSV endpoint sink](https://github.com/simenjorgensen/training/wiki/Home#CSV-endpoint-sink). 
+<img src="https://github.com/simenjorgensen/training/blob/master/csv-endpoint.png" height="400" width="500">
+
+There are multiple ways of viewing the data. The simplest is to download the 
+
+
+
+
+
 
 
