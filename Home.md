@@ -481,9 +481,9 @@ Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7
 
 ## SQL table to CSV file
 
-In this next chapter we will walk you through the steps of using a SQL database as a source and create a CSV endpoint. First, if you don't have access to a SQL server you can sign up at [ElephantSQL](https://elephantsql.com) and select free trail. 
+In this next chapter we will walk you through the steps of using a SQL database as a source and create a CSV endpoint. First, if you don't have access to a SQL server you can sign up at [ElephantSQL](https://elephantsql.com) and select a free trial. 
 
-Once you've set up you account click on details in the left menu. It should look like this:
+Once you've set up you account click on **details** in the left menu. It should look like this:
 <img src="https://github.com/simenjorgensen/training/blob/master/Elephant_SQL.png" height="400" width="600"> 
 
 Now you are ready to create a new system. In [Sesam](https://portal.sesam.io/) go to **Systems** and select **New system**. In the **Choose template** select ```postgresql prototype``` (Because we're using ElephantSQL. Will be different for other sources). 
@@ -541,7 +541,7 @@ Head back to your Dev node. Now you can create a new pipe that pulls this table 
 
 <img src="https://github.com/simenjorgensen/training/blob/master/new-pipe-db.png" height="400" width="500">
 
-You are now free to transform the data as you want, but we will just go straight to the sink here. 
+You are now free to transform the data as you want, but it is not needed and will be omitted here. 
 
 ### CSV sink
 
