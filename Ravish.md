@@ -2,25 +2,30 @@
 ![<sesam logo](https://github.com/simenjorgensen/training/blob/master/sesamlogo.png)
 ***
 ## Table of contents 
-[Introduction](https://github.com/simenjorgensen/training/wiki/Home#Introduction)\
-[Glossary](https://github.com/simenjorgensen/training/wiki/Home#Glossary)\
-[Prerequisite and Assumptions](https://github.com/simenjorgensen/training/wiki/Home#Prerequisite-and-Assumptions)\
-[Setting up](https://github.com/simenjorgensen/training/wiki/Home#setting-up-your-sesam-node)\
-[Create your first pipe](https://github.com/simenjorgensen/training/wiki/Home#create-your-first-pipe)\
-[Building Blocks of Sesam](https://github.com/simenjorgensen/training/wiki/Home#Building-Blocks-of-Sesam)\
-[Systems](https://github.com/simenjorgensen/training/wiki/Home#systems)\
-[Pipes](https://github.com/simenjorgensen/training/wiki/Home#pipes)\
-[Sources](https://github.com/simenjorgensen/training/wiki/Home#sources)\
-[Namespaces](https://github.com/simenjorgensen/training/wiki/Home#namespaces)\
-[Comparisons](https://github.com/simenjorgensen/training/wiki/Home#comparisons)\
-[Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)\
-[Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)\
-[Hops](https://github.com/simenjorgensen/training/wiki/Home#hops)\
-[Apply-hops](https://github.com/simenjorgensen/training/wiki/Home#apply-hops)\
-[Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks)\
-[Dependency Tracking](https://github.com/simenjorgensen/training/wiki/Home#dependency-tracking)\
-[More Examples](https://github.com/simenjorgensen/training/wiki/Home#more-examples)\
-[Notifications](https://github.com/simenjorgensen/training/wiki/Home#notifications)
+#### [1. Introduction](https://github.com/simenjorgensen/training/wiki/Home#Introduction)
+#### [2. Glossary](https://github.com/simenjorgensen/training/wiki/Home#Glossary)
+#### [3. Prerequisite for Installation](https://github.com/simenjorgensen/training/wiki/Home#Prerequisite-for-Installation)
+#### [4. Setting up your Sesam](https://github.com/simenjorgensen/training/wiki/Home#Setting-up-your-Sesam)
+- [4.1 Sign up](https://github.com/simenjorgensen/training/wiki#sign-up)
+- [4.2 Import data](https://github.com/simenjorgensen/training/wiki#import-data)
+#### [5. Create your first pipe](https://github.com/simenjorgensen/training/wiki/Home#creating-your-first-pipe)
+- [5.1 Lab 1](https://github.com/simenjorgensen/training/wiki#check-out-the-lab)
+#### [6. Understanding of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Understanding-of-some-basic-functions)
+- [6.1 Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)
+- [6.1.1 Labs 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
+- [6.2 Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)
+- [6.2.1 Merging sources](https://github.com/simenjorgensen/training/wiki#merging-sources)
+- [6.2.1.1 Namespace identifiers](https://github.com/simenjorgensen/training/wiki#Namespace-identifiers)
+- [6.2.1.2 Labs 4](https://github.com/simenjorgensen/training/wiki#labs-4)
+- [6.2.3 Merging with DTL](https://github.com/simenjorgensen/training/wiki#merging-with-dtl)
+- [6.3 Hops](https://github.com/simenjorgensen/training/wiki/Home#hops)
+- [6.3.2 Labs 5](https://github.com/simenjorgensen/training/wiki#labs-5)
+- [6.4 Apply-hops](https://github.com/simenjorgensen/training/wiki/Home#apply-hops)
+- [6.4.1 Labs 6](https://github.com/simenjorgensen/training/wiki#labs-6)
+- [6.4.2 Add or merge apply-hops?](https://github.com/simenjorgensen/training/wiki#should-i-add-or-merge-an-apply-hops)
+- [6.5 Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks)
+- [6.5.1 CSV endpoint sink](https://github.com/simenjorgensen/training/wiki/Home#CSV-endpoint-sink)
+- [6.5.2 Labs 7 and 8](https://github.com/simenjorgensen/training/wiki#labs-7-and-8)
 ***
 ## Introduction
 Welcome to this introduction to Sesam! This is meant as a basic course and will guide you through what Sesam is, what it does and how it works.
@@ -29,18 +34,19 @@ Sesam is an Integration Platform that uses a unique Datahub approach for collect
 
 If you want to jump straight into Sesam and get hands-on you can go right to the set of exercises on this page and try them out. If you feel like you need some information before getting started you're on the right page. We'll link you to the exercises as we go along learning Sesam.
 ## Glossary
-**Datasets**   \: It consists of entities. Datasets also act as sources and are used as a source for to the transformation into new datasets.\
-<b>Entity </b>     \: Sesam uses an entity data model as the core representation of data. Each entity is a dictionary of key-value pairs.Each key is a string and the value can be either a literal value, a list or another dictionary.\
+**Datasets**   \: Sesam stores its data as datasets that consist of entities. Datasets are used as sources for data transformation and stored as new datasets and sources for delivering data to target systems (endpoints).\
+**Entity**     \: Sesam uses an entity data model as the core representation of data. Each entity is a dictionary of key-value pairs. Each key is a string and the value can be either a literal value, a list or another dictionary.\
 **Pipe**         \: A pipe consists of a source, a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink.\
-<b>Sources</b>       \:  Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others.\
-<b>Sink</b>          \:Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.\
-<b>System</b>         \: A system component represents a computer system that can provide data entities. Its task is to provide common properties and services that can be used by several data sources, such as connection pooling, authentication settings, communication protocol settings and so on.\
-<b>Transformation</b>\: These are described using the Data Transformation Language (DTL). It is here you transform your data from many datasets to construct new entities into new datasets.\ 
+**Pumps**         \:A scheduler handles the mechanics of 'pumping' data from a source to a sink. It runs periodically or on a 'cron' schedule and reads entities from a data source and writes them to a data sink.\
+**Sink**          \:Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.\
+**Sources**       \:  Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others.\
+**System**         \: A system component represents a computer system that can provide data entities. Its task is to provide common properties and services that can be used by several data sources, such as connection pooling, authentication settings, communication protocol settings and so on.\
+**Transformation**\: These are described using the Data Transformation Language (DTL). It is here you transform your data from many datasets to construct new entities into new datasets.
 
-## Prerequisite and Assumptions for Installation
-  You must sign up using the Sesam Portal to install Sesam. The default installation type is a cloud based installation, but it's also possible to install Sesam on-premise or in a local cloud environment. This document assumes a cloud based installation.You can also access an existing Sesam installation by registering in the Sesam Portal and obtaining an invitation from someone with management permissions for the existing installation.
+## Prerequisite for Installation
+  You must sign up using the Sesam Portal to install Sesam. The default installation type is a cloud based installation, but it's also possible to install Sesam on-premise or in a local cloud environment. This document assumes a cloud based installation.You can also access an existing Sesam installation by registering in the [Sesam Portal](https://portal.sesam.io/) and obtaining an invitation from someone with management permissions for the existing installation.
 
-## Setting up your Sesam node
+## Setting up your Sesam 
 
 ### Sign up
 
@@ -59,147 +65,54 @@ If you want to jump straight into Sesam and get hands-on you can go right to the
 
 1. The first thing you need to do is to download the Training Node - config.json file from [here](https://github.com/simenjorgensen/training).
 
-2. Go into you Dev Node. Click on Datahub in the left menu, and select the **Tools** tab.
+2. Go into you Dev Node. Click on **Datahub** in the left menu, and select the **Tools** tab.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/importdata.png" height="290" width="650"> 
 
-3. Upload the file. Remember to check the box "Force upload (ignore validation errors)".
-Because the data is password encrypted we need to work around that. Go to **Variables** tab and paste the code below inside the curly brackets.
+3. Upload the file. Remember to check the box **"Force upload (ignore validation errors)"**.
+Because the data is password encrypted and we need to fix that. Go to **Variables** tab and paste the code below inside the curly brackets.
 ```json
   "azure-person:original-or-hardcoded": "hardcoded",
   "crm-person:original-or-hardcoded": "hardcoded",
   "firebase-person:original-or-hardcoded": "hardcoded"
 ```
 
-***
+4. Select **Pipes** in the menu on the left. Select the ```crm-person``` pipe and go to the **Config** tab. Run the pipe by hitting "ctrl + Enter". In the top right corner press **Start** then **Refresh**. It should look like the picture below. Do the same for the ```azure-person```, ```firebase-person``` and ```salesforce-userprofile```.
 
-### Create your first pipe
-
-For more on this see [documentation](https://docs.sesam.io/concepts.html#introduction). 
-***
-
-
-The system component has a couple of uses. Firstly it can be used to introspect the underlying system and provide back lists of possible ‘source’ or ‘sink’ targets.
-***
-
-## Sources
-
-Small numbers of entities can also be embedded directly in the configuration of the source in Sesam. There is also the option to set a conditional source that will access specific sources for different environments (i.e. development, staging and production) through environment variables.
-
-We will work with dataset sources in this guide, but there are many other types of sources that we can access from external systems. You can read more about these in the [source documentation](https://docs.sesam.io/configuration.html#sources).
-
-### Configuration
-Source definitions are made in the pipe config upon creating a new pipe. In the sample pipe configuration below we can see that the ```“sources”``` property defines the type of source. When working with dataset sources you also specify the name of the dataset. In the sample above we set the dataset reference to ```“crm-person”```.
-```
-{
-  "_id": "test-pipe-person",
-  "type": "pipe",
-  "source": {
-    "type": "dataset",
-    "dataset": "crm-person"
-  }
-}
-```
-We can access multiple source datasets through the use of ```“union_datasets”``` as seen below.
-```json
-  "source": {
-    "type": "union_datasets",
-    "datasets": ["id-of-dataset1", "id-of-dataset2"],
-}
-```
-We can create an aggregated dataset source that contains all the data from multiple dataset through using source type ```"merge"```. With this merge type we will join datasets through properties that have corresponding values across different datasets. The resulting aggregated dataset will contain entities with all the properties from the different datasets.
-
-This way you can for example combine a customer dataset with an order dataset through the ```"customer_id"``` and work with entities that contain both the customer info and that customer’s orders as seen below.
-```json
-  "source": {
-	"type": "merge",
-	"datasets": ["store-customer c", "store-orders o"],
-	"equality": [
-  	["eq", "c.id", "o.customer_id"]
-	],
-	"identity": "first",
-	"version": 2
-  }
-```
-With the ```“equality”``` property of the source we set the joining condition for the merge. The join expression ```["eq", "c.id", "o.customer_id"]``` will combine entities where the id from ```”store-customer”``` matches the ```”customer_id”```from ```"store-orders”```. Our source dataset will after the merge contain entities with data for both the customer and the orders registered to that customer.
-
-The ```“identity”``` property specifies the ID of the resulting entity. Set to ```“first”``` it will use a single ID value from one dataset. This ID will be copied from the first dataset that contains one, in the order that the datasets are listed in the ```“source”``` property. Set to ```“composite”``` it will instead make a custom id composed of all the different IDs in the datasets.
-
-The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
+<img src="https://github.com/simenjorgensen/training/blob/master/CreateDatasets.png" height="370" width="700"> 
 
 ***
 
-## Pipes
+## Creating your first pipe
 
-Pipes are the driving components of Sesam and their configuration defines sources, data transformation and sinks.
-Below is a basic sample pipe configuration:
-```json
-{
-  "_id": "test-pipe-person",
-  "type": "pipe",
-  "source": {
-    "type": "dataset",
-    "dataset": "crm-person"
-  },
-  "transform": {
-    "type": "dtl",
-    "rules": {
-      "default": [
-        ["copy", "*"]
-      ]
-    }
-  }
-}
-```
-The first bracket in this code defines the pipe and it’s source. The ```“_id”``` property sets the name of the pipe and must be unique within a Sesam service instance. The ```“type”``` property is always set to ```“pipe”```. Note that the DTL is case sensitive. We will get back to the ```"transform"``` function later.
+1. Go into your new Sesam node
 
+2. Navigate to the "Pipes" view and click "New pipe"
 
-This is what it looks like in the GUI:
-![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-06%20at%2015.56.09.png)
-As you can see there are some predefined templates for you select from. This will set up the configuration as shown above. 
+![Pipe creation](https://github.com/simenjorgensen/training/blob/master/pipe%20config%20first%20pipe.PNG)
+
+3. Select System "system:sesam-node" and Provider "crm-person", then click "Replace" to add a pipe configuration from template
+
+4. Change the value of the ```"_id"``` property in the pipe config to "crm-person-myfirstpipe" in the pipe config
+
+5. Click "Add DTL transform" to add a transform property to your config
+
+6. Hit "ctrl + Enter" to preview the result of the config and observe that the ´´´"_id"``` of the entity seen in the "Source data" is the same as the one in in the "Result" 
+
+7. Click "Save"
+
+We have now made our first pipe! Feel free to browse the different tabs of this pipe and explore. We can always find the pipe in the pipe list in our "Pipes" view.
+
+If you click "start" on the pipe it will run with the config you have created. After this you can find all the resulting entities in the "Output" tab of the pipe.
+
+### Check out the Lab
+The [Labs page](https://github.com/simenjorgensen/training/wiki/Labs) let's you get more hands on with Sesam. Head over there and do the first task to get more experience creating a fresh pipe.
 ***
 
-## Namespaces
 
-In the configuration above we have given the datasets namespaces in the source config for easy referencing later. As we added the ```store-customer``` dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
+## Understanding of some basic functions
+### Transformation
 
-You can read about more types of sources and how to use them in the source documentation.
-
-***
-## Comparisons
-There are multiple comparison statements available. These return a boolean based on the parameters of the statement. ```[“eq”, “_S.title”, “consultant”]``` will return ```“true”``` if the title property of the source dataset has the value “consultant”.
-- ```[“eq”]``` - equal to
-- ```[“neq”]``` - not equal to
-- ```[“gt”]``` - greater than
-- ```[“gte”]``` - greater than or equal
-- ```[“lt”]``` - less than
-
-More comparisons are listed in the [documentation](https://docs.sesam.io/DTLReferenceGuide.html#comparisons).
-
-
-***
-## Transformation
-```json
-{
-  "_id": "test-pipe-person",
-  "type": "pipe",
-  "source": {
-    "type": "dataset",
-    "dataset": "crm-person"
-  },
- "transform": {
-    "type": "dtl",
-    "rules": {
-      "default": [
-        ["copy", "_id"]
-      ]
-    } 
-}
-```
-The ```dtl``` transform will receive source entities from the ```crm-person``` dataset. It will transform them and they’ll be written to the ```test-pipe-person``` dataset.\
-There are one named rule specified in the DTL transform: ```default```. The default rule is mandatory and is the one that is applied to the entities in the person dataset.\
-```["copy", "_id"]``` copies the ```_id``` property from the source entity to the target entity. If you want to copy all the properties from the source to the target you can write ```[“copy”,”*”]```.\
-It is inside the transformation you, among others, can add, remove, copy properties. Let’s look at some examples.
 ```json
 "transform": {
     "type": "dtl",
@@ -222,27 +135,93 @@ It is inside the transformation you, among others, can add, remove, copy propert
 ```
 Here we have the same system setup as before, but we have added some functions inside the transform. 
 - The ```["copy","*"]``` copies everything from the dataset into the sink.
-- The first ```"add"``` creates a new property named ```Type``` that has the value ```customer```.
-- The second ```"add"``` creates a new property named ```Firstname``` which is constructed by using the function  concatenate (```"concat"```).
-- The third ```"add"``` uses the function ```"lower"``` to make all characters lower case.
-- The fourth ```"add"``` uses the function ```"substring"``` to make a substring of the ```"FirstName"```.
-- The fifth ```"add"``` uses the function ```"concat"``` to combine the lower cased first name with the last name.
-- The ```"remove"``` function removes the selected property. 
+- The first ```["add"]``` creates a new property named ```"Type"``` that has the value ```"customer"```.
+- The second ```["add"]``` creates a new property named ```"Firstname"``` which is constructed by using the function  concatenate (```["concat"]```).
+- The third ```["add"]``` uses the function ```["lower"]``` to make all characters lower case.
+- The fourth ```["add"]``` uses the function ```["substring"]``` to make a substring of the ```"FirstName"```.
+- The fifth ```["add"]``` uses the function ```["concat"]``` to combine the lower cased first name with the last name.
+- The ```["remove"]``` function removes the selected property. 
 
-Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables. There are five built-in variables in the Data Transformation Language. These are ```_S```, ```_T```, ```_P```, ```_B``` and ```_```. They refer to the source entity, the target entity, the parent context, bound endpoint variables and the current value respectively. 
+Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables and refer to the source and the target respectively. 
+
+### More labtime 
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#Labs-2) to get try transforming data through tasks 2 and 3.
+
+***
+## Merge
+
+Merging gives us an aggregated representation of two or more datasets​​.
+
+### Merging sources
+
+We can create an aggregated dataset source that contains all the data from multiple dataset through using source type ```"merge"```. With this merge type we will join datasets through properties that have corresponding values across different datasets. The resulting aggregated dataset will contain entities with all the properties from the different datasets.
+
+![Database tables showing that only entities with some identical parameter value will combine into the same entity in our merged dataset](https://github.com/simenjorgensen/training/blob/master/db%20table%20after%20merge.PNG)
+When merging datasets we need to combine entities through identical values across datasets. In the image above we merge datasets A and B through their "lastname" properties and B and C through their "email" properties. As we can see, the resulting dataset will have "null" values in the fields that can not be populated through entities with matching values.
+
+This way you can for example combine a customer dataset with an order dataset through the ```"customer_id"``` and work with entities that contain both the customer info and that customer’s orders as seen below.
+```json
+  "source": {
+	"type": "merge",
+	"datasets": ["store-customer c", "store-orders o"],
+	"equality": [
+  	["eq", "c.id", "o.customer_id"]
+	],
+	"identity": "first",
+	"version": 2
+  }
+```
+With the ```“equality”``` property of the source we set the joining condition for the merge. The join expression ```["eq", "c.id", "o.customer_id"]``` will combine entities where the id from ```”store-customer”``` matches the ```”customer_id”```from ```"store-orders”```. Our source dataset will after the merge contain entities with data for both the customer and the orders registered to that customer.
+
+The ```“identity”``` property specifies the ID of the resulting entity. Set to ```“first”``` it will use a single ID value from one dataset. This ID will be copied from the first dataset that contains one, in the order that the datasets are listed in the ```“source”``` property. Set to ```“composite”``` it will instead make a custom id composed of all the different IDs in the datasets.
+
+The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
+
+In the configuration above we have given the datasets aliases in the source config for easy referencing later in the source configuration. As we added the ```store-customer``` dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
+
+***
+
+#### Namespace identifiers
+
+A namespaced identifier consists of two parts; a namespace and an identifier. The namespace part can consist of any character, including colons. The identifier part can consist of any character except colons (:).
+
+Example of an entity with namespaces:
+```json
+{
+  "_id": "users:123",
+  "user:username": "erica",
+  "user:first_name": "Erica",
+  "user:manager": "~:users:101"
+}
+```
+
+
+*** 
+
+#### Labs 4
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-4) and do Labs 4.
+
+### Merging with DTL
+
+We can merge entities in the transform section (DTL) with the ```["merge"]``` as a function. This will combine its input properties(for example Age, cellNumber and salary) into target dataset .
+```
+    ["merge",
+            ["list", {
+              "Age": 40
+            }, {
+              "CellNumber": 7854216,
+              "Salary": 400000
+           }]
+    ]
+```
+We will later see  the use of the ```["merge"]``` function in combination with functions that fetch entities from other datasets.
 ***
 
 
-## Merge
-In this next section we will go through how you can merge (join) datasets in the transformation part of the configuration and the different types of merging.
-
-So, why merge?
-
-Merging gives us an aggregated representation of an object​​.  It also gives us the possibility to define a "golden record"​​. A golden record is a single, well-defined version of all the data entities in an system. Further it gives an option to find reusable properties for an object​​ and grouping of data by concept, without using a canonical data model​.\
 
 
 ## Hops
-The ```"hops"```  joins two datasets and return the records from first and matched with second dataset.
+The ```["hops"]``` joins two datasets and return the records from first and matched with second dataset.
 ```json
 "transform": {​
     "type": "dtl",​
@@ -261,11 +240,14 @@ The ```"hops"```  joins two datasets and return the records from first and match
     }
   }​
 ```
-In this transform we first copy everything from the dataset into the target. To do a ```"hops"``` you first add a now property to the dataset. Then, in that ```"add"``` you call on the ```"hops"``` function. 
+In this transform we first copy everything from the dataset into the target. To do a ```["hops"]``` you first add a now property to the dataset. Then, in that ```["add"]``` you call on the ```["hops"]``` function. 
+
+### Labs 5
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-5) and do Labs 5.
 
 ## Apply-hops
 
-We also have another function called ```"apply-hops"```. This is a combined ```"apply"``` and ```"hops"``` function. You can read more about the ```"apply"``` function [here](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations).
+We also have another function called ```["apply-hops"]```. This is a combined ```["apply"]``` and ```["hops"]``` function. You can read more about the ```["apply"]``` function [here](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations).
 
 ```json
 "rules": {
@@ -285,12 +267,15 @@ We also have another function called ```"apply-hops"```. This is a combined ```"
 }
 ```
 This will retrieve orders from the hops expression and then transform them using the order transformation rule. The output is the transformed order entities.
+
+### Labs 6
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-6) and do Labs 6.
 ***
 
 ### Should I "add" or "merge" an apply-hops?
 
-As you can see in the examples below we want to add the "City" and "Municipality" from another dataset to the source. In the two examples we have the same source but the difference lie in how we use the ```"apply-hops"```.
-In the first case we ```"add"``` a new property called ```"order-data"``` which you can see in the results creates a dictionary containing "City" and "Municipality" in ```"order-data"```. 
+As you can see in the examples below we want to add the "City" and "Municipality" from another dataset to the source. In the two examples we have the same source but the difference lie in how we use the ```["apply-hops"]```.
+In the first case we ```["add"]``` a new property called ```"order-data"``` which you can see in the results creates a dictionary containing "City" and "Municipality" in ```"order-data"```. 
 ```json
   "transform": {
     "type": "dtl",
@@ -318,7 +303,7 @@ In the first case we ```"add"``` a new property called ```"order-data"``` which 
 Results:
 ![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-07%20at%2012.00.51.png)
 ***
-In the second example, instead of adding the ```"apply-hops"```, we use ```"merge"```. This will add the "City" and "Municipality" as properties in the source. 
+In the second example, instead of adding the ```["apply-hops"]```, we use ```["merge"]```. This will add the "City" and "Municipality" as properties in the source. 
 
 
 ```json
@@ -354,7 +339,22 @@ Sinks are at the receiving end of pipes and are responsible for writing entities
 
 Sinks can support batching by implementing specific methods and accumulating entities in a buffer before writing the batch. The size of each batch can be specified using the batch_size property on the pipe. See the section on batching for more information. We also recommend that you read about the [sinks](https://docs.sesam.io/configuration.html#sinks) in the documentation.
 
-#### Example configuration of a sink that outputs to an SQL-database\
+### CSV endpoint sink
+We will first look at setting up a sink to expose the output for a .csv (comma separated values) file. The CSV endpoint sink does not support pumping and the batching explained above. The only way to have entities flow through the pipe is by requesting the output as explained below.
+```
+"sink": {
+  "type": "csv_endpoint",
+  "columns": ["_id", "lastname", address"],
+}
+```
+The sink config can include more parameters, but their default values are OK for our example and do not need to be listed and changed. For example ```"delimiter"```is set as ```","``` by default. Look up other parameters in the documentation if needed. The values listed in ```"columns"``` correspond to values in the output of the DTL.
+
+After creating a pipe with a CSV endpoint sink you can go to the "Output" tab of the pipe. Here you can download the entity output. Select the number of entities you want to include and click "Download" to get a .csv file with the same name as the pipe. This can be viewed in a text editor to see the result, or you can open the file in e.g. Microsoft Excel. In Excel open a document, go to the "Data" tab and click "From Text/CSV".
+
+You can also download the output by copying the cURL and creating your .csv file in a CLI like curl or Git Bash. Paste the cURL into you CLI and add " > my_file.csv" at the end. This will create the file at your current location. You can remove the entity limit and get all entities by removing "?limit=X" from the curl.
+
+### Example configuration of a sink that outputs to an SQL-database.
+
 The outermost object would be your pipe configuration, which is omitted here for brevity:
 ```json
 {
@@ -466,155 +466,14 @@ Let's look at an example:
   "remove_namespaces": true
 }
 ```
-In this example we want to create a SQL dataset containing data from the ```"crm-store-zipfix"``` dataset. As you can see in the sink, we use the functions ```"blacklist"``` and ```"whitelist"```. These functions remove the properties we don't want in the sink and selects the ones we want, respectively. 
+In this example we want to create a SQL dataset containing data from the ```"crm-store-zipfix"``` dataset. As you can see in the sink, we use the functions ```["blacklist"]``` and ```["whitelist"]```. These functions remove the properties we don't want in the sink and selects the ones we want, respectively. 
 
-
-
-***
-## Dependency Tracking
-Read about it [here](https://docs.sesam.io/concepts.html#dependency-tracking).
-
-## More examples:
-
-#### If
-```json
-{
-  "_id": "paal-global-person",
-  "type": "pipe",
-  "source": {
-	"type": "merge",
-	"datasets": ["crm-person crm", "firebase-person fib"],
-	"equality": [
-  	["eq", "crm.EmailAddress", "fib.EmailAddress"]
-	],
-	"identity": "first",
-	"version": 2
-  },
-  "transform": {
-	"type": "dtl",
-	"rules": {
-  	"default": [
-    	["copy", "*"],
-        	["if",
-      		["eq", "_S.FirstName", "_S.GivenName"],
-      		["remove", "GivenName"]
-    	]
-  	]
-	}
-  }
-}
-```
-We can use the transform function  ```[“if”]``` to modify the target entity based on a condition. In the example above  ```["eq", "_S.FirstName", "_S.GivenName"]``` is the condition and ```["remove", "GivenName"]``` is the statement that is THEN executed if the condition is true. An ELSE statement can be added as a fourth parameter of the ```[“if”, , ,]``` function, just like the third parameter.
+### Labs 7 and 8
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7) and do the last two tasks, 7 and 8.
 
 ***
 
-## Coalesce
-```[“coalesce”]``` is a handy function that returns the first value of the given parameters in the entity that is not null. In the example below it will return the value of ```"_S.FirstName"``` if not null. Else it will return the value of  ```"_S.GivenName"```, the next parameter. If there are multiple fields with the same name (which can be the case in a merged dataset) only the first value is returned.
-```json
-["add", "firstname",
-      ["coalesce", "_S.FirstName", "_S.GivenName"]
-]
-```
-***
-
-#### Merge, apply-hops, case, add, integer, concat, substring
-
-```json
-{
-  "_id": "simen-person-age",
-  "type": "pipe",
-  "source": {
-    "type": "dataset",
-    "dataset": "firebase-person"
-  },
-  "transform": {
-    "type": "dtl",
-    "rules": {
-      "default": [
-        ["copy", "*"],
-        ["merge",
-          ["apply-hops", "foobar", {
-            "datasets": ["crm-person crm"],
-            "where": ["eq", "_S.EmailAddress", "crm.EmailAddress"]
-          }]
-        ]
-      ],
-      "foobar": [
-        ["add", "SocialSecurity", "_S.Personalnummer"],
-        ["add", "Birthday",
-          ["integer",
-            ["concat", "19",
-              ["substring", 4, 6, "_T.SocialSecurity"]
-            ]
-          ]
-        ],
-        ["add", "age-group",
-          ["case",
-            ["gte", "_T.Birthday", 2000], "0-18 years old",
-            ["gte", "_T.Birthday", 1979], "19-40 years old",
-            ["gte", "_T.Birthday", 1959], "41-60 years old",
-            ["gte", "_T.Birthday", 1939], "61-80 years old",
-            ["gte", "_T.Birthday", 1919], "81-100 years old", 
-            "over 100 years old"]
-        ]
-      ]
-    }
-  }
-}
-```
-In this example we want to take all the properties from the dataset ```”firebase-person”``` and just add the ```"Personalnummer”``` from ```"crm-person crm"```. This is done by using the [```"apply-hops”```](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations) function. 
-
-We then want to create a ```"Birthday”``` property which we use in the [```"case”```](https://docs.sesam.io/DTLReferenceGuide.html#if-then-else) function to create age groups. (As you can see we’re just adding the string “19” to the substring from the ```"SocialSecurity”```. This works here because none of the entities in this test set is born after 2000.)
-
-
-#### Filter
-
-In the next example we want to filter the data on people that are in the age group 61-80 years old. We start by selecting data from our new dataset ```"simen-person-age”``` and create a new pipe. 
-You can read more about filters and other values / collections [here](https://docs.sesam.io/DTLReferenceGuide.html#values-collections)
-```json
-{
-  "_id": "simen-age-person",
-  "type": "pipe",
-  "source": {
-    "type": "dataset",
-    "dataset": "simen-person-age"
-  },
-  "transform": {
-    "type": "dtl",
-    "rules": {
-      "default": [
-        ["add", "FirstName", "_S.GivenName"],
-        ["add", "LastName", "_S.Surname"],
-        ["add", "Gender", "_S.Gender"],
-        ["add", "Address", "_S.StreetAddress"],
-        ["add", "ZipCode", "_S.ZipCode"],
-        ["add", "Email", "_S.EmailAddress"],
-        ["add", "Birthday", "_S.Birthday"],
-        ["add", "age-group", "_S.age-group"],
-        ["filter",
-          ["eq", "_S.age-group", "61-80 years old"]
-        ]
-      ]
-    }
-  }
-}
-```
-
-
-***
-## Notifications
-
-Sesam let you specify notification rules. These rules trigger alerts when certain conditions occur. When a notification rule triggers, the user(s) get notified in the GUI and optionally by email.
-Notification rules are added under the “Notifications” tab on the “Pipe”-page in the GUI.
-
-You can specify the rules in the notification tab in the pipe. The rules are:
-- Pump startet overdue
-- Value too high over time
-- Value too low over time
-- Value too high
-- Value too low
-- Pattern match
-
-Read all about notifications [here](https://docs.sesam.io/notifications.html)
+## CSV source to CSV sink
+We can also use other sources that the embedded data used previously. Let's have a look at how we can use a CSV-file as the source, do something with the data, then push it back out to a CSV.
 
 
