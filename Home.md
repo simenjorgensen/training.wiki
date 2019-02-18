@@ -177,7 +177,7 @@ The ```“identity”``` property specifies the ID of the resulting entity. Set 
 
 The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
 
-In the configuration above we have given the datasets namespaces in the source config for easy referencing later. As we added the ```store-customer``` dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
+In the configuration above we have given the datasets aliases in the source config for easy referencing later in the source configuration. As we added the ```store-customer``` dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
 
 ***
 
