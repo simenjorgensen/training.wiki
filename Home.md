@@ -548,7 +548,17 @@ You are now free to transform the data as you want, but we will just go straight
 See section [6.5.1 CSV endpoint sink](https://github.com/simenjorgensen/training/wiki/Home#CSV-endpoint-sink). 
 <img src="https://github.com/simenjorgensen/training/blob/master/csv-endpoint.png" height="400" width="500">
 
-There are multiple ways of viewing the data. The simplest is to download the 
+There are multiple ways of viewing the data. The simplest is to download the file and opening it with Excel.
+
+<img src="https://github.com/simenjorgensen/training/blob/master/new-pipe-db.png" height="400" width="500">
+
+<img src="https://github.com/simenjorgensen/training/blob/master/csv-sink.png" height="400" width="500">
+Click **Download**. Open a new Excel document. Go to **Data** then select **From text**. Find the CSV-file and click **Get Data**.
+
+Select as shown in figures below:
+<img src="https://github.com/simenjorgensen/training/blob/master/csv-test.png" height="400" width="500">
+<img src="https://github.com/simenjorgensen/training/blob/master/csv-test2.png" height="400" width="500">
+
 
 
 
