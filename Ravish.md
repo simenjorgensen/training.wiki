@@ -194,7 +194,37 @@ Example of an entity with namespaces:
   "user:manager": "~:users:101"
 }
 ```
-
+NI is unique way or recommended way for merging or referring datasets for matching properties during transformations. Suppose you have three datasets and you want to merge on some common or matching properties like e-mail,SSN...etc.  Below code will create a two namespace identifier, based on common SSN properties for datasets "crm-person" and "firebase-person" inside DTL of third dataset "azure-person".
+```json
+    ["add", "SSN-ni",
+          ["list",
+            ["ni", "crm-person", "_S.SSN"],
+            ["ni", "firebase-person", "_S.SSN"]
+          ]
+        ]
+ Output will be:
+         "azure-person:SSN-ni": [
+         "~:crm-person:14032547069",
+         "~:firebase-person:14032547069"
+  ],
+```
+now, you after craeting above NI based on SSN , you can refer to them while creating a Golbal pipe(where , you are basically merging three datasets)
+``` json
+{
+  "_id": "global-person",
+  "type": "pipe",
+  "source": {
+    "type": "merge",
+    "datasets": ["crm-person cp", "azure-person ap", "firebase-person fp", "salesforce-userprofile sup"],
+    "equality": [
+      ["eq", "cp.SSN-ni", "ap.$ids"],
+      ["eq", "cp.SSN-ni", "fp.$ids"],
+      ["eq", "cp.Username", "sup.Username"]
+    ],
+    "identity": "composite",
+    "version": 2
+  },
+```
 
 *** 
 
