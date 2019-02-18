@@ -57,3 +57,38 @@ There are one named rule specified in the DTL transform: ```default```. The defa
 ```["copy", "_id"]``` copies the ```_id``` property from the source entity to the target entity. If you want to copy all the properties from the source to the target you can write ```[“copy”,”*”]```.\
 It is inside the transformation you, among others, can add, remove, copy properties. Let’s look at some examples.
 
+
+
+***
+
+## SQL table to CSV file
+
+In this next chapter we will walk you through the steps of using a SQL database as a source and create a CSV endpoint. First, if you don't have access to a SQL server you can sign up at [ElephantSQL](https://elephantsql.com) and select free trail. 
+
+Once you've set up you account click on details in the left menu. It should look like this:
+<img src="https://github.com/simenjorgensen/training/blob/master/dashboard%20view.PNG" height="200" width="650"> 
+
+Now you are ready to create a new system. In [Sesam](https://portal.sesam.io/) go to **Systems** and select **New system**. In the **Choose template** select ```postgresql prototype``` (Because we're using ElephantSQL. Will be different for other sources). 
+<img src="https://github.com/simenjorgensen/training/blob/master/dashboard%20view.PNG" height="200" width="650">
+
+
+To fill inn the ```"database"```, ```"host"```, ```"password"``` and ```"username"``` go to your ElephantSQL and select details. From the figure above you'll see that you have the **Server**, **User & Default database** and **Password**. 
+
+In the ```"_id"``` you'll create the name of the system (the same as creating a pipe). 
+- ```"type"```: "system:postgresql" 
+- ```"database"```: **User & Default database** 
+- ```"host"```: **Server**
+- ```"password"```: **Password**
+- ```"username"```: **User & Default database**
+
+```json
+{
+  "_id": "ElephantSQL-db",
+  "type": "system:postgresql",
+  "database": "$SECRET(username)",
+  "host": "dumbo.db.elephantsql.com",
+  "password": "$SECRET(password)",
+  "username": "$SECRET(username)"
+}
+```
+As you can see we are using secrets for the database, password and username. This is done by...
