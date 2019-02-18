@@ -69,8 +69,6 @@ Once you've set up you account click on details in the left menu. It should look
 <img src="https://github.com/simenjorgensen/training/blob/master/Elephant_SQL.png" height="400" width="600"> 
 
 Now you are ready to create a new system. In [Sesam](https://portal.sesam.io/) go to **Systems** and select **New system**. In the **Choose template** select ```postgresql prototype``` (Because we're using ElephantSQL. Will be different for other sources). 
-<img src="https://github.com/simenjorgensen/training/blob/master/new_system2.png" height="400" width="600">
-
 
 To fill inn the ```"database"```, ```"host"```, ```"password"``` and ```"username"``` go to your ElephantSQL and select details. From the figure above you'll see that you have the **Server**, **User & Default database** and **Password**. 
 
@@ -81,14 +79,6 @@ In the ```"_id"``` you'll create the name of the system (the same as creating a 
 - ```"password"```: **Password**
 - ```"username"```: **User & Default database**
 
-```json
-{
-  "_id": "ElephantSQL-db",
-  "type": "system:postgresql",
-  "database": "$SECRET(username)",
-  "host": "dumbo.db.elephantsql.com",
-  "password": "$SECRET(password)",
-  "username": "$SECRET(username)"
-}
-```
-As you can see we are using secrets for the database, password and username. This is done by...
+<img src="https://github.com/simenjorgensen/training/blob/master/new_system2.png" height="400" width="600">
+
+As you can see we are using secrets for the database, password and username. To do this go into the **Secrets** tab, click **Add secret**, give it a name (e.g. "password" for the password and "username" for the username) and paste the values from ElephantSQL. Read more about secrets [here](https://docs.sesam.io/security.html).
