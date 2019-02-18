@@ -180,7 +180,11 @@ The ```”version”``` property refers to the version of the merge source. The 
 In the configuration above we have given the datasets aliases in the source config for easy referencing later in the source configuration. As we added the ```store-customer``` dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
 
 ***
+#### Global datasets
 
+Global datasets are key to getting the most out of using Sesam. We combine data from sources with logically linked information to provide one common place to then retrieve this data from when needed. Learn more about the practices and benefits of using globals [here].
+
+***
 #### Namespace identifiers
 
 A namespaced identifier consists of two parts; a namespace and an identifier. The namespace part can consist of any character, including colons. The identifier part can consist of any character except colons (:).
