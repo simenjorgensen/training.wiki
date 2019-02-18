@@ -79,6 +79,47 @@ In the ```"_id"``` you'll create the name of the system (the same as creating a 
 - ```"password"```: **Password**
 - ```"username"```: **User & Default database**
 
+### Using secrets
+
 <img src="https://github.com/simenjorgensen/training/blob/master/new_system2.png" height="400" width="600">
 
 As you can see we are using secrets for the database, password and username. To do this go into the **Secrets** tab, click **Add secret**, give it a name (e.g. "password" for the password and "username" for the username) and paste the values from ElephantSQL. Read more about secrets [here](https://docs.sesam.io/security.html).
+
+### Creating a table in the database
+
+Until now your database has been empty. If you are not familiar with SQL do not worry. We have created some sample data for you. In ElephantSQL, click on **Browser** in the left menu. 
+
+1. Copy/paste:
+```
+CREATE TABLE EmployeeTable (
+id SERIAL PRIMARY KEY,
+firstname varchar(40),
+lastname varchar(40),
+DateOfBirth varchar(10),
+Address varchar(40),
+Sallary int,
+Department varchar(40)
+);
+```
+Then click on **Execute**.
+2. Copy/paste:
+```
+INSERT INTO EmployeeTable (id, firstname ,lastname ,DateOfBirth ,address,Sallary,Department)
+VALUES (1,'Larry','Johnson','27-05-1989','Country road 1',58000,'Sales'),
+(2,'Mike', 'Jensen','05-27-1989','Upper street 3',62000, 'Marketing'),
+(3,'Hannah', 'Jackson','10-12-1982','East road 5',60000,'Production'),
+(4,'Phillip', 'Blackstone','08-02-1978','Sourt Street 23',49000,'Sales'),
+(5,'Otto', 'Greene','03-20-1969','North street 65',48000,'HR'),
+(6,'Siri', 'Stone','03-05-1989','Middle street 5',62000, 'Marketing'),
+(7,'Olav', 'Olsen','11-30-1989','Down street 2',54000, 'Accounting');
+```
+
+Then click on **Execute**. We have now created a sample table with some properties with values. 
+
+
+
+
+
+
+
+
