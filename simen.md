@@ -89,7 +89,7 @@ As you can see we are using secrets for the database, password and username. To 
 
 Until now your database has been empty. If you are not familiar with SQL do not worry. We have created some sample data for you. In ElephantSQL, click on **Browser** in the left menu. 
 
-<img src="https://github.com/simenjorgensen/training/blob/master/elephantQuery.png" height="400" width="600">
+<img src="https://github.com/simenjorgensen/training/blob/master/elephantQuery.png" height="150" width="700">
 
 1. Copy/paste:
 ```
@@ -104,6 +104,7 @@ Department varchar(40)
 );
 ```
 Then click on **Execute**.
+
 2. Copy/paste:
 ```
 INSERT INTO EmployeeTable (id, firstname ,lastname ,DateOfBirth ,address,Sallary,Department)
@@ -119,7 +120,8 @@ VALUES (1,'Larry','Johnson','27-05-1989','Country road 1',58000,'Sales'),
 Then click on **Execute**. We have now created a sample table with some properties with values. 
 
 Head back to your Dev node. Now you can create a new pipe that pulls this table from the database. 
-<img src="https://github.com/simenjorgensen/training/blob/master/new-pipe-db.png" height="400" width="600">
+
+<img src="https://github.com/simenjorgensen/training/blob/master/new-pipe-db.png" height="400" width="500">
 
 
 
