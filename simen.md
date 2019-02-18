@@ -126,8 +126,10 @@ Head back to your Dev node. Now you can create a new pipe that pulls this table 
 
 
 
+<img src="https://github.com/simenjorgensen/training/blob/master/csv-sink.png" height="400" width="500">
+Click **Download**. Open a new Excel document. Go to **Data** then select **From text**. Find the CSV-file and click **Get Data**.
 
-
-
-
+Select as shown in figures below:
+<img src="https://github.com/simenjorgensen/training/blob/master/csv-test.png" height="400" width="500">
+<img src="https://github.com/simenjorgensen/training/blob/master/csv-test2.png" height="400" width="500">
 
