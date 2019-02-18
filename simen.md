@@ -69,7 +69,7 @@ Once you've set up you account click on details in the left menu. It should look
 <img src="https://github.com/simenjorgensen/training/blob/master/Elephant_SQL.png" height="400" width="600"> 
 
 Now you are ready to create a new system. In [Sesam](https://portal.sesam.io/) go to **Systems** and select **New system**. In the **Choose template** select ```postgresql prototype``` (Because we're using ElephantSQL. Will be different for other sources). 
-<img src="https://github.com/simenjorgensen/training/blob/master/new_system2.png.png" height="400" width="600">
+<img src="https://github.com/simenjorgensen/training/blob/master/new_system2.png" height="400" width="600">
 
 
 To fill inn the ```"database"```, ```"host"```, ```"password"``` and ```"username"``` go to your ElephantSQL and select details. From the figure above you'll see that you have the **Server**, **User & Default database** and **Password**. 
