@@ -424,86 +424,118 @@ Each object is on the form:
 Let's look at an example:
 ```json
 {
-  "_id": "store-crm-endpoint",
+  "_id": "employeetable-endpoint",
   "type": "pipe",
   "source": {
     "type": "dataset",
-    "dataset": "crm-store-zipfix"
+    "dataset": "db-employee"
   },
   "sink": {
     "type": "sql",
-    "system": "crm",
+    "system": "employee",
     "batch_size": 50,
-    "blacklist": ["type", "_hash", "_ts", "_previous", "_updated", "_deleted", "_id"],
     "bulk_operation_queue_size": 3,
     "bulk_operation_timeout": 600,
     "create_table_if_missing": true,
     "keep_failed_bulk_operation_files": false,
-    "primary_key": ["SerialNumber"],
+    "primary_key": ["id"],
     "schema": "dbo",
     "schema_definition": [{
       "type": "integer",
-      "name": "SerialNumber",
+      "name": "id",
       "default": 1,
       "allow_null": false,
       "index": false,
       "max_value": 1000,
       "min_value": -1,
-      "precision": 10,
       "primary_key": true,
-      "scale": 2,
-      "source_property": "SerialNumber"
+      "source_property": "id"
     }, {
       "type": "string",
-      "name": "zip-code",
-      "default": "0000",
+      "name": "firstname",
+      "default": "",
       "allow_null": true,
       "index": false,
-      "max_size": 5,
+      "max_size": 20,
       "min_size": 0,
-      "precision": 10,
       "primary_key": false,
-      "scale": 2,
-      "source_property": "zip-code"
-    },{
-    ....
-    ....
-    },{
+      "source_property": "firstname"
+    }, {
       "type": "string",
-      "name": "StoreName",
+      "name": "lastname",
       "default": "",
       "allow_null": true,
       "index": false,
       "max_size": 50,
       "min_size": 0,
-      "precision": 10,
       "primary_key": false,
-      "scale": 2,
-      "source_property": "StoreName"
+      "source_property": "lastname"
+    }, {
+      "type": "string",
+      "name": "dateofbirth",
+      "default": "",
+      "allow_null": true,
+      "index": false,
+      "max_size": 50,
+      "min_size": 0,
+      "primary_key": false,
+      "source_property": "dateofbirth"
+    }, {
+      "type": "string",
+      "name": "department",
+      "default": "",
+      "allow_null": true,
+      "index": false,
+      "max_size": 50,
+      "min_size": 0,
+      "primary_key": false,
+      "source_property": "department"
+    }, {
+      "type": "string",
+      "name": "sallary",
+      "default": "",
+      "allow_null": true,
+      "index": false,
+      "max_size": 50,
+      "min_size": 0,
+      "primary_key": false,
+      "source_property": "sallary"
+    }, {
+      "type": "string",
+      "name": "address",
+      "default": "",
+      "allow_null": true,
+      "index": false,
+      "max_size": 50,
+      "min_size": 0,
+      "primary_key": false,
+      "source_property": "address"
     }],
-    "table": "storedetails_enriched",
+    "table": "db-test-emlpoyee",
     "timestamp": "time_added",
     "truncate_table_on_first_run": false,
-    "use_bulk_operations": false,
-    "whitelist": ["zip-code", "SerialNumber", "StoreName"]
+    "use_bulk_operations": false
   },
   "transform": {
     "type": "dtl",
     "rules": {
       "default": [
         ["copy",
-          ["list", "zip-code", "SerialNumber", "StoreName"]
+          ["list", "id", "firstname", "lastname", "dateofbirth", "department", "sallary", "address"]
         ]
       ]
     }
   },
   "pump": {
-    "cron_expression": "0 0 * * ?",
+    "mode": "manual"
+  },
+  "metadata": {
+    "tags": ["test"]
   },
   "remove_namespaces": true
 }
 ```
-In this example we want to create a SQL dataset containing data from the ```"crm-store-zipfix"``` dataset. As you can see in the sink, we use the functions ```["blacklist"]``` and ```["whitelist"]```. These functions remove the properties we don't want in the sink and selects the ones we want, respectively. 
+In this example we want to create a SQL dataset containing data from the ```"db-employee"``` dataset.
 
 ### Labs 7 and 8
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7) and do the last two tasks, 7 and 8.
