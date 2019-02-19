@@ -551,7 +551,7 @@ See section [6.5.1 CSV endpoint sink](https://github.com/simenjorgensen/training
 
 There are multiple ways of viewing the data. The simplest is to download the file and opening it with Excel. (If you are familiar with cURL you can copy the link and past it in terminal/command.)
 
-<img src="https://github.com/simenjorgensen/training/blob/master/csv-sink.png" height="350" width="550">
+<img src="https://github.com/simenjorgensen/training/blob/master/csv-sink.png" height="300" width="550">
 
 Click **Download**. Open a new Excel document. Go to **Data** then select **From text**. Find the CSV-file and click **Get Data**.
 
