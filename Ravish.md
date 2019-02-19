@@ -194,7 +194,7 @@ Example of an entity with namespaces:
   "user:manager": "~:users:101"
 }
 ```
-NI(Namespace identifier) helps us or even a recommended way for merging or referring datasets for matching properties during transformations.For example,if you have three datasets and you want to merge on some common or matching properties like e-mail,SSN...et, we should use NI.Below code will create a two namespace identifiers, based on common SSN properties for datasets "crm-person" and "firebase-person" inside DTL of third dataset "azure-person"(same way, we need to create inside "crm-person" and "firebase-person" datasets).
+NI(Namespace identifier) helps us or even a recommended way for merging or referring datasets for matching properties during transformations.For example,if you have three datasets and you want to merge on some common or matching properties like e-mail,SSN...et, we should use NI.Below code will create a two namespace identifiers, based on common SSN properties for datasets "crm-person" and "firebase-person" inside DTL of third dataset "azure-person"(same way, we need to create NI inside "crm-person" and "firebase-person" datasets so that we can join).
 ```json
     ["add", "SSN-ni",
           ["list",
