@@ -547,11 +547,11 @@ You are now free to transform the data as you want, but it is not needed and wil
 
 See section [6.5.1 CSV endpoint sink](https://github.com/simenjorgensen/training/wiki/Home#CSV-endpoint-sink).
  
-<img src="https://github.com/simenjorgensen/training/blob/master/csv-endpoint.png" height="400" width="500">
+<img src="https://github.com/simenjorgensen/training/blob/master/csv-endpoint.png" height="380" width="550">
 
 There are multiple ways of viewing the data. The simplest is to download the file and opening it with Excel.
 
-<img src="https://github.com/simenjorgensen/training/blob/master/csv-sink.png" height="400" width="500">
+<img src="https://github.com/simenjorgensen/training/blob/master/csv-sink.png" height="350" width="550">
 
 Click **Download**. Open a new Excel document. Go to **Data** then select **From text**. Find the CSV-file and click **Get Data**.
 
