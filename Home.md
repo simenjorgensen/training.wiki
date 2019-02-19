@@ -557,7 +557,7 @@ Click **Download**. Open a new Excel document. Go to **Data** then select **From
 
 Select as shown in figures below:
 
-<img src="https://github.com/simenjorgensen/training/blob/master/csv-test.png" height="270" width="200"><img src="https://github.com/simenjorgensen/training/blob/master/csv-test2.png" height="270" width="320">
+<img src="https://github.com/simenjorgensen/training/blob/master/csv-test.png" height="270" width="320"><img src="https://github.com/simenjorgensen/training/blob/master/csv-test2.png" height="270" width="320">
 
 
 
