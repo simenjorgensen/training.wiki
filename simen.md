@@ -1,3 +1,43 @@
+First you need to sign up on [Docker](www.docker.com) and create a new repository.
+
+(PICTURE)
+
+Then [download](https://www.docker.com/get-started) docker desktop. 
+
+(PICTURE)
+
+You now need to download Python. Here we're using Python 3.6 but you can use any version after 3.5.
+Then install pip and flask. If you need help with this, just follow the instructions [here](https://docs.sesam.io/overview.html#getting-started).
+
+
+ravish pictures and code
+
+
+Create project in Pycharm (or whatever text editor you prefer)
+Name your project “Demo_MicroserviceProject”
+Inside your Demo_MicroserviceProject folder create a new text file called Dockerfile and paste:
+Then create a new folder called service inside your project.
+Inside the service folder create a text file called requirements.txt and the python script called Demo_Microservice. Inside requirements paste:
+Inside the python file paste: 
+
+
+
+system
+
+pipe
+
+fix
+
+
+
+***
+***
+
+
+
+
+
+
 ## Getting started
 
 ### Sign up
@@ -132,4 +172,10 @@ Click **Download**. Open a new Excel document. Go to **Data** then select **From
 Select as shown in figures below:
 <img src="https://github.com/simenjorgensen/training/blob/master/csv-test.png" height="400" width="500">
 <img src="https://github.com/simenjorgensen/training/blob/master/csv-test2.png" height="400" width="500">
+***
+***
+
+
+
+
 
