@@ -646,7 +646,7 @@ Finally we pull the image from our Dockerhub repository and spin up a container 
 
 ***
 ## Setting up 
-
+First you need to sign up on [Docker](www.docker.com) and create a new repository.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/Docker__repo.png" height="400" width="650"> 
 
@@ -722,8 +722,3 @@ Then create a new pipe
 
 
 ***
-
-
-
-
-
