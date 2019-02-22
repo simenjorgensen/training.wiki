@@ -27,6 +27,14 @@
 - [6.5 Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks)
 - [6.5.1 CSV endpoint sink](https://github.com/simenjorgensen/training/wiki/Home#CSV-endpoint-sink)
 - [6.5.2 Labs 7 and 8](https://github.com/simenjorgensen/training/wiki#labs-7-and-8)
+#### [7. Microservices](https://github.com/simenjorgensen/training/wiki/Home#microservices)
+- [6.1 Workflow](https://github.com/simenjorgensen/training/wiki/Home#workflow)
+- [6.2 Getting started with microservices](https://github.com/simenjorgensen/training/wiki/Home#getting-started-with-microservices)
+- [6.2.1 Setting up](https://github.com/simenjorgensen/training/wiki/Home#setting-up)
+- [6.2.1 Testing](https://github.com/simenjorgensen/training/wiki/Home#testing)
+- [6.2.1 Push to Dockerhub](https://github.com/simenjorgensen/training/wiki/Home#push-to-dockerhub)
+- [6.2.1 Import to Sesam node](https://github.com/simenjorgensen/training/wiki/Home#import-to-sesam-node)
+
 ***
 ## Introduction
 Welcome to this introduction to Sesam! This is meant as a basic course and will guide you through what Sesam is, what it does and how it works.
@@ -638,7 +646,7 @@ As shown in the diagram above a microservice can fill three different roles. It 
 
 Microservices in Sesam run in docker containers. These containers run on our Sesam-node in what we call a system. Below is a visual representation of the flow of hosting our microservice in Sesam.
 
-<img src="https://github.com/simenjorgensen/training/blob/master/workflow%20ms.png" height="400" width="600"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/workflow%20ms.png" height="450" width="600"> 
 
 We build a Docker image that is the blueprint for creating the container with our microservice. This image is not a container itself, but merely the recipe for creating the container. We can create and run as many containers as we want from the same image.
 
