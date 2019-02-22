@@ -628,7 +628,7 @@ Select as shown in figures below:
 
 The DTL in Sesam is a powerful tool to transform our data. But sometimes we need to do something with our data that is outside the scope of the DTL. We can then create a microservice that does what we need and run it inside Sesam to serve those needs. We can also use a microservice when we need to connect to an external system where the connection point is not compatible with the Sesam source systems. The microservice can be made according to our preferrences and in any language.
 
-<img src="https://github.com/simenjorgensen/training/blob/master/MS%20types.jpg" height="400" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/MS%20types.jpg" height="250"> 
 
 ![Three different purposes of microservices in Sesam](https://github.com/simenjorgensen/training/blob/master/MS%20types.jpg)
 
