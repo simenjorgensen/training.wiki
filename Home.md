@@ -633,7 +633,7 @@ The DTL in Sesam is a powerful tool to transform our data. But sometimes we need
 
 As shown in the diagram above a microservice can fill three different roles. It can take source data from datasets inside Sesam, do something that we can not do with DTL, and deliver it back into Sesam. It can also retrieve data from an external system, optionally transform it, and deliver it into Sesam. Lasty it can retrieve data from Sesam, change it if needed, and deliver it to an external system.
 
-***
+
 ### Workflow
 
 Microservices in Sesam run in docker containers. These containers run on our Sesam-node in what we call a system. Below is a visual representation of the flow of hosting our microservice in Sesam.
@@ -647,8 +647,10 @@ The Docker image is then pushed up to a repostory on Dockerhub. This repository 
 Finally we pull the image from our Dockerhub repository and spin up a container on our Sesam-node. The container is created from the image and started. The Docker-commands for this are performed by Sesam. We simply specify the location of the image on Dockerhub in our Sesam system configuration and the contaner is spun up automatically.
 
 ***
-## Setting up 
+## Getting started with microservices 
 
+### Setting up 
+ 
 First you need to sign up on [Docker](www.docker.com) and create a new repository.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/Docker__repo.png" height="400" width="650"> 
@@ -733,6 +735,7 @@ To check that the you have created image:
 
 ```docker images```
 
+
 ### Testing 
 
 To test you image locally you can run it in command line/terminal.
@@ -745,6 +748,7 @@ Set ```<local_port>``` to 5000 and the ```<container_port>``` should be the same
 Then to check you can either go to the url in the browser or do:
 
 ```curl -v http://localhost:5000/api/orders``` in terminal
+
 
 ### Push to Dockerhub 
 
