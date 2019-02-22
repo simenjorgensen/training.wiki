@@ -628,9 +628,8 @@ Select as shown in figures below:
 
 The DTL in Sesam is a powerful tool to transform our data. But sometimes we need to do something with our data that is outside the scope of the DTL. We can then create a microservice that does what we need and run it inside Sesam to serve those needs. We can also use a microservice when we need to connect to an external system where the connection point is not compatible with the Sesam source systems. The microservice can be made according to our preferrences and in any language.
 
-<img src="https://github.com/simenjorgensen/training/blob/master/MS%20types.jpg" height="250"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/MS%20types.jpg" height="270"> 
 
-![Three different purposes of microservices in Sesam](https://github.com/simenjorgensen/training/blob/master/MS%20types.jpg)
 
 As shown in the diagram above a microservice can fill three different roles. It can take source data from datasets inside Sesam, do something that we can not do with DTL, and deliver it back into Sesam. It can also retrieve data from an external system, optionally transform it, and deliver it into Sesam. Lasty it can retrieve data from Sesam, change it if needed, and deliver it to an external system.
 
@@ -639,7 +638,7 @@ As shown in the diagram above a microservice can fill three different roles. It 
 
 Microservices in Sesam run in docker containers. These containers run on our Sesam-node in what we call a system. Below is a visual representation of the flow of hosting our microservice in Sesam.
 
-![microservice creation workflow](https://github.com/simenjorgensen/training/blob/master/workflow%20ms.png)
+<img src="https://github.com/simenjorgensen/training/blob/master/workflow%20ms.png" height="270"> 
 
 We build a Docker image that is the blueprint for creating the container with our microservice. This image is not a container itself, but merely the recipe for creating the container. We can create and run as many containers as we want from the same image.
 
@@ -649,6 +648,7 @@ Finally we pull the image from our Dockerhub repository and spin up a container 
 
 ***
 ## Setting up 
+
 First you need to sign up on [Docker](www.docker.com) and create a new repository.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/Docker__repo.png" height="400" width="650"> 
@@ -733,6 +733,7 @@ To check that the you have created image:
 
 ```docker images```
 
+### Testing 
 
 To test you image locally you can run it in command line/terminal.
 Next we'll need to run the image to create the container. 
@@ -745,6 +746,7 @@ Then to check you can either go to the url in the browser or do:
 
 ```curl -v http://localhost:5000/api/orders``` in terminal
 
+### Push to Dockerhub 
 
 Then we need to push the in to the repository:
 
@@ -754,6 +756,7 @@ Go to docker.com and check that you can see the tagname in you repository
 
 <img src="https://github.com/simenjorgensen/training/blob/master/docker_push.png" height="400" width="650"> 
 
+### Import to Sesam node
 
 Now we need to spin up the container in our Sesam node.
 
