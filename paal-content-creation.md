@@ -13,7 +13,7 @@ Microservices in Sesam run in docker containers. These containers run on our Ses
 
 ![microservice creation workflow](https://github.com/simenjorgensen/training/blob/master/workflow%20ms.png)
 
-We build a Docker image that is the blueprint for creating the container with our microservice. This image is not a container itself, but merely the recepe for creating the container. We can create and run as many containers as we want from the same image.
+We build a Docker image that is the blueprint for creating the container with our microservice. This image is not a container itself, but merely the recipe for creating the container. We can create and run as many containers as we want from the same image.
 
 The Docker image is then pushed up to a repostory on Dockerhub. This repository can be private or made public. When hosted in the repository the image can be pulled by anyone with access.
 
