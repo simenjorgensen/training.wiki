@@ -507,4 +507,4 @@ Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7
 ## CSV source to CSV sink
 We can also use other sources that the embedded data used previously. Let's have a look at how we can use a CSV-file as the source, do something with the data, then push it back out to a CSV.
 
-
+<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="200" width="650"> 
