@@ -31,9 +31,9 @@
 - [6.1 Workflow](https://github.com/simenjorgensen/training/wiki/Home#workflow)
 - [6.2 Getting started with microservices](https://github.com/simenjorgensen/training/wiki/Home#getting-started-with-microservices)
 - [6.2.1 Setting up](https://github.com/simenjorgensen/training/wiki/Home#setting-up)
-- [6.2.1 Testing](https://github.com/simenjorgensen/training/wiki/Home#testing)
-- [6.2.1 Push to Dockerhub](https://github.com/simenjorgensen/training/wiki/Home#push-to-dockerhub)
-- [6.2.1 Import to Sesam node](https://github.com/simenjorgensen/training/wiki/Home#import-to-sesam-node)
+- [6.2.2 Testing](https://github.com/simenjorgensen/training/wiki/Home#testing)
+- [6.2.3 Push to Dockerhub](https://github.com/simenjorgensen/training/wiki/Home#push-to-dockerhub)
+- [6.2.4 Import to Sesam node](https://github.com/simenjorgensen/training/wiki/Home#import-to-sesam-node)
 
 ***
 ## Introduction
