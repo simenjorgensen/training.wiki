@@ -1,13 +1,13 @@
 First you need to sign up on [Docker](www.docker.com) and create a new repository.
 
-<img src="https://github.com/simenjorgensen/training/blob/master/Docker__repo.png" height="200" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/Docker__repo.png" height="350" width="650"> 
 
 Then [download](https://www.docker.com/get-started) docker desktop. 
 
 You now need to download Python. Here we're using Python 3.6 but you can use any version after 3.5.
 Then install pip and flask. If you need help with this, just follow the instructions [here](https://docs.sesam.io/overview.html#getting-started).
 
-<img src="https://github.com/simenjorgensen/training/blob/master/flaskInstall.PNG" height="200" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/flaskInstall.PNG" height="350" width="650"> 
 
 Now you are ready to create the microservice.
 
@@ -17,12 +17,12 @@ Name your project “Demo_MicroserviceProject”.
 Inside your Demo_MicroserviceProject folder create a new text file called Dockerfile and paste:
 Then create a new folder called service inside your project.
 
-<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="200" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="350" width="650"> 
 
 Inside the service folder create a text file called requirements.txt and the python script called Demo_Microservice. Inside requirements paste:
 Inside the python file paste: 
 
-<https://github.com/simenjorgensen/training/blob/master/DemoService.PNG" height="200" width="650"> 
+<https://github.com/simenjorgensen/training/blob/master/DemoService.PNG" height="350" width="650"> 
 
 Create an image of the microservice
 ```docker build -t <docker_username>/<your_repository_name>:<tagname> .```
@@ -46,7 +46,7 @@ Then we need to push the in to the repository:
 
 Go to docker.com and check that you can see the tagname in you repository
 
-<img src="https://github.com/simenjorgensen/training/blob/master/docker_push.png" height="200" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/docker_push.png" height="350" width="650"> 
 
 
 Now we need to spin up the container in our Sesam node.
@@ -60,7 +60,7 @@ Inside the ```"docker"``` write
 }
 ```
 
-<img src="https://github.com/simenjorgensen/training/blob/master/systemconfigms.PNG" height="200" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/systemconfigms.PNG" height="350" width="650"> 
 
 Save it and click on **Status**. Click **Pull and request**, then **Refresh** and **Check health**. You can also hit **Refresh** in the **log** so you see that it's running as it should. 
 
@@ -68,9 +68,9 @@ Save it and click on **Status**. Click **Pull and request**, then **Refresh** an
 
 Then create a new pipe
 
-<img src="https://github.com/simenjorgensen/training/blob/master/pipe-orders-ms.PNG" height="200" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/pipe-orders-ms.PNG" height="350" width="650"> 
 
-<img src="https://github.com/simenjorgensen/training/blob/master/pipe-orders-ms-output.PNG" height="200" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/pipe-orders-ms-output.PNG" height="350" width="650"> 
 
 
 ***
