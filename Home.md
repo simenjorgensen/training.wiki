@@ -663,20 +663,70 @@ Create a new project in Pycharm (or whatever text editor you prefer). This tutor
 Name your project “Demo_MicroserviceProject”.
 
 Inside your Demo_MicroserviceProject folder create a new text file called Dockerfile and paste:
+```
+FROM python:3-alpine
+
+RUN apk update
+
+RUN pip install --upgrade pip
+
+COPY ./service/requirements.txt /service/requirements.txt
+RUN pip install -r /service/requirements.txt
+COPY ./service /service
+
+EXPOSE 5000
+
+CMD ["python3", "-u", "./service/DemoMicroservice.py"]
+```
 Then create a new folder called service inside your project.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="400" width="650"> 
 
-Inside the service folder create a text file called requirements.txt and the python script called Demo_Microservice. Inside requirements paste:
-Inside the python file paste: 
+Inside the service folder create a text file called requirements.txt and the python script called Demo_Microservice. Inside requirements paste: 
+```Flask==1.0.2```
 
-<https://github.com/simenjorgensen/training/blob/master/DemoService.PNG" height="400" width="650"> 
+Inside the python file paste: 
+```
+from flask import Flask, jsonify
+
+app = Flask(__name__)
+
+orders = [
+   {
+       'id': 1,
+       'Username': u'Unjudosely',
+       'Orders': u'Thinkpad',
+       'TotalSum': 8000
+   },
+   {
+       'id': 2,
+       'Username': u'Wimen1979',
+       'Orders': u'MacbookPro',
+       'TotalSum': 12000
+   },
+   {
+       'id': 3,
+       'Username': u'Gotin1984',
+       'Orders': u'Chormebook',
+       'TotalSum': 10000
+   }
+]
+
+@app.route('/api/orders', methods=['GET'])
+def get_orders():
+   return jsonify({'orders': orders})
+
+if __name__ == '__main__':
+   app.run(debug=True, host='0.0.0.0', port=5000)
+```
+
+<img src="https://github.com/simenjorgensen/training/blob/master/DemoService.PNG" height="400" width="650"> 
 
 Create an image of the microservice
 ```docker build -t <docker_username>/<your_repository_name>:<tagname> .```
 
 To check that the you have created image:
-``docker images```
+```docker images```
 
 
 To test you image locally you can run it in command line/terminal.
