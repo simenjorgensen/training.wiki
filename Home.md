@@ -644,7 +644,84 @@ The Docker image is then pushed up to a repostory on Dockerhub. This repository 
 
 Finally we pull the image from our Dockerhub repository and spin up a container on our Sesam-node. The container is created from the image and started. The Docker-commands for this are performed by Sesam. We simply specify the location of the image on Dockerhub in our Sesam system configuration and the contaner is spun up automatically.
 
+***
+## Setting up 
 
+
+<img src="https://github.com/simenjorgensen/training/blob/master/Docker__repo.png" height="400" width="650"> 
+
+Then [download](https://www.docker.com/get-started) docker desktop. 
+
+You now need to download Python. Here we're using Python 3.6 but you can use any version after 3.5.
+Then install pip and flask. If you need help with this, just follow the instructions [here](https://docs.sesam.io/overview.html#getting-started).
+
+<img src="https://github.com/simenjorgensen/training/blob/master/flaskInstall.PNG" height="400" width="650"> 
+
+Now you are ready to create the microservice.
+
+Create a new project in Pycharm (or whatever text editor you prefer). This tutorial will be using Pycharm. 
+Name your project “Demo_MicroserviceProject”.
+
+Inside your Demo_MicroserviceProject folder create a new text file called Dockerfile and paste:
+Then create a new folder called service inside your project.
+
+<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="400" width="650"> 
+
+Inside the service folder create a text file called requirements.txt and the python script called Demo_Microservice. Inside requirements paste:
+Inside the python file paste: 
+
+<https://github.com/simenjorgensen/training/blob/master/DemoService.PNG" height="400" width="650"> 
+
+Create an image of the microservice
+```docker build -t <docker_username>/<your_repository_name>:<tagname> .```
+
+To check that the you have created image:
+``docker images```
+
+
+To test you image locally you can run it in command line/terminal.
+Next we'll need to run the image to create the container. 
+```docker run -p <local_port>:<container_port> <docker_username>/<your_repository_name>:<tagname>```
+
+Set ```<local_port>``` to 5000 and the ```<container_port>``` should be the same as the you expose in the Dockerfile. 
+
+Then to check you can either go to the url in the browser or do:
+```curl -v http://localhost:5000/api/orders``` in terminal
+
+
+Then we need to push the in to the repository:
+```docker push <docker_username>/<your_repository_name>:<tagname>```
+
+Go to docker.com and check that you can see the tagname in you repository
+
+<img src="https://github.com/simenjorgensen/training/blob/master/docker_push.png" height="400" width="650"> 
+
+
+Now we need to spin up the container in our Sesam node.
+
+Create a new system in your node. Choose ```microservice prototype``` as template. Give it a proper name. 
+Inside the ```"docker"``` write 
+```json
+"docker": {
+    "image": "<docker_username>/<your_repository_name>:<tagname>",
+    "port":5000
+}
+```
+
+<img src="https://github.com/simenjorgensen/training/blob/master/systemconfigms.PNG" height="400" width="650"> 
+
+Save it and click on **Status**. Click **Pull and request**, then **Refresh** and **Check health**. You can also hit **Refresh** in the **log** so you see that it's running as it should. 
+
+<img src="https://github.com/simenjorgensen/training/blob/master/ms-sytemstatus.PNG" height="400" width="650"> 
+
+Then create a new pipe
+
+<img src="https://github.com/simenjorgensen/training/blob/master/pipe-orders-ms.PNG" height="400" width="650"> 
+
+<img src="https://github.com/simenjorgensen/training/blob/master/pipe-orders-ms-output.PNG" height="400" width="650"> 
+
+
+***
 
 
 
