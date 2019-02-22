@@ -628,11 +628,14 @@ Select as shown in figures below:
 
 The DTL in Sesam is a powerful tool to transform our data. But sometimes we need to do something with our data that is outside the scope of the DTL. We can then create a microservice that does what we need and run it inside Sesam to serve those needs. We can also use a microservice when we need to connect to an external system where the connection point is not compatible with the Sesam source systems. The microservice can be made according to our preferrences and in any language.
 
+<img src="https://github.com/simenjorgensen/training/blob/master/MS%20types.jpg" height="400" width="650"> 
+
 ![Three different purposes of microservices in Sesam](https://github.com/simenjorgensen/training/blob/master/MS%20types.jpg)
 
 As shown in the diagram above a microservice can fill three different roles. It can take source data from datasets inside Sesam, do something that we can not do with DTL, and deliver it back into Sesam. It can also retrieve data from an external system, optionally transform it, and deliver it into Sesam. Lasty it can retrieve data from Sesam, change it if needed, and deliver it to an external system.
 
 ***
+### Workflow
 
 Microservices in Sesam run in docker containers. These containers run on our Sesam-node in what we call a system. Below is a visual representation of the flow of hosting our microservice in Sesam.
 
@@ -723,23 +726,28 @@ if __name__ == '__main__':
 <img src="https://github.com/simenjorgensen/training/blob/master/DemoService.PNG" height="400" width="650"> 
 
 Create an image of the microservice
+
 ```docker build -t <docker_username>/<your_repository_name>:<tagname> .```
 
 To check that the you have created image:
+
 ```docker images```
 
 
 To test you image locally you can run it in command line/terminal.
 Next we'll need to run the image to create the container. 
+
 ```docker run -p <local_port>:<container_port> <docker_username>/<your_repository_name>:<tagname>```
 
 Set ```<local_port>``` to 5000 and the ```<container_port>``` should be the same as the you expose in the Dockerfile. 
 
 Then to check you can either go to the url in the browser or do:
+
 ```curl -v http://localhost:5000/api/orders``` in terminal
 
 
 Then we need to push the in to the repository:
+
 ```docker push <docker_username>/<your_repository_name>:<tagname>```
 
 Go to docker.com and check that you can see the tagname in you repository
@@ -751,6 +759,7 @@ Now we need to spin up the container in our Sesam node.
 
 Create a new system in your node. Choose ```microservice prototype``` as template. Give it a proper name. 
 Inside the ```"docker"``` write 
+
 ```json
 "docker": {
     "image": "<docker_username>/<your_repository_name>:<tagname>",
