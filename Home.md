@@ -638,7 +638,7 @@ As shown in the diagram above a microservice can fill three different roles. It 
 
 Microservices in Sesam run in docker containers. These containers run on our Sesam-node in what we call a system. Below is a visual representation of the flow of hosting our microservice in Sesam.
 
-<img src="https://github.com/simenjorgensen/training/blob/master/workflow%20ms.png" width="350"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/workflow%20ms.png" height="350"> 
 
 We build a Docker image that is the blueprint for creating the container with our microservice. This image is not a container itself, but merely the recipe for creating the container. We can create and run as many containers as we want from the same image.
 
