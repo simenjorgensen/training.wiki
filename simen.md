@@ -1,10 +1,8 @@
 First you need to sign up on [Docker](www.docker.com) and create a new repository.
 
-<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="200" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/Docker__repo.png" height="200" width="650"> 
 
 Then [download](https://www.docker.com/get-started) docker desktop. 
-
-<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="200" width="650"> 
 
 You now need to download Python. Here we're using Python 3.6 but you can use any version after 3.5.
 Then install pip and flask. If you need help with this, just follow the instructions [here](https://docs.sesam.io/overview.html#getting-started).
@@ -24,7 +22,7 @@ Then create a new folder called service inside your project.
 Inside the service folder create a text file called requirements.txt and the python script called Demo_Microservice. Inside requirements paste:
 Inside the python file paste: 
 
-<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="200" width="650"> 
+<https://github.com/simenjorgensen/training/blob/master/DemoService.PNG" height="200" width="650"> 
 
 Create an image of the microservice
 ```docker build -t <docker_username>/<your_repository_name>:<tagname> .```
@@ -32,7 +30,6 @@ Create an image of the microservice
 To check that the you have created image:
 ``docker images```
 
-<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="200" width="650"> 
 
 To test you image locally you can run it in command line/terminal.
 Next we'll need to run the image to create the container. 
@@ -43,14 +40,13 @@ Set ```<local_port>``` to 5000 and the ```<container_port>``` should be the same
 Then to check you can either go to the url in the browser or do:
 ```curl -v http://localhost:5000/api/orders``` in terminal
 
-<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="200" width="650"> 
 
 Then we need to push the in to the repository:
 ```docker push <docker_username>/<your_repository_name>:<tagname>```
 
 Go to docker.com and check that you can see the tagname in you repository
 
-<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="200" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/docker_push.png" height="200" width="650"> 
 
 
 Now we need to spin up the container in our Sesam node.
@@ -64,16 +60,17 @@ Inside the ```"docker"``` write
 }
 ```
 
-<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="200" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/systemconfigms.PNG" height="200" width="650"> 
 
 Save it and click on **Status**. Click **Pull and request**, then **Refresh** and **Check health**. You can also hit **Refresh** in the **log** so you see that it's running as it should. 
 
-<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="200" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/ms-sytemstatus.PNG" height="200" width="650"> 
 
 Then create a new pipe
 
-<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="200" width="650"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/pipe-orders-ms.PNG" height="200" width="650"> 
 
+<img src="https://github.com/simenjorgensen/training/blob/master/pipe-orders-ms-output.PNG" height="200" width="650"> 
 
 
 ***
