@@ -28,12 +28,12 @@
 - [6.5.1 CSV endpoint sink](https://github.com/simenjorgensen/training/wiki/Home#CSV-endpoint-sink)
 - [6.5.2 Labs 7 and 8](https://github.com/simenjorgensen/training/wiki#labs-7-and-8)
 #### [7. Microservices](https://github.com/simenjorgensen/training/wiki/Home#microservices)
-- [6.1 Workflow](https://github.com/simenjorgensen/training/wiki/Home#workflow)
-- [6.2 Getting started with microservices](https://github.com/simenjorgensen/training/wiki/Home#getting-started-with-microservices)
-- [6.2.1 Setting up](https://github.com/simenjorgensen/training/wiki/Home#setting-up)
-- [6.2.2 Testing](https://github.com/simenjorgensen/training/wiki/Home#testing)
-- [6.2.3 Push to Dockerhub](https://github.com/simenjorgensen/training/wiki/Home#push-to-dockerhub)
-- [6.2.4 Import to Sesam node](https://github.com/simenjorgensen/training/wiki/Home#import-to-sesam-node)
+- [7.1 Workflow](https://github.com/simenjorgensen/training/wiki/Home#workflow)
+- [7.2 Getting started with microservices](https://github.com/simenjorgensen/training/wiki/Home#getting-started-with-microservices)
+- [7.2.1 Setting up](https://github.com/simenjorgensen/training/wiki/Home#setting-up)
+- [7.2.2 Testing](https://github.com/simenjorgensen/training/wiki/Home#testing)
+- [7.2.3 Push to Dockerhub](https://github.com/simenjorgensen/training/wiki/Home#push-to-dockerhub)
+- [7.2.4 Import to Sesam node](https://github.com/simenjorgensen/training/wiki/Home#import-to-sesam-node)
 
 ***
 ## Introduction
