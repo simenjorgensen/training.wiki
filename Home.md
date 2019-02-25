@@ -495,7 +495,7 @@ The outermost object would be your pipe configuration, which is omitted here for
 {
     "sink": {
         "type": "sql",
-        "system": "my-sql-system",
+        "system": "my-mssql-system",
         "table": "customers"
     }
 }
@@ -633,8 +633,7 @@ Let's look at an example:
   "remove_namespaces": true
 }
 ```
-In this example we want to create a SQL table containing data from the ```"db-employee"``` dataset.
-
+This sink configuration creates an SQL table containing data from the ```"db-employee"``` dataset.
 
 ***
 ## Microservices
@@ -644,8 +643,8 @@ The DTL in Sesam is a powerful tool to transform our data. But sometimes we need
 <img src="https://github.com/simenjorgensen/training/blob/master/MS%20types.jpg" height="300" width="530"> 
 
 
-As shown above, irrespective of nature or technologies of external system ,we can easily connect with 
-them using microservice to read,write and update data. Microservice supports with Sesam also give powerful tool to do more with data that may not possible with DTL.
+As shown above, irrespective of nature or technologies of external system, we can easily connect with 
+them using microservices to read, write and update data. Microservices adds flexibility to do more with data that may not be possible with DTL. also give powerful tool to do more with data that may not possible with DTL.
 
 
 ### Workflow
