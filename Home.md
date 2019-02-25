@@ -109,7 +109,7 @@ Because the data is password encrypted and we need to fix that. Go to **Variable
 
 7. Click **Save**.
 
-We have now made our first pipe! Feel free to browse the different tabs of this pipe and explore. We can always find the pipe in the pipe list of our "Pipes" view.
+We have now made our first pipe! Feel free to browse the different tabs of this pipe and explore. We can always find the pipe in the pipe list of our **Pipes** view.
 
 If you click **Start** on the pipe it will run with the config you have created. After this you can find all the resulting entities in the **Output** tab of the pipe.
 
@@ -152,7 +152,7 @@ Here we have the same system setup as before, but we have added some functions i
 Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables and refer to the source and the target respectively. 
 
 ### More labtime 
-Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#Labs-2) to get try transforming data through tasks 2 and 3.
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-2) and do Labs 2 and 3.
 
 ***
 ## Merge
@@ -164,7 +164,7 @@ Merging gives us an aggregated representation of two or more datasets​​.
 We can create an aggregated dataset source that contains all the data from multiple dataset through using source type ```"merge"```. With this merge type we will join datasets through properties that have corresponding values across different datasets. The resulting aggregated dataset will contain entities with all the properties from the different datasets.
 
 ![Database tables showing that only entities with some identical parameter value will combine into the same entity in our merged dataset](https://github.com/simenjorgensen/training/blob/master/db%20table%20after%20merge.PNG)
-When merging datasets we need to combine entities through identical values across datasets. In the image above we merge datasets A and B through their "lastname" properties and B and C through their "email" properties. As we can see, the resulting dataset will have "null" values in the fields that can not be populated through entities with matching values.
+When merging datasets we need to combine entities through identical values across datasets. In the image above we merge datasets A and B through their "lastname" properties, and B and C through their "email" properties. As we can see, the resulting dataset will have "null" values in the fields that can not be populated through entities with matching values.
 
 This way you can for example combine a customer dataset with an order dataset through the ```"customer_id"``` and work with entities that contain both the customer info and that customer’s orders as seen below.
 ```json
@@ -189,7 +189,7 @@ In the configuration above we have given the datasets aliases in the source conf
 ***
 #### Global datasets
 
-Global datasets are key to getting the most out of using Sesam. We combine data from sources with logically linked information to provide one common place to then retrieve this data from when needed. Learn more about the practices and benefits of using globals [here].
+Global datasets are key to getting the most out of using Sesam. We combine data from sources with logically linked information to provide one common place to then retrieve this data from when needed.
 
 ***
 #### Namespace identifiers
