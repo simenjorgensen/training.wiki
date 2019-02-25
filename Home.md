@@ -240,7 +240,7 @@ Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-4
 
 ### Merging with DTL
 
-We can merge entities in the transform section (DTL) with the ```["merge"]``` as a function. This will combine its input properties(for example Age, cellNumber and salary) into target dataset .
+We can merge entities in the transform section (DTL) with the ```["merge"]``` function. This will combine its input properties (for example Age, CellNumber and salary) into the target dataset .
 ```
     ["merge",
             ["list", {
@@ -251,11 +251,8 @@ We can merge entities in the transform section (DTL) with the ```["merge"]``` as
            }]
     ]
 ```
-We will later see  the use of the ```["merge"]``` function in combination with functions that fetch entities from other datasets.
+We will later see the use of the ```["merge"]``` function in combination with functions that fetch entities from other datasets.
 ***
-
-
-
 
 ## Hops
 The ```["hops"]``` joins two datasets and return the records from first and matched with second dataset.
