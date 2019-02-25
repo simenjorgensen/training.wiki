@@ -792,7 +792,7 @@ Inside the ```"docker"``` parameter write:
 
 Save it and click on **Status**. Click **Pull and request**, then **Refresh** and **Check health**. You can also hit **Refresh** in the **log** so you see that it's running as it should. 
 
-<img src="https://github.com/simenjorgensen/training/blob/master/ms-sytemstatus.PNG" height="400" width="650"> 
+![](https://github.com/simenjorgensen/training/blob/master/system_microservice.gif)
 
 Then create a new pipe.
 
