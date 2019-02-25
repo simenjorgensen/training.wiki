@@ -274,8 +274,8 @@ We will later see the use of the ```["merge"]``` function in combination with fu
           }
         ]​
       ]​
+     }
     }
-  }​
 ```
 In this transform we first copy everything from the source dataset into the target. To do a ```["hops"]``` you first add a new property to the target dataset. Then, inside that ```["add"]``` you call on the ```["hops"]``` function to fetch entities from the specified dataset (```"global-orders"```). 
 
