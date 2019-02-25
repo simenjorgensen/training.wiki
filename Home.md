@@ -590,7 +590,7 @@ Let's look at an example:
       "source_property": "department"
     }, {
       "type": "string",
-      "name": "sallary",
+      "name": "salary",
       "default": "",
       "allow_null": true,
       "index": false,
