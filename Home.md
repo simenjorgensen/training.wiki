@@ -319,22 +319,30 @@ Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-6
 ### Should I "add" or "merge" an apply-hops?
 
 As you can see in the examples below we want to add the "City" and "Municipality" from another dataset to the source. In the two examples we have the same source but the difference lie in how we use the ```["apply-hops"]```.
-In the first case we ```["add"]``` a new property called ```"order-data"``` which you can see in the results creates a dictionary containing "City" and "Municipality" in ```"order-data"```. 
+In the first case we ```["add"]``` a new property called ```"difi-data"``` which you can see in the results creates a dictionary containing "City" and "Municipality" in ```"difi-data"```. 
 ```json
-  "transform": {
+"transform": {
     "type": "dtl",
     "rules": {
       "default": [
         ["copy", "*"],
-        ["add","order-data",
+        ["add","difi-data",
           ["apply-hops", "foobar", {
             "datasets": ["difi-postnummer dip"],
             "where": [
-              ["eq", "_S.ZipCode", "dip.postnummer"]
+              ["or",
+                ["eq", "_S.azure-person:ZipCode", "dip.postnummer"],
+                ["eq", "_S.crm-person:PostalCode", "dip.postnummer"]
+              ]
             ]
           }]
         ],
-        ["add", "baz", "_T.foo.postnummer-ni"]
+        ["comment", "Below code will first check zipcode in azure-person dataset ,if it is null then it goes to crm-person dataset and so on. Basically we prioritize the order on most trusted values."],
+        ["add", "zipcode",
+          ["coalesce",
+            ["list", "_S.azure-person:ZipCode", "_S.crm-person:PostalCode", "_S.firebase-person:ZipCode"]
+          ]
+        ]
       ],
       "foobar": [
         ["add", "Municipality", "_S.kommunenavn"],
@@ -342,16 +350,15 @@ In the first case we ```["add"]``` a new property called ```"order-data"``` whic
       ]
     }
   }
-}
 ```
 Results:
-![](https://github.com/simenjorgensen/training/blob/master/merge_applyhops.png)
+![](https://github.com/simenjorgensen/training/blob/master/add_applyhops.png)
 ***
 In the second example, instead of adding the ```["apply-hops"]```, we use ```["merge"]```. This will add the "City" and "Municipality" as properties in the source. 
 
 
 ```json
-  "transform": {
+"transform": {
     "type": "dtl",
     "rules": {
       "default": [
@@ -360,11 +367,19 @@ In the second example, instead of adding the ```["apply-hops"]```, we use ```["m
           ["apply-hops", "foobar", {
             "datasets": ["difi-postnummer dip"],
             "where": [
-              ["eq", "_S.ZipCode", "dip.postnummer"]
+              ["or",
+                ["eq", "_S.azure-person:ZipCode", "dip.postnummer"],
+                ["eq", "_S.crm-person:PostalCode", "dip.postnummer"]
+              ]
             ]
           }]
         ],
-        ["add", "baz", "_T.foo.postnummer-ni"]
+        ["comment", "Below code will first check zipcode in azure-person dataset ,if it is null then it goes to crm-person dataset and so on.basically we prioritize the order on most trusted values."],
+        ["add", "zipcode",
+          ["coalesce",
+            ["list", "_S.azure-person:ZipCode", "_S.crm-person:PostalCode", "_S.firebase-person:ZipCode"]
+          ]
+        ]
       ],
       "foobar": [
         ["add", "Municipality", "_S.kommunenavn"],
@@ -372,10 +387,9 @@ In the second example, instead of adding the ```["apply-hops"]```, we use ```["m
       ]
     }
   }
-}
 ```
 Results:
-![](https://github.com/simenjorgensen/training/blob/master/add_applyhops.png)
+![](https://github.com/simenjorgensen/training/blob/master/merge_applyhops.png)
 
 ***
 ## Sinks
