@@ -752,7 +752,7 @@ To check that the you have created image run the command:
 
 ### Testing 
 
-To test you image locally you can run it in command line/terminal.
+To test that you can run a container from your image locally you can run it in command line/terminal.
 Next we'll need to run the image to create the container. 
 
 ```docker run -p <local_port>:<container_port> <docker_username>/<your_repository_name>:<tagname>```
@@ -766,11 +766,11 @@ Then to check you can either go to the url in the browser or do:
 
 ### Push to Dockerhub 
 
-Then we need to push the in to the repository:
+Then we need to push the image to the repository:
 
 ```docker push <docker_username>/<your_repository_name>:<tagname>```
 
-Go to docker.com and check that you can see the tagname in you repository
+Go to hub.docker.com and check that you can see the tagname in you repository.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/docker_push.png" height="400" width="650"> 
 
