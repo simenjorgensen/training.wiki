@@ -405,7 +405,7 @@ You can also download the output by copying the cURL and creating your .csv file
 
 ***
 
-### SQL database to CSV file step by step 
+### SQL database to CSV file output step by step 
 
 In this next chapter we will walk you through the steps of using a SQL database as a source and create a CSV endpoint. First, if you don't have access to a SQL server you can sign up at [ElephantSQL](https://elephantsql.com) and select a free trial. 
 
