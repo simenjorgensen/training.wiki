@@ -62,10 +62,9 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 
 1. Go to https://portal.sesam.io/ and click on sign up.
 
-2. Once you've signed up you'll see this page.
-<img src="https://github.com/simenjorgensen/training/blob/master/dashboard%20view.PNG" height="200" width="650"> 
+2. Once you've signed up you'll see this page. Click on Request private trail.
 
-3. Click on Request private trail.
+<img src="https://github.com/simenjorgensen/training/blob/master/dashboard%20view.PNG" height="200" width="650"> 
 
 4. Once you get the access from the Sesam team you'll get your own Dev Node card in the Dashboard. 
 
