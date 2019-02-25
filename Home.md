@@ -156,7 +156,7 @@ The [Labs page](https://github.com/simenjorgensen/training/wiki/Labs) hepls us g
 
 Merging gives us an aggregated representation of two or more datasets​​.
 
-### Merging sources
+### 6.3.1Merging sources
 
 We can create an aggregated dataset source that contains all the data from multiple dataset through using source type ```"merge"```. With this merge type we will join datasets through properties that have corresponding values across different datasets. The resulting aggregated dataset will contain entities with all the properties from the different datasets.
 
@@ -183,11 +183,11 @@ The ```”version”``` property refers to the version of the merge source. The 
 
 In the configuration above we have given the datasets aliases in the source config for easy referencing later in the source configuration. As we added the ```store-customer``` dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
 
-#### Global datasets
+#### 6.3.1.1 Global datasets
 
 Global datasets are key to getting the most out of using Sesam. We combine data from sources with logically linked information to provide one common place to then retrieve this data from when needed. This will reduce the total number of pipes needed compared to a system where you get data from the original sources each time.
 
-#### Namespace identifiers
+#### 6.3.1.2 Namespace identifiers
 
 A namespaced identifier consists of two parts; a namespace and an identifier. The namespace part can consist of any character, including colons. The identifier part can consist of any character except colons (:).
 
@@ -233,10 +233,10 @@ Now, you have unique namespace identifiers based on SSN, which you can refer to 
   },
 ```
 
-#### Labs 3
+#### 6.3.1.3 Labs 3
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-3) and do Lab 3.
 ***
-### Merging with DTL
+### 6.3.2 Merging with DTL
 
 We can merge entities in the transform section (DTL) with the ```["merge"]``` function. This will combine its input properties (for example Age, CellNumber and salary) into the target dataset .
 ```
@@ -252,7 +252,7 @@ We can merge entities in the transform section (DTL) with the ```["merge"]``` fu
 We will later see the use of the ```["merge"]``` function in combination with functions that fetch entities from other datasets.
 ***
 
-## Hops
+## 6.4 Hops
 ```["hops"]``` joins two datasets and returns the entities where the parameters we specify match.
 ```json
 "transform": {​
@@ -274,10 +274,10 @@ We will later see the use of the ```["merge"]``` function in combination with fu
 ```
 In this transform we first copy everything from the source dataset into the target. To do a ```["hops"]``` you first add a new property to the target dataset. Then, inside that ```["add"]``` you call on the ```["hops"]``` function to fetch entities from the specified dataset (```"global-orders"```). 
 
-### Labs 4
+### 6.4.1 Labs 4
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-4) and do Lab 4.
 
-## Apply-hops
+## 6.5 Apply-hops
 
 There is also the function ```["apply-hops"]``` which is a combined ```["apply"]``` and ```["hops"]``` function. This adds another "rule" in the DTL configuration in which we can specify how to implement the entities fetched with the hops. You can read more about the ```["apply"]``` function [here](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations).
 
@@ -302,11 +302,11 @@ There is also the function ```["apply-hops"]``` which is a combined ```["apply"]
 ```
 This will retrieve orders through the hops expression and then add them using the order transformation rule. The output is a dataset where the ID of all orders are added to the customers from the source dataset.
 
-### Lab 5
+### 6.5.1 Lab 5
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-5) and do Lab 5.
 ***
 
-### Should I "add" or "merge" an apply-hops?
+### 6.5.2 Should I "add" or "merge" an apply-hops?
 
 As you can see in the examples below we want to add the "City" and "Municipality" from another dataset to the source. In the two examples we have the same source but the difference is in how we use the ```["apply-hops"]```.
 In the first case we ```["add"]``` a new property called ```"difi-data"``` which you can see in the results creates a dictionary containing "City" and "Municipality" in ```"difi-data"```. 
@@ -346,7 +346,6 @@ Results:
 ***
 In the second example, instead of adding the ```["apply-hops"]```, we use ```["merge"]```. This will add the "City" and "Municipality" as properties in the source. 
 
-
 ```json
 "transform": {
     "type": "dtl",
@@ -381,15 +380,15 @@ In the second example, instead of adding the ```["apply-hops"]```, we use ```["m
 Results:
 ![](https://github.com/simenjorgensen/training/blob/master/merge_applyhops.png)
 
-### Lab 6
+## 6.6 Lab 6
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-6) and do Lab 6.
 ***
-# Sinks
+# 7. Sinks
 Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.
 
 Sinks can support batching by implementing specific methods and accumulating entities in a buffer before writing the batch. The size of each batch can be specified using the batch_size property on the pipe. See the section on batching for more information. We also recommend that you read about the [sinks](https://docs.sesam.io/configuration.html#sinks) in the documentation.
 
-## CSV endpoint sink
+## 7.1 CSV endpoint sink
 We will first look at setting up a sink to expose the output for a .csv (comma separated values) file. The CSV endpoint sink does not support pumping and the batching explained above. The only way to have entities flow through the pipe is by requesting the output as explained below.
 ```
 "sink": {
@@ -403,10 +402,10 @@ After creating a pipe with a CSV endpoint sink you can go to the "Output" tab of
 
 You can also download the output by copying the cURL and creating your .csv file in a CLI like curl or Git Bash. Paste the cURL into you CLI and add " > my_file.csv" at the end. This will create the file at your current location. You can remove the entity limit and get all entities by removing "?limit=X" from the curl.
 
-## Lab 7
+## 7.2 Lab 7
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7) and do Lab 7.
 ***
-## SQL database to CSV file output step by step 
+## 7.3 SQL database to CSV file output step by step 
 
 In this next chapter we will walk you through the steps of using a SQL database as a source and create a CSV endpoint. First, if you don't have access to a SQL server you can sign up at [ElephantSQL](https://elephantsql.com) and select a free trial. 
 
@@ -424,13 +423,13 @@ In the ```"_id"``` you'll create the name of the system (the same as creating a 
 - ```"password"```: **Password**
 - ```"username"```: **User & Default database**
 
-### Using secrets
+### 7.3.1 Using secrets
 
 <img src="https://github.com/simenjorgensen/training/blob/master/new_system3.png" height="400" width="600">
 
 As you can see we are using secrets for the database, password and username. To do this go into the **Secrets** tab, click **Add secret**, give it a name (e.g. "password" for the password and "username" for the username) and paste the values from ElephantSQL. Read more about secrets [here](https://docs.sesam.io/security.html).
 
-### Creating a table in the database
+### 7.3.2 Creating a table in the database
 
 Until now your database has been empty. If you are not familiar with SQL, do not worry. We have created some sample data for you. In ElephantSQL, click on **Browser** in the left menu. 
 
@@ -470,7 +469,7 @@ Head back to your Dev node. Now you can create a new pipe that pulls this table 
 
 You are now free to transform the data as you want, but it is not needed and will be omitted here. 
 
-### CSV sink
+### 7.3.3 Creating our CSV sink
  
 <img src="https://github.com/simenjorgensen/training/blob/master/csv-endpoint.png" height="380" width="550">
 
@@ -484,12 +483,8 @@ Select as shown in figures below:
 
 <img src="https://github.com/simenjorgensen/training/blob/master/csv-test.png" height="270" width="320"><img src="https://github.com/simenjorgensen/training/blob/master/csv-test2.png" height="270" width="320">
 
-### Labs 6 and 7
-Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7) and do the last two tasks, 6 and 7.
-
 ***
-
-### SQL sink example configuration
+## 7.4 SQL sink example configuration
 
 The outermost object would be your pipe configuration, which is omitted here for brevity:
 ```json
@@ -637,7 +632,7 @@ Let's look at an example:
 This sink configuration creates an SQL table containing data from the ```"db-employee"``` dataset.
 
 ***
-# Microservices
+# 8. Microservices
 
 The DTL in Sesam is a powerful tool to transform our data. But sometimes we need to do something with our data that is outside the scope of the DTL. We can then create a microservice that does what we need and run it inside Sesam to serve those needs. We can also use a microservice when we need to connect to an external system where the connection point is not compatible with the Sesam source systems. The microservice can be made according to our preferrences and in any language.
 
@@ -648,7 +643,7 @@ As shown above, irrespective of nature or technologies of external system, we ca
 them using microservices to read, write and update data. Microservices add flexibility to do more with data than may be possible with DTL.
 
 
-## Workflow
+## 8.1 Workflow
 
 Microservices in Sesam run in docker containers. These containers run on our Sesam-node in what we call a system. Below is a visual representation of the flow of hosting our microservice in Sesam.
 
@@ -661,9 +656,9 @@ The Docker image is then pushed up to a repostory on Dockerhub. This repository 
 Finally we pull the image from our Dockerhub repository and spin up a container on our Sesam-node. The container is created from the image and started. The Docker-commands for this are performed by Sesam. We simply specify the location of the image on Dockerhub in our Sesam system configuration and the contaner is spun up automatically.
 
 ***
-## Getting started with microservices 
+## 8.2 Getting started with microservices 
 
-### Setting up 
+### 8.2.1 Setting up 
  
 First you need to sign up on [Docker](www.docker.com) and create a new repository.
 
@@ -751,7 +746,7 @@ To check that the you have created image run the command:
 ```docker images```
 
 
-### Testing 
+### 8.2.2 Testing 
 
 To test that you can run a container from your image locally you can run it in command line/terminal.
 Next we'll need to run the image to create the container. 
@@ -765,7 +760,7 @@ Then to check you can either go to the url in the browser or do:
 ```curl -v http://localhost:5000/api/orders``` in terminal
 
 
-### Push to Dockerhub 
+### 8.2.3 Push to Dockerhub 
 
 Then we need to push the image to the repository:
 
@@ -775,7 +770,7 @@ Go to hub.docker.com and check that you can see the tagname in you repository.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/docker_push.png" height="400" width="650"> 
 
-### Import to Sesam node
+### 8.2.4 Import to Sesam node
 
 Now we need to spin up the container in our Sesam node.
 
