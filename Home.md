@@ -12,7 +12,7 @@
 - [5.1 Lab 1](https://github.com/simenjorgensen/training/wiki#check-out-the-lab)
 #### [6. Understanding of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Understanding-of-some-basic-functions)
 - [6.1 Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)
-- [6.1.1 Labs 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
+-- [6.1.1 Labs 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
 - [6.2 Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)
 - [6.2.1 Merging sources](https://github.com/simenjorgensen/training/wiki#merging-sources)
 - [6.2.1.1 Global datasets](https://github.com/simenjorgensen/training/wiki#global-datasets)
@@ -46,8 +46,8 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 # Glossary
 **Datasets:** Sesam stores its data as datasets that consist of entities. Datasets are used as sources for data transformation and stored as new datasets and sources for delivering data to target systems (endpoints).\
 **Entity:** Sesam uses an entity data model as the core representation of data. Each entity is a dictionary of key-value pairs. Each key is a string and the value can be either a literal value, a list or another dictionary.\
-**Pipe:** It defines the flow of data in Sesam. They consist of a source, and can also have a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink.\
-**Pumps:** It is a scheduler that handles the mechanics of sending data from a source to a sink. It runs periodically or on a 'cron' schedule and reads entities from a data source and writes them to a data sink.\
+**Pipe:** Defines the flow of data in Sesam. They consist of a source, and can also have a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink.\
+**Pumps:** A scheduler that handles the mechanics of sending data from a source to a sink. It runs periodically or on a 'cron' schedule and reads entities from a data source and writes them to a data sink.\
 **Sink:** Sinks are at the receiving end of pipes and are responsible for writing entities into an internal dataset or a target system.\
 **Sources:** Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others.\
 **System**: A system component represents a computer system that can provide data entities. Its task is to provide common properties and services that can be used by several data sources, such as connection pooling, authentication settings, communication protocol settings and so on.\
@@ -56,7 +56,7 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 # Prerequisite for Installation
   You must sign up using the Sesam Portal to install Sesam. The default installation type is a cloud based installation, but it's also possible to install Sesam on-premise or in a local cloud environment. This document assumes a cloud based installation. You can also access an existing Sesam installation by registering in the [Sesam Portal](https://portal.sesam.io/) and obtaining an invitation from someone with management permissions for the existing installation.
 
-# Setting up your Sesam 
+# Setting up your Sesam node
 
 ## Sign up
 
