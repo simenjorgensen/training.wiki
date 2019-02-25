@@ -576,7 +576,7 @@ In the ```"_id"``` you'll create the name of the system (the same as creating a 
 
 ### Using secrets
 
-<img src="https://github.com/simenjorgensen/training/blob/master/new_system2.png" height="400" width="600">
+<img src="https://github.com/simenjorgensen/training/blob/master/new_system3.png" height="400" width="600">
 
 As you can see we are using secrets for the database, password and username. To do this go into the **Secrets** tab, click **Add secret**, give it a name (e.g. "password" for the password and "username" for the username) and paste the values from ElephantSQL. Read more about secrets [here](https://docs.sesam.io/security.html).
 
