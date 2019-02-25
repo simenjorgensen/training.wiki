@@ -53,7 +53,7 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 **System**: A system component represents a computer system that can provide data entities. Its task is to provide common properties and services that can be used by several data sources, such as connection pooling, authentication settings, communication protocol settings and so on.\
 **Transformation:** These are described using the Data Transformation Language (DTL). It is here you transform your data from many datasets to construct new entities into new datasets.
 
-# 3. Prerequisite for Installation
+# 3 Prerequisite for Installation
   You must sign up using the Sesam Portal to install Sesam. The default installation type is a cloud based installation, but it's also possible to install Sesam on-premise or in a local cloud environment. This document assumes a cloud based installation. You can also access an existing Sesam installation by registering in the [Sesam Portal](https://portal.sesam.io/) and obtaining an invitation from someone with management permissions for the existing installation.
 
 # 4. Setting up your Sesam node
