@@ -27,12 +27,12 @@ Scope: Remove and add.
 ***
 ## Lab 3
 
-Scope: Merge multiple datasets in source.​
+Scope: Merge multiple datasets in source to create a global.​
 
-- Create New pipe , following naming conventions​
+- Create New pipe. Call this pipe <your_name>-global-person.
 - Select source system: system:sesam-node.
 - Select provider type: merge prototype.​
-- Now list three datasets in the source followed by an alias (e.g. ```"crm-person crm"```, ```"firebase-person fir"``` and ```"azure-person azu"```).
+- List these four datasets in the source, followed by an alias:  ```"crm-person crm"```, ```"firebase-person fir"```, ```"azure-person azu"``` and ```"salesforce-userprofile"```.
 - Use ```["equality"]``` to merge the datasets on matching values.
 - Set ```"identity"``` to ```"first"```.
 - Set ```"version"``` to 2​.
@@ -44,40 +44,36 @@ Scope: Merge multiple datasets in source.​
 
 Scope: Hops
 
-* Create new pipe. 
-* Select the dataset from Lab 4 as source. 
-* ```["copy" , "*"]```.
-* Add the property "kommunenavn" from "difi-postnummer" by using ```["hops"]```.
+* In the same pipe that we created in lab 3 we want to 'hop' to another dataset with the ```["hops"]``` function. 
+* Add a new property called difi-data. Inside the add use ```["hops"]``` to join on the ```"zipcode"```.
+* Add the property "kommunenavn" from "difi-postnummer".
 ***
 
 ## Lab 5
 
 Scope: Apply-hops
 
-* Create new pipe. 
-* Select the dataset from Lab 5 as source. 
-* ```["copy" , "*"]```.
+* In the same pipe that we created in lab 3 we want to 'hop' to another dataset with the ```["apply-hops"]``` function. 
 * Add the property "poststed" from "difi-postnummer" by using ```["apply-hops"]```.
+* Try to use ```["apply-hops"]``` inside an ```["add"]``` and a ```["merge"]```. See any difference?
 
 ***
 
 ## Lab 6
 
-Scope: Enhancing the Quality of data 
+Scope: Enhancing the quality of data 
 
-* Create new pipe.
-* Select the properties you want in output dataset. 
+* Create new pipe, following naming conventions.
+* Select the properties you want in output dataset (e.g. _id, FirstName, LastName, SSN, EmailAddress, ZipCode, City). 
 
 ***
 
 ## Lab 7
 
-Scope : Publishing data to Sink [external system/ endpoint]​
+Scope : Publishing data to CSV-endpoint
 
-* Create new pipe, add source as dataset, transform & SINK.​
-* Add timestamps (if needed, if supported)​
-* Push data out.​
-* Look in the "store-crm-endpoint" pipe and documentation for help.
+* Create new pipe. Source from lab 6. Add transform and sink.​
+* Look [here](https://github.com/simenjorgensen/training/wiki#csv-sink) for help
 
 ***
 ​
