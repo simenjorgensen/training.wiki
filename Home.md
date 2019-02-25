@@ -21,7 +21,7 @@
 - [6.4 Hops](https://github.com/simenjorgensen/training/wiki/Home#64-hops)
 - [6.4.1 Labs 4](https://github.com/simenjorgensen/training/wiki#641-labs-4)
 - [6.5 Apply-hops](https://github.com/simenjorgensen/training/wiki/Home#65-apply-hops)
-- [6.5.1 Labs 5](https://github.com/simenjorgensen/training/wiki#6.51-labs-5)
+- [6.5.1 Labs 5](https://github.com/simenjorgensen/training/wiki#651-labs-5)
 - [6.5.2 Add or merge apply-hops?](https://github.com/simenjorgensen/training/wiki#652-should-i-add-or-merge-an-apply-hops)
 - [6.6 Labs 6](https://github.com/simenjorgensen/training/wiki#66-labs-6)
 #### [7 Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks-1)
