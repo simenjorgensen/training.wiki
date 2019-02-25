@@ -274,7 +274,7 @@ We will later see the use of the ```["merge"]``` function in combination with fu
     }
   }​
 ```
-In this transform we first copy everything from the source dataset into the target. To do a ```["hops"]``` you first add a new property to the target dataset. Then, inside that ```["add"]``` you call on the ```["hops"]``` function to fetch entities from the external dataset. 
+In this transform we first copy everything from the source dataset into the target. To do a ```["hops"]``` you first add a new property to the target dataset. Then, inside that ```["add"]``` you call on the ```["hops"]``` function to fetch entities from the specified dataset. 
 
 ### Labs 5
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-5) and do Labs 5.
