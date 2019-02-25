@@ -12,7 +12,7 @@
 - [5.1 Lab 1](https://github.com/simenjorgensen/training/wiki#check-out-the-lab)
 #### [6. Understanding of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Understanding-of-some-basic-functions)
 - [6.1 Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)
-- * [6.1.1 Labs 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
+ * [6.1.1 Labs 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
 - [6.2 Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)
 - [6.2.1 Merging sources](https://github.com/simenjorgensen/training/wiki#merging-sources)
 - [6.2.1.1 Global datasets](https://github.com/simenjorgensen/training/wiki#global-datasets)
