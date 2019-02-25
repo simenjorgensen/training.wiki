@@ -779,7 +779,7 @@ Go to hub.docker.com and check that you can see the tagname in you repository.
 Now we need to spin up the container in our Sesam node.
 
 Create a new system in your node. Choose ```microservice prototype``` as template. Give it a proper name. 
-Inside the ```"docker"``` write 
+Inside the ```"docker"``` parameter write: 
 
 ```json
 "docker": {
@@ -794,7 +794,7 @@ Save it and click on **Status**. Click **Pull and request**, then **Refresh** an
 
 <img src="https://github.com/simenjorgensen/training/blob/master/ms-sytemstatus.PNG" height="400" width="650"> 
 
-Then create a new pipe
+Then create a new pipe.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/pipe-orders-ms.PNG" height="400" width="650"> 
 
