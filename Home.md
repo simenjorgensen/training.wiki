@@ -5,28 +5,28 @@
 #### [1 Introduction](https://github.com/simenjorgensen/training/wiki/Home#1-Introduction)
 #### [2 Glossary](https://github.com/simenjorgensen/training/wiki/Home#2-Glossary)
 #### [3 Prerequisite for Installation](https://github.com/simenjorgensen/training/wiki/Home#3-Prerequisite-for-Installation)
-#### [4 Setting up your Sesam](https://github.com/simenjorgensen/training/wiki/Home#Setting-up-your-Sesam)
-- [4.1 Sign up](https://github.com/simenjorgensen/training/wiki#sign-up)
-- [4.2 Import data](https://github.com/simenjorgensen/training/wiki#import-data)
-#### [5 Create your first pipe](https://github.com/simenjorgensen/training/wiki/Home#creating-your-first-pipe)
-- [5.1 Lab 1](https://github.com/simenjorgensen/training/wiki#check-out-the-lab)
-#### [6 Basic functions](https://github.com/simenjorgensen/training/wiki/Home#basic-functions)
-- [6.1 Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)
-- [6.1.1 Labs 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
-- [6.2 Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)
-- [6.2.1 Merging sources](https://github.com/simenjorgensen/training/wiki#merging-sources)
-- [6.2.1.1 Global datasets](https://github.com/simenjorgensen/training/wiki#global-datasets)
-- [6.2.1.2 Namespace identifiers](https://github.com/simenjorgensen/training/wiki#Namespace-identifiers)
-- [6.2.1.3 Labs 4](https://github.com/simenjorgensen/training/wiki#labs-4)
-- [6.2.3 Merging with DTL](https://github.com/simenjorgensen/training/wiki#merging-with-dtl)
-- [6.3 Hops](https://github.com/simenjorgensen/training/wiki/Home#hops)
-- [6.3.2 Labs 5](https://github.com/simenjorgensen/training/wiki#labs-5)
-- [6.4 Apply-hops](https://github.com/simenjorgensen/training/wiki/Home#apply-hops)
-- [6.4.1 Labs 6](https://github.com/simenjorgensen/training/wiki#labs-6)
-- [6.4.2 Add or merge apply-hops?](https://github.com/simenjorgensen/training/wiki#should-i-add-or-merge-an-apply-hops)
-- [6.5 Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks)
-- [6.5.1 CSV endpoint sink](https://github.com/simenjorgensen/training/wiki/Home#CSV-endpoint-sink)
-- [6.5.2 Labs 7 and 8](https://github.com/simenjorgensen/training/wiki#labs-7-and-8)
+#### [4 Setting up our Sesam node](https://github.com/simenjorgensen/training/wiki/Home#4-Setting-up-our-Sesam-node)
+- [4.1 Sign up](https://github.com/simenjorgensen/training/wiki#4.1-sign-up)
+- [4.2 Import data](https://github.com/simenjorgensen/training/wiki#4.2-import-data)
+#### [5 Creating our first pipe](https://github.com/simenjorgensen/training/wiki/Home#5-creating-our-first-pipe)
+#### [6 Basic functions](https://github.com/simenjorgensen/training/wiki/Home#6-basic-functions)
+- [6.1 Transformation](https://github.com/simenjorgensen/training/wiki/Home#6.1-transformation)
+- [6.2 Check out the Lab](https://github.com/simenjorgensen/training/wiki#6.2-check-out-the-lab)
+- [6.3 Merge](https://github.com/simenjorgensen/training/wiki/Home#6.3-merge)
+- [6.3.1 Merging sources](https://github.com/simenjorgensen/training/wiki#6.3.1-merging-sources)
+- [6.3.1.1 Global datasets](https://github.com/simenjorgensen/training/wiki#6.3.1.1-global-datasets)
+- [6.3.1.2 Namespace identifiers](https://github.com/simenjorgensen/training/wiki#6.3.1.2-Namespace-identifiers)
+- [6.3.1.3 Labs 3](https://github.com/simenjorgensen/training/wiki#6.3.1.3-labs-3)
+- [6.3.2 Merging with DTL](https://github.com/simenjorgensen/training/wiki#6.3.2-merging-with-dtl)
+- [6.4 Hops](https://github.com/simenjorgensen/training/wiki/Home#6.4-hops)
+- [6.4.1 Labs 4](https://github.com/simenjorgensen/training/wiki#6.4.1-labs-4)
+- [6.5 Apply-hops](https://github.com/simenjorgensen/training/wiki/Home#6.5-apply-hops)
+- [6.5.1 Labs 5](https://github.com/simenjorgensen/training/wiki#6.5.1-labs-5)
+- [6.5.2 Add or merge apply-hops?](https://github.com/simenjorgensen/training/wiki#6.5.2-should-i-add-or-merge-an-apply-hops)
+- [6.6 Labs 6](https://github.com/simenjorgensen/training/wiki#6.6-labs-6)
+#### [7 Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks)
+- [7.1 CSV endpoint sink](https://github.com/simenjorgensen/training/wiki/Home#7.1-CSV-endpoint-sink)
+- [7.2 Lab 7](https://github.com/simenjorgensen/training/wiki#7.2-lab-7)
 #### [7. Microservices](https://github.com/simenjorgensen/training/wiki/Home#microservices)
 - [7.1 Workflow](https://github.com/simenjorgensen/training/wiki/Home#workflow)
 - [7.2 Getting started with microservices](https://github.com/simenjorgensen/training/wiki/Home#getting-started-with-microservices)
@@ -56,7 +56,7 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 # 3 Prerequisite for Installation
   You must sign up using the Sesam Portal to install Sesam. The default installation type is a cloud based installation, but it's also possible to install Sesam on-premise or in a local cloud environment. This document assumes a cloud based installation. You can also access an existing Sesam installation by registering in the [Sesam Portal](https://portal.sesam.io/) and obtaining an invitation from someone with management permissions for the existing installation.
 
-# 4 Setting up your Sesam node
+# 4 Setting up our Sesam node
 
 ## 4.1 Sign up
 
@@ -156,7 +156,7 @@ The [Labs page](https://github.com/simenjorgensen/training/wiki/Labs) hepls us g
 
 Merging gives us an aggregated representation of two or more datasets​​.
 
-### 6.3.1Merging sources
+### 6.3.1 Merging sources
 
 We can create an aggregated dataset source that contains all the data from multiple dataset through using source type ```"merge"```. With this merge type we will join datasets through properties that have corresponding values across different datasets. The resulting aggregated dataset will contain entities with all the properties from the different datasets.
 
