@@ -310,7 +310,7 @@ Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-6
 
 ### Should I "add" or "merge" an apply-hops?
 
-As you can see in the examples below we want to add the "City" and "Municipality" from another dataset to the source. In the two examples we have the same source but the difference lie in how we use the ```["apply-hops"]```.
+As you can see in the examples below we want to add the "City" and "Municipality" from another dataset to the source. In the two examples we have the same source but the difference is in how we use the ```["apply-hops"]```.
 In the first case we ```["add"]``` a new property called ```"difi-data"``` which you can see in the results creates a dictionary containing "City" and "Municipality" in ```"difi-data"```. 
 ```json
 "transform": {
