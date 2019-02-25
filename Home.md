@@ -113,9 +113,6 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 We have now made our first pipe! Feel free to browse the different tabs of this pipe and explore. We can always find the pipe in the pipe list of our **Pipes** view.
 
 If you click **Start** on the pipe it will run with the config you have created. After this you can find all the resulting entities in the **Output** tab of the pipe.
-
-### Check out the Lab
-The [Labs page](https://github.com/simenjorgensen/training/wiki/Labs) hepls us get more hands on with Sesam. Head over there and do the first task to get more experience creating a fresh pipe.
 ***
 
 ## Understanding of some basic functions
@@ -152,9 +149,8 @@ Here we have the same system setup as before, but we have added some functions i
 
 Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables and refer to the source and the target respectively. 
 
-### More labtime 
-Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-2) and do Labs 2 and 3.
-
+### Check out the Lab
+The [Labs page](https://github.com/simenjorgensen/training/wiki/Labs) hepls us get more hands on with Sesam. Head over there and do the first two labs to get more experience transforming data.
 ***
 ## Merge
 
@@ -209,17 +205,17 @@ Example of an entity with namespaces:
 Using namespace identifiers is recommended for referring datasets with matching properties during transformations. For example, if you have three person datasets and you want to merge on some common properties, like e-mail or SSN, we should use namespace identifiers. The code below will create two namespace identifiers, based on common SSN properties for datasets "crm-person" and "firebase-person" inside DTL of the third dataset "azure-person". In the same way, we need to create namespace identifiers inside "crm-person" and "firebase-person" datasets so that we can refer from there.
 ```json
     ["add", "SSN-ni",
-          ["list",
-            ["ni", "crm-person", "_S.SSN"],
-            ["ni", "firebase-person", "_S.SSN"]
-          ]
-        ]
+      ["list",
+        ["ni", "crm-person", "_S.SSN"],
+        ["ni", "firebase-person", "_S.SSN"]
+      ]
+    ]
 ```
 This will produce the following output:
 ```
-         "azure-person:SSN-ni": [
-         "~:crm-person:14032547069",
-         "~:firebase-person:14032547069"
+  "azure-person:SSN-ni": [
+    "~:crm-person:14032547069",
+    "~:firebase-person:14032547069"
   ],
 ```
 Now, you have unique namespace identifiers based on SSN, which you can refer to when merging.
@@ -238,10 +234,7 @@ Now, you have unique namespace identifiers based on SSN, which you can refer to 
     "version": 2
   },
 ```
-
-
 *** 
-
 #### Labs 4
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-4) and do Labs 4.
 
