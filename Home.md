@@ -644,7 +644,7 @@ The DTL in Sesam is a powerful tool to transform our data. But sometimes we need
 
 
 As shown above, irrespective of nature or technologies of external system, we can easily connect with 
-them using microservices to read, write and update data. Microservices adds flexibility to do more with data that may not be possible with DTL. also give powerful tool to do more with data that may not possible with DTL.
+them using microservices to read, write and update data. Microservices add flexibility to do more with data than may be possible with DTL.
 
 
 ### Workflow
