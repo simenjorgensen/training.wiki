@@ -10,7 +10,7 @@
 - [4.2 Import data](https://github.com/simenjorgensen/training/wiki#import-data)
 #### [5. Create your first pipe](https://github.com/simenjorgensen/training/wiki/Home#creating-your-first-pipe)
 - [5.1 Lab 1](https://github.com/simenjorgensen/training/wiki#check-out-the-lab)
-#### [6. Understanding of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Understanding-of-some-basic-functions)
+#### [6. Basic functions](https://github.com/simenjorgensen/training/wiki/Home#basic-functions)
 - [6.1 Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)
 - [6.1.1 Labs 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
 - [6.2 Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)
@@ -36,14 +36,14 @@
 - [7.2.4 Import to Sesam node](https://github.com/simenjorgensen/training/wiki/Home#import-to-sesam-node)
 
 ***
-# Introduction
+# 1. Introduction
 Welcome to this introduction to Sesam! This is a basic course that will guide you through what Sesam is, what it does and how it works.
 
 Sesam is an Integration Platform that uses a unique Datahub approach for collection, connecting and sharing of data. The platform is optimized for collecting or receiving data from source systems, transforming data and pushing or providing data to target systems.
 
 If you want to jump straight into Sesam and get hands-on, you can go right to [labs page](https://github.com/simenjorgensen/training/wiki/Labs) page and try them out. If you feel like you need some information before getting started you're on the right page. We'll link you to the labs as we go along learning Sesam.
 ***
-# Glossary
+# 2. Glossary
 **Datasets:** Sesam stores its data as datasets that consist of entities. Datasets are used as sources for data transformation and stored as new datasets and sources for delivering data to target systems (endpoints).\
 **Entity:** Sesam uses an entity data model as the core representation of data. Each entity is a dictionary of key-value pairs. Each key is a string and the value can be either a literal value, a list or another dictionary.\
 **Pipe:** Defines the flow of data in Sesam. They consist of a source, and can also have a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink.\
@@ -53,12 +53,12 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 **System**: A system component represents a computer system that can provide data entities. Its task is to provide common properties and services that can be used by several data sources, such as connection pooling, authentication settings, communication protocol settings and so on.\
 **Transformation:** These are described using the Data Transformation Language (DTL). It is here you transform your data from many datasets to construct new entities into new datasets.
 
-# Prerequisite for Installation
+# 3. Prerequisite for Installation
   You must sign up using the Sesam Portal to install Sesam. The default installation type is a cloud based installation, but it's also possible to install Sesam on-premise or in a local cloud environment. This document assumes a cloud based installation. You can also access an existing Sesam installation by registering in the [Sesam Portal](https://portal.sesam.io/) and obtaining an invitation from someone with management permissions for the existing installation.
 
-# Setting up your Sesam node
+# 4. Setting up your Sesam node
 
-## Sign up
+## 4.1 Sign up
 
 1. Go to https://portal.sesam.io/ and click on sign up.
 
