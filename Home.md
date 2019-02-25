@@ -12,7 +12,7 @@
 - [5.1 Lab 1](https://github.com/simenjorgensen/training/wiki#check-out-the-lab)
 #### [6. Understanding of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Understanding-of-some-basic-functions)
 - [6.1 Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)
-   -* [6.1.1 Labs 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
+- [6.1.1 Labs 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
 - [6.2 Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)
 - [6.2.1 Merging sources](https://github.com/simenjorgensen/training/wiki#merging-sources)
 - [6.2.1.1 Global datasets](https://github.com/simenjorgensen/training/wiki#global-datasets)
@@ -115,7 +115,7 @@ We have now made our first pipe! Feel free to browse the different tabs of this 
 If you click **Start** on the pipe it will run with the config you have created. After this you can find all the resulting entities in the **Output** tab of the pipe.
 ***
 
-# Understanding of some basic functions
+# Basic functions
 ## Transformation
 
 ```json
@@ -149,7 +149,7 @@ Here we have the same system setup as before, but we have added some functions i
 
 Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables and refer to the source and the target respectively. 
 
-### Check out the Lab
+## Check out the Lab
 The [Labs page](https://github.com/simenjorgensen/training/wiki/Labs) hepls us get more hands on with Sesam. Head over there and do the first two labs to get more experience transforming data.
 ***
 ## Merge
@@ -183,12 +183,10 @@ The ```”version”``` property refers to the version of the merge source. The 
 
 In the configuration above we have given the datasets aliases in the source config for easy referencing later in the source configuration. As we added the ```store-customer``` dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
 
-***
 #### Global datasets
 
 Global datasets are key to getting the most out of using Sesam. We combine data from sources with logically linked information to provide one common place to then retrieve this data from when needed. This will reduce the total number of pipes needed compared to a system where you get data from the original sources each time.
 
-***
 #### Namespace identifiers
 
 A namespaced identifier consists of two parts; a namespace and an identifier. The namespace part can consist of any character, including colons. The identifier part can consist of any character except colons (:).
@@ -234,10 +232,10 @@ Now, you have unique namespace identifiers based on SSN, which you can refer to 
     "version": 2
   },
 ```
-*** 
+
 #### Labs 3
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-3) and do Lab 3.
-
+***
 ### Merging with DTL
 
 We can merge entities in the transform section (DTL) with the ```["merge"]``` function. This will combine its input properties (for example Age, CellNumber and salary) into the target dataset .
@@ -386,12 +384,12 @@ Results:
 ### Lab 6
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-6) and do Lab 6.
 ***
-## Sinks
+# Sinks
 Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.
 
 Sinks can support batching by implementing specific methods and accumulating entities in a buffer before writing the batch. The size of each batch can be specified using the batch_size property on the pipe. See the section on batching for more information. We also recommend that you read about the [sinks](https://docs.sesam.io/configuration.html#sinks) in the documentation.
 
-### CSV endpoint sink
+## CSV endpoint sink
 We will first look at setting up a sink to expose the output for a .csv (comma separated values) file. The CSV endpoint sink does not support pumping and the batching explained above. The only way to have entities flow through the pipe is by requesting the output as explained below.
 ```
 "sink": {
@@ -405,10 +403,10 @@ After creating a pipe with a CSV endpoint sink you can go to the "Output" tab of
 
 You can also download the output by copying the cURL and creating your .csv file in a CLI like curl or Git Bash. Paste the cURL into you CLI and add " > my_file.csv" at the end. This will create the file at your current location. You can remove the entity limit and get all entities by removing "?limit=X" from the curl.
 
-### Lab 7
+## Lab 7
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7) and do Lab 7.
 ***
-### SQL database to CSV file output step by step 
+## SQL database to CSV file output step by step 
 
 In this next chapter we will walk you through the steps of using a SQL database as a source and create a CSV endpoint. First, if you don't have access to a SQL server you can sign up at [ElephantSQL](https://elephantsql.com) and select a free trial. 
 
@@ -426,13 +424,13 @@ In the ```"_id"``` you'll create the name of the system (the same as creating a 
 - ```"password"```: **Password**
 - ```"username"```: **User & Default database**
 
-#### Using secrets
+### Using secrets
 
 <img src="https://github.com/simenjorgensen/training/blob/master/new_system3.png" height="400" width="600">
 
 As you can see we are using secrets for the database, password and username. To do this go into the **Secrets** tab, click **Add secret**, give it a name (e.g. "password" for the password and "username" for the username) and paste the values from ElephantSQL. Read more about secrets [here](https://docs.sesam.io/security.html).
 
-#### Creating a table in the database
+### Creating a table in the database
 
 Until now your database has been empty. If you are not familiar with SQL, do not worry. We have created some sample data for you. In ElephantSQL, click on **Browser** in the left menu. 
 
@@ -472,7 +470,7 @@ Head back to your Dev node. Now you can create a new pipe that pulls this table 
 
 You are now free to transform the data as you want, but it is not needed and will be omitted here. 
 
-#### CSV sink
+### CSV sink
  
 <img src="https://github.com/simenjorgensen/training/blob/master/csv-endpoint.png" height="380" width="550">
 
@@ -639,7 +637,7 @@ Let's look at an example:
 This sink configuration creates an SQL table containing data from the ```"db-employee"``` dataset.
 
 ***
-## Microservices
+# Microservices
 
 The DTL in Sesam is a powerful tool to transform our data. But sometimes we need to do something with our data that is outside the scope of the DTL. We can then create a microservice that does what we need and run it inside Sesam to serve those needs. We can also use a microservice when we need to connect to an external system where the connection point is not compatible with the Sesam source systems. The microservice can be made according to our preferrences and in any language.
 
@@ -650,7 +648,7 @@ As shown above, irrespective of nature or technologies of external system, we ca
 them using microservices to read, write and update data. Microservices add flexibility to do more with data than may be possible with DTL.
 
 
-### Workflow
+## Workflow
 
 Microservices in Sesam run in docker containers. These containers run on our Sesam-node in what we call a system. Below is a visual representation of the flow of hosting our microservice in Sesam.
 
@@ -802,6 +800,3 @@ Then create a new pipe.
 <img src="https://github.com/simenjorgensen/training/blob/master/pipe-orders-ms.PNG" height="400" width="650"> 
 
 <img src="https://github.com/simenjorgensen/training/blob/master/pipe-orders-ms-output.PNG" height="400" width="650"> 
-
-
-***
