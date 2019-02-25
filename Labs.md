@@ -1,30 +1,20 @@
 ## Welcome to the lab!
 These tasks will make you familiar with the basics of data transformation with Sesam. We recommend keeping the [documentation](https://docs.sesam.io/DTLReferenceGuide.html) at hand to look up syntax and concepts when needed.
-
-## Lab 1
-
-Scope: Get data from a dataset – through a pipe – into a new dataset in Sesam.
-
-* Create a new pipe​.
-* Use the ```"firebase-person"``` as source.
-* Name it ```"[yourname]-firebase-person"```.
-* Add the transform and copy everything from the source.
-* Run pipe and look at dataset.​
 ​
 ***
 
-## Lab 2
+## Lab 1
 Scope: Transforming data.
 
 * Create a new pipe​.
 * Use the ```"crm-person"``` as source.
 * Name it ```"[yourname]-crm-person"```.
-* Create a new property called "FullName" by using the functions ```["add"]``` and ```["concat"]```.
+* Create a new property called ```"FullName"``` by using the functions ```["add"]``` and ```["concat"]```.
 * Run pipe and look at dataset.​
 ​
 
 ***
-## Lab 3
+## Lab 2
 Scope: Remove and add.
 
 * Create a new pipe.
@@ -35,7 +25,7 @@ Scope: Remove and add.
 
 
 ***
-## Lab 4
+## Lab 3
 
 Scope: Merge multiple datasets in source.​
 
@@ -50,7 +40,7 @@ Scope: Merge multiple datasets in source.​
 - ```["copy" , "*"]```​.
 ***
 
-## Lab 5
+## Lab 4
 
 Scope: Hops
 
@@ -60,7 +50,7 @@ Scope: Hops
 * Add the property "kommunenavn" from "difi-postnummer" by using ```["hops"]```.
 ***
 
-## Lab 6
+## Lab 5
 
 Scope: Apply-hops
 
@@ -71,7 +61,7 @@ Scope: Apply-hops
 
 ***
 
-## Lab 7
+## Lab 6
 
 Scope: Enhancing the Quality of data 
 
@@ -80,7 +70,7 @@ Scope: Enhancing the Quality of data
 
 ***
 
-## Lab 8
+## Lab 7
 
 Scope : Publishing data to Sink [external system/ endpoint]​
 
