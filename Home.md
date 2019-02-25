@@ -637,7 +637,8 @@ The DTL in Sesam is a powerful tool to transform our data. But sometimes we need
 <img src="https://github.com/simenjorgensen/training/blob/master/MS%20types.jpg" height="300" width="530"> 
 
 
-As shown in the diagram above a microservice can fill three different roles. It can take source data from datasets inside Sesam, do something that we can not do with DTL, and deliver it back into Sesam. It can also retrieve data from an external system, optionally transform it, and deliver it into Sesam. Lasty it can retrieve data from Sesam, change it if needed, and deliver it to an external system.
+As shown above, irrespective of nature or technologies of external system ,we can easily connect with 
+them using microservice to read,write and update data. Microservice supports with Sesam also give powerful tool to do more with data that may not possible with DTL.
 
 
 ### Workflow
