@@ -255,7 +255,7 @@ We will later see the use of the ```["merge"]``` function in combination with fu
 ***
 
 ## Hops
-The ```["hops"]``` joins two datasets and return the records from first and matched with second dataset.
+```["hops"]``` joins two datasets and returns the entities where the parameters we specify match.
 ```json
 "transform": {​
     "type": "dtl",​
@@ -274,7 +274,7 @@ The ```["hops"]``` joins two datasets and return the records from first and matc
     }
   }​
 ```
-In this transform we first copy everything from the dataset into the target. To do a ```["hops"]``` you first add a now property to the dataset. Then, in that ```["add"]``` you call on the ```["hops"]``` function. 
+In this transform we first copy everything from the source dataset into the target. To do a ```["hops"]``` you first add a new property to the target dataset. Then, inside that ```["add"]``` you call on the ```["hops"]``` function to fetch entities from the external dataset. 
 
 ### Labs 5
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-5) and do Labs 5.
