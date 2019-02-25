@@ -83,13 +83,13 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
   "node-env":"test"
 ```
 
-4. Select **Pipes** in the menu on the left. Select the ```crm-person``` pipe and go to the **Config** tab. Run the pipe by hitting **ctrl + Enter**. In the top right corner press **Start** then **Refresh**. It should look like the picture below. Notice that it says "Processed 10 last run" next to the **Start** button. You can also check the **Output** tab to see the entities.
+5. Select **Pipes** in the menu on the left. Select the ```crm-person``` pipe and go to the **Config** tab. Run the pipe by hitting **ctrl + Enter**. In the top right corner press **Start** then **Refresh**. It should look like the picture below. Notice that it says "Processed 10 last run" next to the **Start** button. You can also check the **Output** tab to see the entities.
 
 ![running pipe](https://github.com/simenjorgensen/training/blob/master/running_pipe.gif)
 
 <img src="https://github.com/simenjorgensen/training/blob/master/CreateDatasets.png" height="370" width="700"> 
 
-5. Repeat step 4 for ```azure-person```, ```firebase-person``` and ```salesforce-userprofile``` pipes.
+6. Repeat step 5 for ```azure-person```, ```firebase-person```, ```salesforce-userprofile``` and ```difi-postnummer``` pipes.
 ***
 
 ## Creating our first pipe
@@ -208,7 +208,7 @@ Example of an entity with namespaces:
   "user:manager": "~:users:101"
 }
 ```
-Using ```["ni"]```(Namespace identifier) helps with and is recommended for merging or referring datasets for matching properties during transformations. For example, if you have three datasets and you want to merge on some common or matching properties like e-mail,SSN...etc, we should use NI.Below code will create a two namespace identifiers, based on common SSN properties for datasets "crm-person" and "firebase-person" inside DTL of third dataset "azure-person"(same way, we need to create NI inside "crm-person" and "firebase-person" datasets so that we can join).
+Using ```["ni"]```(Namespace identifier) is recommended for referring datasets with matching properties during transformations. For example, if you have three datasets and you want to merge on some common or matching properties like e-mail,SSN...etc, we should use NI.Below code will create a two namespace identifiers, based on common SSN properties for datasets "crm-person" and "firebase-person" inside DTL of third dataset "azure-person"(same way, we need to create NI inside "crm-person" and "firebase-person" datasets so that we can join).
 ```json
     ["add", "SSN-ni",
           ["list",
