@@ -97,6 +97,8 @@ Because the data is password encrypted and we need to fix that. Go to **Variable
 
 2. Navigate to the **Pipes** view and click **New pipe**.
 
+![New pipe](https://github.com/simenjorgensen/training/blob/master/new_pipe.gif)
+
 ![Pipe creation](https://github.com/simenjorgensen/training/blob/master/pipe%20config%20first%20pipe.PNG)
 
 3. Select System **system:sesam-node** and Provider **crm-person**, then click **Replace** to add a pipe configuration from template.
