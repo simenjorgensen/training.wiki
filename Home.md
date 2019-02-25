@@ -443,7 +443,7 @@ firstname varchar(40),
 lastname varchar(40),
 DateOfBirth varchar(10),
 Address varchar(40),
-Sallary int,
+Salary int,
 Department varchar(40)
 );
 ```
@@ -451,7 +451,7 @@ Then click on **Execute**.
 
 2. Copy/paste:
 ```
-INSERT INTO EmployeeTable (id, firstname ,lastname ,DateOfBirth ,address,Sallary,Department)
+INSERT INTO EmployeeTable (id, firstname ,lastname ,DateOfBirth ,address,Salary,Department)
 VALUES (1,'Larry','Johnson','27-05-1989','Country road 1',58000,'Sales'),
 (2,'Mike', 'Jensen','05-27-1989','Upper street 3',62000, 'Marketing'),
 (3,'Hannah', 'Jackson','10-12-1982','East road 5',60000,'Production'),
@@ -470,12 +470,10 @@ Head back to your Dev node. Now you can create a new pipe that pulls this table 
 You are now free to transform the data as you want, but it is not needed and will be omitted here. 
 
 #### CSV sink
-
-See section [6.5.1 CSV endpoint sink](https://github.com/simenjorgensen/training/wiki/Home#CSV-endpoint-sink).
  
 <img src="https://github.com/simenjorgensen/training/blob/master/csv-endpoint.png" height="380" width="550">
 
-There are multiple ways of viewing the data. The simplest is to download the file and opening it with Excel. (If you are familiar with cURL you can copy the link and past it in terminal/command.)
+There are multiple ways of viewing the data. The simplest is to download the file and opening it with Excel or any text editor. (If you are familiar with cURL you can copy the link and past it in terminal/command.)
 
 <img src="https://github.com/simenjorgensen/training/blob/master/csv-sink.png" height="300" width="550">
 
