@@ -653,7 +653,7 @@ Microservices in Sesam run in docker containers. These containers run on our Ses
 
 <img src="https://github.com/simenjorgensen/training/blob/master/workflow%20ms.png" height="450" width="600"> 
 
-We build a Docker image that is the blueprint for creating the container with our microservice. This image is not a container itself, but merely the recipe for creating the container. We can create and run as many containers as we want from the same image.
+We build a Docker image that is the blueprint for creating a container with our microservice. This image is not a container itself, but merely the recipe for creating the container. We can create and run as many containers as we want from the same image.
 
 The Docker image is then pushed up to a repostory on Dockerhub. This repository can be private or made public. When hosted in the repository the image can be pulled by anyone with access.
 
@@ -671,13 +671,13 @@ First you need to sign up on [Docker](www.docker.com) and create a new repositor
 Then [download](https://www.docker.com/get-started) docker desktop. 
 
 You now need to download Python. Here we're using Python 3.6 but you can use any version after 3.5.
-Then install pip and flask. If you need help with this, just follow the instructions [here](https://docs.sesam.io/overview.html#getting-started).
+Then install pip and flask. If you need help with this, follow the instructions [here](https://docs.sesam.io/overview.html#getting-started).
 
 <img src="https://github.com/simenjorgensen/training/blob/master/flaskInstall.PNG" height="400" width="650"> 
 
 Now you are ready to create the microservice.
 
-Create a new project in Pycharm (or whatever text editor you prefer). This tutorial will be using Pycharm. 
+Create a new project in Pycharm (or your preferred text editor). This tutorial will be using Pycharm. 
 Name your project “Demo_MicroserviceProject”.
 
 Inside your Demo_MicroserviceProject folder create a new text file called Dockerfile and paste:
@@ -696,12 +696,12 @@ EXPOSE 5000
 
 CMD ["python3", "-u", "./service/DemoMicroservice.py"]
 ```
-Then create a new folder called service inside your project.
+Then create a new folder called service inside your project root folder.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="400" width="650"> 
 
-Inside the service folder create a text file called requirements.txt and the python script called Demo_Microservice. Inside requirements paste: 
-```Flask==1.0.2```
+Inside the service folder create a text file called requirements.txt and the python script called "DemoMicroservice.py". Inside the requirements file paste:
+\```Flask==1.0.2```
 
 Inside the python file paste: 
 ```
