@@ -66,7 +66,7 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 
 <img src="https://github.com/simenjorgensen/training/blob/master/dashboard%20view.PNG" height="200" width="650"> 
 
-4. Once you get the access from the Sesam team you'll get your own Dev Node card in the Dashboard. 
+3. Once you get the access from the Sesam team you'll get your own Dev Node card in the Dashboard. 
 
 ## Import data
 
