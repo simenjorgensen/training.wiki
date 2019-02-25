@@ -2,15 +2,15 @@
 ![<sesam logo](https://github.com/simenjorgensen/training/blob/master/sesamlogo.png)
 ***
 # Table of contents 
-#### [1. Introduction](https://github.com/simenjorgensen/training/wiki/Home#1.)
-#### [2. Glossary](https://github.com/simenjorgensen/training/wiki/Home#2.-Glossary)
-#### [3. Prerequisite for Installation](https://github.com/simenjorgensen/training/wiki/Home#3-Prerequisite-for-Installation)
-#### [4. Setting up your Sesam](https://github.com/simenjorgensen/training/wiki/Home#Setting-up-your-Sesam)
+#### [1 Introduction](https://github.com/simenjorgensen/training/wiki/Home#1-Introduction)
+#### [2 Glossary](https://github.com/simenjorgensen/training/wiki/Home#2-Glossary)
+#### [3 Prerequisite for Installation](https://github.com/simenjorgensen/training/wiki/Home#3-Prerequisite-for-Installation)
+#### [4 Setting up your Sesam](https://github.com/simenjorgensen/training/wiki/Home#Setting-up-your-Sesam)
 - [4.1 Sign up](https://github.com/simenjorgensen/training/wiki#sign-up)
 - [4.2 Import data](https://github.com/simenjorgensen/training/wiki#import-data)
-#### [5. Create your first pipe](https://github.com/simenjorgensen/training/wiki/Home#creating-your-first-pipe)
+#### [5 Create your first pipe](https://github.com/simenjorgensen/training/wiki/Home#creating-your-first-pipe)
 - [5.1 Lab 1](https://github.com/simenjorgensen/training/wiki#check-out-the-lab)
-#### [6. Basic functions](https://github.com/simenjorgensen/training/wiki/Home#basic-functions)
+#### [6 Basic functions](https://github.com/simenjorgensen/training/wiki/Home#basic-functions)
 - [6.1 Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)
 - [6.1.1 Labs 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
 - [6.2 Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)
@@ -36,14 +36,14 @@
 - [7.2.4 Import to Sesam node](https://github.com/simenjorgensen/training/wiki/Home#import-to-sesam-node)
 
 ***
-# 1. Introduction
+# 1 Introduction
 Welcome to this introduction to Sesam! This is a basic course that will guide you through what Sesam is, what it does and how it works.
 
 Sesam is an Integration Platform that uses a unique Datahub approach for collection, connecting and sharing of data. The platform is optimized for collecting or receiving data from source systems, transforming data and pushing or providing data to target systems.
 
 If you want to jump straight into Sesam and get hands-on, you can go right to [labs page](https://github.com/simenjorgensen/training/wiki/Labs) page and try them out. If you feel like you need some information before getting started you're on the right page. We'll link you to the labs as we go along learning Sesam.
 ***
-# 2. Glossary
+# 2 Glossary
 **Datasets:** Sesam stores its data as datasets that consist of entities. Datasets are used as sources for data transformation and stored as new datasets and sources for delivering data to target systems (endpoints).\
 **Entity:** Sesam uses an entity data model as the core representation of data. Each entity is a dictionary of key-value pairs. Each key is a string and the value can be either a literal value, a list or another dictionary.\
 **Pipe:** Defines the flow of data in Sesam. They consist of a source, and can also have a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink.\
@@ -56,7 +56,7 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 # 3 Prerequisite for Installation
   You must sign up using the Sesam Portal to install Sesam. The default installation type is a cloud based installation, but it's also possible to install Sesam on-premise or in a local cloud environment. This document assumes a cloud based installation. You can also access an existing Sesam installation by registering in the [Sesam Portal](https://portal.sesam.io/) and obtaining an invitation from someone with management permissions for the existing installation.
 
-# 4. Setting up your Sesam node
+# 4 Setting up your Sesam node
 
 ## 4.1 Sign up
 
@@ -90,7 +90,7 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 6. Repeat step 5 for ```azure-person```, ```firebase-person```, ```salesforce-userprofile``` and ```difi-postnummer``` pipes.
 ***
 
-# 5. Creating our first pipe
+# 5 Creating our first pipe
 
 1. Go into the new Sesam node.
 
@@ -115,7 +115,7 @@ We have now made our first pipe! Feel free to browse the different tabs of this 
 If you click **Start** on the pipe it will run with the config you have created. After this you can find all the resulting entities in the **Output** tab of the pipe.
 ***
 
-# 6. Basic functions
+# 6 Basic functions
 ## 6.1 Transformation
 
 ```json
@@ -383,7 +383,7 @@ Results:
 ## 6.6 Lab 6
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-6) and do Lab 6.
 ***
-# 7. Sinks
+# 7 Sinks
 Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.
 
 Sinks can support batching by implementing specific methods and accumulating entities in a buffer before writing the batch. The size of each batch can be specified using the batch_size property on the pipe. See the section on batching for more information. We also recommend that you read about the [sinks](https://docs.sesam.io/configuration.html#sinks) in the documentation.
@@ -632,7 +632,7 @@ Let's look at an example:
 This sink configuration creates an SQL table containing data from the ```"db-employee"``` dataset.
 
 ***
-# 8. Microservices
+# 8 Microservices
 
 The DTL in Sesam is a powerful tool to transform our data. But sometimes we need to do something with our data that is outside the scope of the DTL. We can then create a microservice that does what we need and run it inside Sesam to serve those needs. We can also use a microservice when we need to connect to an external system where the connection point is not compatible with the Sesam source systems. The microservice can be made according to our preferrences and in any language.
 
