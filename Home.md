@@ -274,7 +274,7 @@ We will later see the use of the ```["merge"]``` function in combination with fu
     }
   }​
 ```
-In this transform we first copy everything from the source dataset into the target. To do a ```["hops"]``` you first add a new property to the target dataset. Then, inside that ```["add"]``` you call on the ```["hops"]``` function to fetch entities from the specified dataset (```"global-orders glo"```). 
+In this transform we first copy everything from the source dataset into the target. To do a ```["hops"]``` you first add a new property to the target dataset. Then, inside that ```["add"]``` you call on the ```["hops"]``` function to fetch entities from the specified dataset (```"global-orders"```). 
 
 ### Labs 5
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-5) and do Labs 5.
@@ -285,19 +285,18 @@ We also have another function called ```["apply-hops"]```. This is a combined ``
 
 ```json
 "rules": {
-    "default": [
-        ["copy", "*"],
-        ["merge",
-            ["apply-hops", "order", {
-            "datasets": ["orders o"],
-            "where": ["eq", "_S._id", "o.cust_id"]
-            }
-            ]
-        ]
-      ],
-      "order": [
-          ["add","ID","_S._id"]
-      ]
+  "default": [
+    ["copy", "*"],
+    ["merge",
+      ["apply-hops", "order", {
+        "datasets": ["orders o"],
+        "where": ["eq", "_S._id", "o.cust_id"]
+      }]
+    ]
+  ],
+  "order": [
+    ["add","ID","_S._id"]
+  ]
 }
 ```
 This will retrieve orders from the hops expression and then transform them using the order transformation rule. The output is the transformed order entities.
