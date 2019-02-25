@@ -485,6 +485,9 @@ Select as shown in figures below:
 
 <img src="https://github.com/simenjorgensen/training/blob/master/csv-test.png" height="270" width="320"><img src="https://github.com/simenjorgensen/training/blob/master/csv-test2.png" height="270" width="320">
 
+### Labs 6 and 7
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7) and do the last two tasks, 6 and 7.
+
 ***
 
 ### Example configuration of a sink that outputs to an SQL-database.
@@ -633,9 +636,6 @@ Let's look at an example:
 }
 ```
 In this example we want to create a SQL table containing data from the ```"db-employee"``` dataset.
-
-### Labs 6 and 7
-Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7) and do the last two tasks, 6 and 7.
 
 
 ***
