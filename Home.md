@@ -2,7 +2,7 @@
 ![<sesam logo](https://github.com/simenjorgensen/training/blob/master/sesamlogo.png)
 ***
 # Table of contents 
-#### [1. Introduction](https://github.com/simenjorgensen/training/wiki/Home#1\.-Introduction)
+#### [1. Introduction](https://github.com/simenjorgensen/training/wiki/Home#1.)
 #### [2. Glossary](https://github.com/simenjorgensen/training/wiki/Home#2.-Glossary)
 #### [3. Prerequisite for Installation](https://github.com/simenjorgensen/training/wiki/Home#3.Prerequisite-for-Installation)
 #### [4. Setting up your Sesam](https://github.com/simenjorgensen/training/wiki/Home#Setting-up-your-Sesam)
