@@ -70,18 +70,17 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 
 ## Import data
 
-1. The first thing you need to do is to download the Training Node - config.json file from [here](https://github.com/simenjorgensen/training).
+1. The first thing you need to do is to download the Training Node - config.json file from [here](https://github.com/simenjorgensen/training) and save it locally on your computer. 
 
 2. Go into you Dev Node. Click on **Datahub** in the left menu, and select the **Tools** tab.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/importdata.png" height="290" width="650"> 
 
 3. Upload the file. Remember to check the box **"Force upload (ignore validation errors)"**.
-Because the data is password encrypted and we need to fix that. Go to **Variables** tab and paste the code below inside the curly brackets.
+
+4. We have created some test data for you.  Go to **Variables** tab and paste the code below inside the curly brackets.
 ```json
-  "azure-person:original-or-hardcoded": "hardcoded",
-  "crm-person:original-or-hardcoded": "hardcoded",
-  "firebase-person:original-or-hardcoded": "hardcoded"
+  "node-env":"test"
 ```
 
 4. Select **Pipes** in the menu on the left. Select the ```crm-person``` pipe and go to the **Config** tab. Run the pipe by hitting "ctrl + Enter". In the top right corner press **Start** then **Refresh**. It should look like the picture below. Do the same for the ```azure-person```, ```firebase-person``` and ```salesforce-userprofile```.
