@@ -281,22 +281,25 @@ Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-5
 
 ## Apply-hops
 
-We also have another function called ```["apply-hops"]```. This is a combined ```["apply"]``` and ```["hops"]``` function. You can read more about the ```["apply"]``` function [here](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations).
+There is also the function ```["apply-hops"]``` which is a combined ```["apply"]``` and ```["hops"]``` function. This adds another "rule" in the DTL configuration in which we can specify how to implement the entities fetched with the hops. You can read more about the ```["apply"]``` function [here](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations).
 
 ```json
-"rules": {
-  "default": [
-    ["copy", "*"],
-    ["merge",
-      ["apply-hops", "order", {
-        "datasets": ["orders o"],
-        "where": ["eq", "_S._id", "o.cust_id"]
-      }]
+"transform": {
+  "type": "dtl",
+  "rules": {
+    "default": [
+      ["copy", "*"],
+      ["merge",
+        ["apply-hops", "order", {
+          "datasets": ["orders o"],
+          "where": ["eq", "_S._id", "o.cust_id"]
+        }]
+      ]
+    ],
+    "order": [
+      ["add","ID","_S._id"]
     ]
-  ],
-  "order": [
-    ["add","ID","_S._id"]
-  ]
+  }
 }
 ```
 This will retrieve orders from the hops expression and then transform them using the order transformation rule. The output is the transformed order entities.
