@@ -799,8 +799,8 @@ Then create a new pipe.
 Because our dataset does not have an ```”_id”``` property we need to add that. We could just use a normal ```[“add”]``` function, but as you can see from the microservice, we’ve actually just created one property as a dictionary. We really want these as three entities. So we use this function: 
 
 ```json
-[“create”,
-	[“apply”, “create-entity”, “_S.orders”]
+["create",
+	["apply", "create-entity", "_S.orders"]
 ```
 This creates a new rule where we can add the ```”_id”```. Since the “id” in the microservice is an integer and Sesam only accepts string values for the ```”_id”``` we convert it with the ```”string”``` function.
 
