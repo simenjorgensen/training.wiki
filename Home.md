@@ -701,7 +701,8 @@ Then create a new folder called service inside your project root folder.
 <img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="400" width="650"> 
 
 Inside the service folder create a text file called requirements.txt and the python script called "DemoMicroservice.py". Inside the requirements file paste:
-\```Flask==1.0.2```
+
+```Flask==1.0.2```
 
 Inside the python file paste: 
 ```
