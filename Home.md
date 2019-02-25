@@ -90,7 +90,7 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 6. Repeat step 5 for ```azure-person```, ```firebase-person```, ```salesforce-userprofile``` and ```difi-postnummer``` pipes.
 ***
 
-## Creating our first pipe
+# Creating our first pipe
 
 1. Go into the new Sesam node.
 
@@ -115,8 +115,8 @@ We have now made our first pipe! Feel free to browse the different tabs of this 
 If you click **Start** on the pipe it will run with the config you have created. After this you can find all the resulting entities in the **Output** tab of the pipe.
 ***
 
-## Understanding of some basic functions
-### Transformation
+# Understanding of some basic functions
+## Transformation
 
 ```json
 "transform": {
@@ -235,8 +235,8 @@ Now, you have unique namespace identifiers based on SSN, which you can refer to 
   },
 ```
 *** 
-#### Labs 4
-Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-4) and do Labs 4.
+#### Labs 3
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-3) and do Lab 3.
 
 ### Merging with DTL
 
@@ -276,8 +276,8 @@ We will later see the use of the ```["merge"]``` function in combination with fu
 ```
 In this transform we first copy everything from the source dataset into the target. To do a ```["hops"]``` you first add a new property to the target dataset. Then, inside that ```["add"]``` you call on the ```["hops"]``` function to fetch entities from the specified dataset (```"global-orders"```). 
 
-### Labs 5
-Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-5) and do Labs 5.
+### Labs 4
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-4) and do Lab 4.
 
 ## Apply-hops
 
@@ -304,8 +304,8 @@ There is also the function ```["apply-hops"]``` which is a combined ```["apply"]
 ```
 This will retrieve orders through the hops expression and then add them using the order transformation rule. The output is a dataset where the ID of all orders are added to the customers from the source dataset.
 
-### Labs 6
-Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-6) and do Labs 6.
+### Lab 5
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-5) and do Lab 5.
 ***
 
 ### Should I "add" or "merge" an apply-hops?
@@ -383,6 +383,8 @@ In the second example, instead of adding the ```["apply-hops"]```, we use ```["m
 Results:
 ![](https://github.com/simenjorgensen/training/blob/master/merge_applyhops.png)
 
+### Lab 6
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-6) and do Lab 6.
 ***
 ## Sinks
 Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.
@@ -403,8 +405,9 @@ After creating a pipe with a CSV endpoint sink you can go to the "Output" tab of
 
 You can also download the output by copying the cURL and creating your .csv file in a CLI like curl or Git Bash. Paste the cURL into you CLI and add " > my_file.csv" at the end. This will create the file at your current location. You can remove the entity limit and get all entities by removing "?limit=X" from the curl.
 
+### Lab 7
+Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7) and do Lab 7.
 ***
-
 ### SQL database to CSV file output step by step 
 
 In this next chapter we will walk you through the steps of using a SQL database as a source and create a CSV endpoint. First, if you don't have access to a SQL server you can sign up at [ElephantSQL](https://elephantsql.com) and select a free trial. 
