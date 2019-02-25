@@ -222,7 +222,7 @@ This will produce the following output:
          "~:firebase-person:14032547069"
   ],
 ```
-Now, you have unique namespace identifiers based on SSN, which you can refer to when merging (let's say in Global pipe named as "global-person" in below code).
+Now, you have unique namespace identifiers based on SSN, which you can refer to when merging.
 ``` json
 {
   "_id": "global-person",
