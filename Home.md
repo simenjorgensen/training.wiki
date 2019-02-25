@@ -541,7 +541,7 @@ Let's look at an example:
   "remove_namespaces": true
 }
 ```
-In this example we want to create a SQL dataset containing data from the ```"db-employee"``` dataset.
+In this example we want to create a SQL table containing data from the ```"db-employee"``` dataset.
 
 ### Labs 7 and 8
 Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7) and do the last two tasks, 7 and 8.
