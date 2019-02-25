@@ -488,7 +488,7 @@ Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7
 
 ***
 
-### Example configuration of a sink that outputs to an SQL-database.
+### SQL sink example configuration
 
 The outermost object would be your pipe configuration, which is omitted here for brevity:
 ```json
