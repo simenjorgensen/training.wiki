@@ -68,7 +68,7 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 
 3. Once you get the access from the Sesam team you'll get your own Dev Node card in the Dashboard. 
 
-## Import data
+## 4.2 Import data
 
 1. The first thing you need to do is to download the Training Node - config.json file from [here](https://github.com/simenjorgensen/training) and save it locally on your computer. 
 
@@ -90,7 +90,7 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 6. Repeat step 5 for ```azure-person```, ```firebase-person```, ```salesforce-userprofile``` and ```difi-postnummer``` pipes.
 ***
 
-# Creating our first pipe
+# 5. Creating our first pipe
 
 1. Go into the new Sesam node.
 
@@ -115,8 +115,8 @@ We have now made our first pipe! Feel free to browse the different tabs of this 
 If you click **Start** on the pipe it will run with the config you have created. After this you can find all the resulting entities in the **Output** tab of the pipe.
 ***
 
-# Basic functions
-## Transformation
+# 6. Basic functions
+## 6.1 Transformation
 
 ```json
 "transform": {
@@ -148,11 +148,11 @@ Here we have the same system setup as before, but we have added some functions i
 - The ```["remove"]``` function removes the selected property. 
 
 Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables and refer to the source and the target respectively. 
-
-## Check out the Lab
+***
+## 6.2 Check out the Lab
 The [Labs page](https://github.com/simenjorgensen/training/wiki/Labs) hepls us get more hands on with Sesam. Head over there and do the first two labs to get more experience transforming data.
 ***
-## Merge
+## 6.3 Merge
 
 Merging gives us an aggregated representation of two or more datasets​​.
 
