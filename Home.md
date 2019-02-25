@@ -4,7 +4,7 @@
 # Table of contents 
 #### [1. Introduction](https://github.com/simenjorgensen/training/wiki/Home#1.)
 #### [2. Glossary](https://github.com/simenjorgensen/training/wiki/Home#2.-Glossary)
-#### [3. Prerequisite for Installation](https://github.com/simenjorgensen/training/wiki/Home#3\.Prerequisite-for-Installation)
+#### [3. Prerequisite for Installation](https://github.com/simenjorgensen/training/wiki/Home#3-Prerequisite-for-Installation)
 #### [4. Setting up your Sesam](https://github.com/simenjorgensen/training/wiki/Home#Setting-up-your-Sesam)
 - [4.1 Sign up](https://github.com/simenjorgensen/training/wiki#sign-up)
 - [4.2 Import data](https://github.com/simenjorgensen/training/wiki#import-data)
