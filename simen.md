@@ -1,3 +1,7 @@
+
+![testgif](https://gfycat.com/ElegantJovialAmericanalligator)
+
+
 First you need to sign up on [Docker](www.docker.com) and create a new repository.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/Docker__repo.png" height="400" width="650"> 
