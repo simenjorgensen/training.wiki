@@ -204,11 +204,11 @@ Example of an entity with namespaces:
 {
   "_id": "users:123",
   "user:username": "erica",
-  "user:first_name": "Erica",
+  "user:firstname": "Erica",
   "user:manager": "~:users:101"
 }
 ```
-Using ```["ni"]```(Namespace identifier) is recommended for referring datasets with matching properties during transformations. For example, if you have three datasets and you want to merge on some common or matching properties like e-mail,SSN...etc, we should use NI.Below code will create a two namespace identifiers, based on common SSN properties for datasets "crm-person" and "firebase-person" inside DTL of third dataset "azure-person"(same way, we need to create NI inside "crm-person" and "firebase-person" datasets so that we can join).
+Using namespace identifiers is recommended for referring datasets with matching properties during transformations. For example, if you have three person datasets and you want to merge on some common properties, like e-mail or SSN, we should use namespace identifiers. The code below will create two namespace identifiers, based on common SSN properties for datasets "crm-person" and "firebase-person" inside DTL of the third dataset "azure-person". In the same way, we need to create namespace identifiers inside "crm-person" and "firebase-person" datasets so that we can refer from there.
 ```json
     ["add", "SSN-ni",
           ["list",
@@ -217,14 +217,14 @@ Using ```["ni"]```(Namespace identifier) is recommended for referring datasets w
           ]
         ]
 ```
-you will get below output after run:
+This will produce the following output:
 ```
          "azure-person:SSN-ni": [
          "~:crm-person:14032547069",
          "~:firebase-person:14032547069"
   ],
 ```
-Now, you have unique namespace identifiers based on SSN ,which you can refer while merging (let's say in Global pipe named as "global-person" in below code).
+Now, you have unique namespace identifiers based on SSN, which you can refer to when merging (let's say in Global pipe named as "global-person" in below code).
 ``` json
 {
   "_id": "global-person",
