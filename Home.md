@@ -87,8 +87,6 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 
 ![running pipe](https://github.com/simenjorgensen/training/blob/master/running_pipe.gif)
 
-<img src="https://github.com/simenjorgensen/training/blob/master/CreateDatasets.png" height="370" width="700"> 
-
 6. Repeat step 5 for ```azure-person```, ```firebase-person```, ```salesforce-userprofile``` and ```difi-postnummer``` pipes.
 ***
 
@@ -347,7 +345,7 @@ In the first case we ```["add"]``` a new property called ```"order-data"``` whic
 }
 ```
 Results:
-![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-07%20at%2012.00.51.png)
+![](https://github.com/simenjorgensen/training/blob/master/merge_applyhops.png)
 ***
 In the second example, instead of adding the ```["apply-hops"]```, we use ```["merge"]```. This will add the "City" and "Municipality" as properties in the source. 
 
@@ -377,7 +375,7 @@ In the second example, instead of adding the ```["apply-hops"]```, we use ```["m
 }
 ```
 Results:
-![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-07%20at%2012.01.11.png)
+![](https://github.com/simenjorgensen/training/blob/master/add_applyhops.png)
 
 ***
 ## Sinks
