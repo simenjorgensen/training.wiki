@@ -741,11 +741,11 @@ if __name__ == '__main__':
 
 <img src="https://github.com/simenjorgensen/training/blob/master/DemoService.PNG" height="400" width="650"> 
 
-Create an image of the microservice
+Create an image of the microservice in PyCharm's terminal window or any other CLI that you prefer:
 
 ```docker build -t <docker_username>/<your_repository_name>:<tagname> .```
 
-To check that the you have created image:
+To check that the you have created image run the command:
 
 ```docker images```
 
