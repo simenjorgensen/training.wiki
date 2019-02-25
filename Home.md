@@ -189,7 +189,7 @@ In the configuration above we have given the datasets aliases in the source conf
 ***
 #### Global datasets
 
-Global datasets are key to getting the most out of using Sesam. We combine data from sources with logically linked information to provide one common place to then retrieve this data from when needed.
+Global datasets are key to getting the most out of using Sesam. We combine data from sources with logically linked information to provide one common place to then retrieve this data from when needed. This will reduce the total number of pipes needed compared to a system where you get data from the original sources each time.
 
 ***
 #### Namespace identifiers
@@ -205,7 +205,7 @@ Example of an entity with namespaces:
   "user:manager": "~:users:101"
 }
 ```
-NI(Namespace identifier) helps us or even a recommended way for merging or referring datasets for matching properties during transformations.For example,if you have three datasets and you want to merge on some common or matching properties like e-mail,SSN...etc, we should use NI.Below code will create a two namespace identifiers, based on common SSN properties for datasets "crm-person" and "firebase-person" inside DTL of third dataset "azure-person"(same way, we need to create NI inside "crm-person" and "firebase-person" datasets so that we can join).
+Using ```["ni"]```(Namespace identifier) helps with and is recommended for merging or referring datasets for matching properties during transformations. For example, if you have three datasets and you want to merge on some common or matching properties like e-mail,SSN...etc, we should use NI.Below code will create a two namespace identifiers, based on common SSN properties for datasets "crm-person" and "firebase-person" inside DTL of third dataset "azure-person"(same way, we need to create NI inside "crm-person" and "firebase-person" datasets so that we can join).
 ```json
     ["add", "SSN-ni",
           ["list",
@@ -575,7 +575,7 @@ As you can see we are using secrets for the database, password and username. To 
 
 ### Creating a table in the database
 
-Until now your database has been empty. If you are not familiar with SQL do not worry. We have created some sample data for you. In ElephantSQL, click on **Browser** in the left menu. 
+Until now your database has been empty. If you are not familiar with SQL, do not worry. We have created some sample data for you. In ElephantSQL, click on **Browser** in the left menu. 
 
 <img src="https://github.com/simenjorgensen/training/blob/master/elephantQuery.png" height="150" width="700">
 
