@@ -89,7 +89,7 @@ If you want to jump straight into Sesam and get hands-on, you can go right to [l
 
 <img src="https://github.com/simenjorgensen/training/blob/master/CreateDatasets.png" height="370" width="700"> 
 
-5. Do number 4 for the ```azure-person```, ```firebase-person``` and ```salesforce-userprofile```.
+5. Repeat step 4 for ```azure-person```, ```firebase-person``` and ```salesforce-userprofile``` pipes.
 ***
 
 ## Creating our first pipe
