@@ -34,13 +34,21 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 
 
 -Right of access (art. 15)
+
 -Consent (art. 7)
+
 -Right to be forgotten (art. 17)
+
 -Right to rectification (art. 16)
+
 -Right to data portability (art. 20)
+
 -Breach notification (art. 34)
+
 -Right to object (art. 21)
+
 -Right to not be subject to automated decision-making (art. 22)
+
 -Right to restriction of processing (art. 18)
 
 [PIC of data and options in the portal]
