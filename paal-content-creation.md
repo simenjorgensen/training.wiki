@@ -1,10 +1,10 @@
-1. Now that your GDPR portal is set up, the data subject can log in to your portal to request their data.
+1. **The data subject can now log in** to your portal to request their data.
 
 The URL will be the one you chose in the setup process, for example yourcompany.sesamdata.com
 
 [pic of companyname.sesamdata.com]
 
-2. The data subject can log in with their email or phone number. This is a two-factor secure login that requires the subject to confirm a one-time password. Test logging in yourself!
+2. The data subject can log in with their email or phone number. This is a two-factor secure login that requires the subject to confirm a one-time password. **Test logging in yourself!**
 
 [pic of login screen for enduser]
 
