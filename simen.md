@@ -1,3 +1,25 @@
+## Getting started with GDPR
+
+### Setting up the portal
+
+1. Go to [https://portal.sesam.io](https://portal.sesam.io) and click on sign up.
+
+2. Once you have signed up click on "New GDPR portal".
+
+3. Fill in your contact and payment information.
+
+4. You will then see your GDPR portal on the dashboard. From here you can add members to your site and administrate your subscription as shown in the pictures below. 
+
+5. When inside settings, set **name** of your GDPR portal and add a **description** that will be sees by the data subject. 
+
+6. Select **GDPR** in the left column navigator. 
+![GDPR excel](https://github.com/simenjorgensen/training/blob/master/running_pipe.gif)
+
+
+
+***
+***
+***
 
 ![testgif](https://gfycat.com/ElegantJovialAmericanalligator)
 
