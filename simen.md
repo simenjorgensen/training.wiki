@@ -38,7 +38,7 @@ Remember to fill in the contact information for the person responsible for each 
 You can customize you portal by **uploading your own logo** if you want to. 
 (LOGO UPLOAD PICTURE)
 
-
+That's it! Your GDPR portal is all set.
 
 
 ***
