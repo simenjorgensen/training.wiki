@@ -9,11 +9,11 @@
 3. Fill in your contact and payment information.
 
 4. You will then see your GDPR portal on the dashboard. From here you can add members to your site and administrate your subscription as shown in the pictures below. 
-<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/DashBoard.PNG" width="550" height="300">
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/DashBoard.PNG" width="650" height="370">
 
 
 5. When inside settings, set **name** of your GDPR portal and add a **description** that will be sees by the data subject. 
-<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/name_descr_gdpr.png" width="550" height="300">
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/name_descr_gdpr.png" width="650" height="370">
 
 6. Select **GDPR** in the left column navigator. 
 ![GDPR excel](https://github.com/simenjorgensen/training/blob/master/GDPR_download_excel.gif)
