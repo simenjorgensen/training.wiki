@@ -17,7 +17,7 @@
 
 ### Filling out the Excel template
 
-1. Fill in the **Purposes and Datatypes. There are examples for you to follow. 
+1. Fill in the **Purposes and Datatypes**. There are examples for you to follow. 
 Remember to fill in the contact information for the person responsible for each system. This contact will receive a mail when somebody asks for request. 
 
 2. What you really need to identify your systems, which types of personal data are in those systems and what purposes gives you the right to have the personal data.
@@ -32,7 +32,7 @@ Remember to fill in the contact information for the person responsible for each 
 
 ### Customize your portal
 
-You can customize you portal by **uploading your own logo if you want to. 
+You can customize you portal by **uploading your own logo** if you want to. 
 (LOGO UPLOAD PICTURE)
 
 
