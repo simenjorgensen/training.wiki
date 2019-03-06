@@ -45,7 +45,7 @@ Remember to fill in the contact information for the person responsible for each 
 ### Customize your portal
 
 You can customize you portal by **uploading your own logo** if you want to. 
-<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-GDPR%20setup%20data.PNG" width="650" height="370">
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/yourcompany.png" width="650" height="370">
 
 That's it! Your GDPR portal is all set.
 
