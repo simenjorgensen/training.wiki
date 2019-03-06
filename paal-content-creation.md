@@ -30,7 +30,7 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 
 [pic of sms that data is available]
 
-9. When the data subject logs back in he or she can now view their data and execute all their rights.
+9. When the data subject logs back in he or she can now **view their data** and **execute all their rights**.
 
 
 -Right of access (art. 15)
