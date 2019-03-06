@@ -1,20 +1,46 @@
-***
-## Microservices
+1. Now that your GDPR portal is set up, the data subject can log in to your portal to request their data.
 
-The DTL in Sesam is a powerful tool to transform our data. But sometimes we need to do something with our data that is outside the scope of the DTL. We can then create a microservice that does what we need and run it inside Sesam to serve those needs. We can also use a microservice when we need to connect to an external system where the connection point is not compatible with the Sesam source systems. The microservice can be made according to our preferrences and in any language.
+The URL will be the one you chose in the setup process, for example yourcompany.sesamdata.com
 
-![Three different purposes of microservices in Sesam](https://github.com/simenjorgensen/training/blob/master/MS%20types.jpg)
+[pic of companyname.sesamdata.com]
 
-As shown in the diagram above a microservice can fill three different roles. It can take source data from datasets inside Sesam, do something that we can not do with DTL, and deliver it back into Sesam. It can also retrieve data from an external system, optionally transform it, and deliver it into Sesam. Lasty it can retrieve data from Sesam, change it if needed, and deliver it to an external system.
+2. The data subject can log in with their email or phone number. This is a two-factor secure login that requires the subject to confirm a one-time password. Test logging in yourself!
 
-***
+[pic of login screen for enduser]
 
-Microservices in Sesam run in docker containers. These containers run on our Sesam-node in what we call a system. Below is a visual representation of the flow of hosting our microservice in Sesam.
+3. The data subject can now request their data or ask to be deleted
 
-![microservice creation workflow](https://github.com/simenjorgensen/training/blob/master/workflow%20ms.png)
+[pic of delete/request buttons]
 
-We build a Docker image that is the blueprint for creating the container with our microservice. This image is not a container itself, but merely the recipe for creating the container. We can create and run as many containers as we want from the same image.
+4. The **system owners** specified in the GDPR Excel setup will receive an email about the request made by the data subject.
 
-The Docker image is then pushed up to a repostory on Dockerhub. This repository can be private or made public. When hosted in the repository the image can be pulled by anyone with access.
+[pic of email received]
 
-Finally we pull the image from our Dockerhub repository and spin up a container on our Sesam-node. The container is created from the image and started. The Docker-commands for this are performed by Sesam. We simply specify the location of the image on Dockerhub in our Sesam system configuration and the contaner is spun up automatically.
+5. **Download** Request template for handling the access request
+
+[pic of download template after clicking link in email]
+
+6. **Fill in** the Request template for the specific data subject. You can use field names that you find fitting and add as many columns as needed. Then **save** the Excel document.
+
+[pic of excel doc with data about a subject]
+
+7. **Upload** the filled-in Request template in the portal. The access request is now handeled.
+
+8. The data subject will now be informed via email or text message that the data is available.
+
+[pic of sms that data is available]
+
+9. When the data subject logs back in he or she can now view their data and execute all their rights.
+
+
+-Right of access (art. 15)
+-Consent (art. 7)
+-Right to be forgotten (art. 17)
+-Right to rectification (art. 16)
+-Right to data portability (art. 20)
+-Breach notification (art. 34)
+-Right to object (art. 21)
+-Right to not be subject to automated decision-making (art. 22)
+-Right to restriction of processing (art. 18)
+
+[PIC of data and options in the portal]
