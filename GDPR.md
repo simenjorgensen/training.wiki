@@ -1,5 +1,6 @@
 # Getting started with GDPR
 
-# Table of contentts
+# Table of contents
 
-# 
+# STEP 1 HEADER
+etc
