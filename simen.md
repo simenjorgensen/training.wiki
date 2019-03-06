@@ -12,8 +12,10 @@
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/DashBoard.PNG" width="650" height="370">
 
 
+
 5. When inside settings, set **name** of your GDPR portal and add a **description** that will be sees by the data subject. 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/name_descr_gdpr.png" width="650" height="370">
+
 
 
 6. Select **GDPR** in the left column navigator and fill in your domain name.
@@ -31,19 +33,19 @@
 Remember to fill in the contact information for the person responsible for each system. This contact will receive a mail when somebody asks for request. 
 
 2. What you really need to identify your systems, which types of personal data are in those systems and what purposes gives you the right to have the personal data.
- (EXCEL FILE PICTURE)
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-GDPR%20setup%20data.PNG" width="650" height="370">
 
 ### Uploading file to portal
 
 1. Navigate to **GDPR** in the left column. 
 
 2. **Upload** the GDPR setup data Excel file after you have filled inn the necessary information. 
-(Upload excel picture)   
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-upload.PNG" width="650" height="370">
 
 ### Customize your portal
 
 You can customize you portal by **uploading your own logo** if you want to. 
-(LOGO UPLOAD PICTURE)
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-GDPR%20setup%20data.PNG" width="650" height="370">
 
 That's it! Your GDPR portal is all set.
 
