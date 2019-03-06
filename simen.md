@@ -15,7 +15,7 @@
 5. When inside settings, set **name** of your GDPR portal and add a **description** that will be sees by the data subject. 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/name_descr_gdpr.png" width="650" height="370">
 
-6. Select **GDPR** in the left column navigator. 
+6. Select **GDPR** in the left column navigator. Click on [Learn more](https://docs.sesam.io/gdpr-data-types-purposes-configuration.html) and download the Excel file.
 ![GDPR excel](https://github.com/simenjorgensen/training/blob/master/GDPR_download_excel.gif)
 
 ### Filling out the Excel template
