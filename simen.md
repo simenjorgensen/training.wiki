@@ -4,7 +4,7 @@
 
 1. Go to [https://portal.sesam.io](https://portal.sesam.io) and click on sign up.
 
-2. Once you have signed up click on "New GDPR portal".
+2. Once you have signed up click on **New GDPR portal**.
 
 3. Fill in your contact and payment information.
 
@@ -14,6 +14,27 @@
 
 6. Select **GDPR** in the left column navigator. 
 ![GDPR excel](https://github.com/simenjorgensen/training/blob/master/GDPR_download_excel.gif)
+
+### Filling out the Excel template
+
+1. Fill in the **Purposes and Datatypes. There are examples for you to follow. 
+Remember to fill in the contact information for the person responsible for each system. This contact will receive a mail when somebody asks for request. 
+
+2. What you really need to identify your systems, which types of personal data are in those systems and what purposes gives you the right to have the personal data.
+ (EXCEL FILE PICTURE)
+
+### Uploading file to portal
+
+1. Navigate to **GDPR** in the left column. 
+
+2. **Upload** the GDPR setup data Excel file after you have filled inn the necessary information. 
+(Upload excel picture)   
+
+### Customize your portal
+
+You can customize you portal by **uploading your own logo if you want to. 
+(LOGO UPLOAD PICTURE)
+
 
 
 
