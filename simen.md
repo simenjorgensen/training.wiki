@@ -19,7 +19,7 @@
 
 
 6. Select **GDPR** in the left column navigator and fill in your domain name.
-<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/GDPR-setup.PNG" width="650" height="370">
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/yourcompanydomain.png" width="650" height="370">
 
 7. Click on [Learn more](https://docs.sesam.io/gdpr-data-types-purposes-configuration.html) and download the Excel file. 
 
