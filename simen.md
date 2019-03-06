@@ -13,6 +13,7 @@
 
 
 5. When inside settings, set **name** of your GDPR portal and add a **description** that will be sees by the data subject. 
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/name_descr_gdpr.png" width="550" height="300">
 
 6. Select **GDPR** in the left column navigator. 
 ![GDPR excel](https://github.com/simenjorgensen/training/blob/master/GDPR_download_excel.gif)
