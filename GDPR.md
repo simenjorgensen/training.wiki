@@ -59,11 +59,9 @@ That's it! Your GDPR portal is all set.
 
 The URL will be the one you chose in the setup process, for example yourcompany.sesamdata.com
 
-[pic of companyname.sesamdata.com]
+![](https://github.com/simenjorgensen/training/blob/master/GDPR/login-GDPR.PNG)
 
 2. The data subject can log in with their email or phone number. This is a two-factor secure login that requires the subject to confirm a one-time password. **Test logging in yourself!**
-
-[pic of login screen for enduser]
 
 3. The data subject can now request their data or ask to be deleted
 
@@ -73,11 +71,10 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 
 1. The **system owners** specified in the GDPR Excel setup will receive an email about the request made by the data subject.
 
-[pic of email received]
+![](https://github.com/simenjorgensen/training/blob/master/GDPR/EmailRequest-for-GDPR_Data.PNG)
 
 2. **Download** Request template for handling the access request
-
-[pic of download template after clicking link in email]
+![](https://github.com/simenjorgensen/training/blob/master/GDPR/GDPR-AccessRequest.PNG)
 
 3. **Fill in** the Request template for the specific data subject. You can use field names that you find fitting and add as many columns as needed. Then **save** the Excel document.
 
