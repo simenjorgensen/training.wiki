@@ -2,9 +2,7 @@
 
 # Table of contents
 
-## Getting started with GDPR
-
-### Setting up the portal
+# Setting up the portal
 
 1. Go to [https://portal.sesam.io](https://portal.sesam.io) and click on sign up.
 
@@ -34,7 +32,7 @@ The domain name is the internet address (DNS name) where your GDPR data access p
 
 
 
-### Filling out the Excel template
+# Filling out the Excel template
 
 1. Fill in the **Purposes and Datatypes**. There are examples for you to follow. 
 Remember to fill in the contact information for the person responsible for each system. This contact will receive a mail when somebody asks for request. 
@@ -42,21 +40,21 @@ Remember to fill in the contact information for the person responsible for each 
 2. What you really need to identify your systems, which types of personal data are in those systems and what purposes gives you the right to have the personal data.
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-GDPR%20setup%20data.PNG" width="650" height="370">
 
-### Uploading file to portal
+# Uploading file to portal
 
 1. Navigate to **GDPR** in the left column. 
 
 2. **Upload** the GDPR setup data Excel file after you have filled inn the necessary information. 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-upload.PNG" width="650" height="370">
 
-### Customize your portal
+# Customize your portal
 
 You can customize you portal by **uploading your own logo** if you want to. 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/yourcompany.png" width="650" height="370">
 
 That's it! Your GDPR portal is all set.
 ***
-## Data subject logs in and can request data
+# Data access request
 1. **The data subject can now log in** to your portal to request their data.
 
 The URL will be the one you chose in the setup process, for example yourcompany.sesamdata.com
