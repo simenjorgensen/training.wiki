@@ -1,3 +1,4 @@
+## Data subject logs in and can request data
 1. **The data subject can now log in** to your portal to request their data.
 
 The URL will be the one you chose in the setup process, for example yourcompany.sesamdata.com
@@ -12,6 +13,8 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 
 [pic of delete/request buttons]
 
+## Request handling by admin
+
 4. The **system owners** specified in the GDPR Excel setup will receive an email about the request made by the data subject.
 
 [pic of email received]
@@ -25,6 +28,8 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 [pic of excel doc with data about a subject]
 
 7. **Upload** the filled-in Request template in the portal. The access request is now handeled.
+
+## Data subject can view data and execute their rights
 
 8. The data subject will now be informed via email or text message that the data is available.
 
