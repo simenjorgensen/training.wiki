@@ -64,8 +64,7 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 2. The data subject can log in with their email or phone number. This is a two-factor secure login that requires the subject to confirm a one-time password. **Test logging in yourself!**
 
 3. The data subject can now request their data or ask to be deleted
-
-[pic of delete/request buttons]
+![](https://github.com/simenjorgensen/training/blob/master/GDPR/Request-for-GDPR_Data.PNG)
 
 ## Request handling by admin
 
@@ -78,7 +77,7 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 
 3. **Fill in** the Request template for the specific data subject. You can use field names that you find fitting and add as many columns as needed. Then **save** the Excel document.
 
-[pic of excel doc with data about a subject]
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/access-request-gdpr.png" width="670" height="350">
 
 4. **Upload** the filled-in Request template in the portal. The access request is now handeled.
 
