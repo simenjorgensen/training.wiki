@@ -75,7 +75,7 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 
 1. The **system owners** specified in the GDPR Excel setup will receive an email about the request made by the data subject.
 ***
-<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/EmailRequest-for-GDPR_Data.PNG" width="600" height="200">
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/EmailRequest-for-GDPR_Data.PNG" width="500" height="150">
 
 ***
 2. **Download** Request template for handling the access request
