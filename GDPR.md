@@ -11,7 +11,7 @@
 3. Fill in your contact and payment information.
 
 4. You will then see your GDPR portal on the dashboard. From here you can add members to your site and administrate your subscription as shown in the picture below. 
-<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/DashBoard.PNG" width="650" height="420">
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/DashBoard.PNG" width="650" height="370">
 
 
 
@@ -108,4 +108,4 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 -Right to restriction of processing (art. 18)
 
 
-<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/data_exposed.png" width="600" height="350">
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/data_exposed.png" width="600" height="420">
