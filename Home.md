@@ -48,7 +48,7 @@ Sesam is an Integration Platform that uses a unique Datahub approach for collect
 
 If you want to jump straight into Sesam and get hands-on, you can go right to [labs page](https://github.com/simenjorgensen/training/wiki/Labs) page and try them out. If you feel like you need some information before getting started you're on the right page. We'll link you to the labs as we go along learning Sesam.
 ***
-# 2 Glossary
+# 2. Glossary
 **Datasets:** Sesam stores its data as datasets that consist of entities. Datasets are used as sources for data transformation and stored as new datasets and sources for delivering data to target systems (endpoints).\
 **Entity:** Sesam uses an entity data model as the core representation of data. Each entity is a dictionary of key-value pairs. Each key is a string and the value can be either a literal value, a list or another dictionary.\
 **Pipe:** Defines the flow of data in Sesam. They consist of a source, and can also have a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink.\
