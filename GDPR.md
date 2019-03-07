@@ -110,3 +110,6 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 -Right to restriction of processing (art. 18)
 
 [PIC of data and options in the portal]
+
+
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/access-request-gdpr.png" width="650" height="370">
