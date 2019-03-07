@@ -75,7 +75,7 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 ***
 2. **Download** Request template for handling the access request
 
-<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/GDPR-AccessRequest.PNG" width="600" height="200">
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/GDPR-AccessRequest.PNG" width="600" height="350">
 
 3. **Fill in** the Request template for the specific data subject. You can use field names that you find fitting and add as many columns as needed. Then **save** the Excel document.
 
