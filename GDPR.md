@@ -85,10 +85,9 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 
 1. The data subject will now be informed via email or text message that the data is available.
 
-[pic of sms that data is available]
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/Email_GDPR_result_available_2.PNG" width="670" height="350">
 
 2. When the data subject logs back in he or she can now **view their data** and **execute all their rights**.
-
 
 -Right of access (art. 15)
 
@@ -109,6 +108,3 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 -Right to restriction of processing (art. 18)
 
 [PIC of data and options in the portal]
-
-
-<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/access-request-gdpr.png" width="670" height="350">
