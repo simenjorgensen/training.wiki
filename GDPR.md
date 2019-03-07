@@ -66,12 +66,12 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 3. The data subject can now request their data or ask to be deleted
 ![](https://github.com/simenjorgensen/training/blob/master/GDPR/Request-for-GDPR_Data.PNG)
 
-## Request handling by admin
+## Request handling by system owner
 
 1. The **system owners** specified in the GDPR Excel setup will receive an email about the request made by the data subject.
-
-![](https://github.com/simenjorgensen/training/blob/master/GDPR/EmailRequest-for-GDPR_Data.PNG)
-
+***
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/EmailRequest-for-GDPR_Data.png" width="670" height="350">
+***
 2. **Download** Request template for handling the access request
 ![](https://github.com/simenjorgensen/training/blob/master/GDPR/GDPR-AccessRequest.PNG)
 
