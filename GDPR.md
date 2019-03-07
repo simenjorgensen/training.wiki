@@ -107,4 +107,5 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 
 -Right to restriction of processing (art. 18)
 
-![](https://github.com/simenjorgensen/training/blob/master/GDPR/dataExposed.png)
+
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/dataExposed.png" width="670" height="350">
