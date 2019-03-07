@@ -4,6 +4,8 @@
 
 # 2 Portal setup
 
+## 2.1 Setting up
+
 1. Go to [https://portal.sesam.io](https://portal.sesam.io) and click on sign up.
 
 2. Once you have signed up click on **New GDPR portal**.
@@ -32,7 +34,7 @@ The domain name is the internet address (DNS name) where your GDPR data access p
 
 
 
-## 2.1 Filling out the Excel template
+## 2.2 Filling out the Excel template
 
 1. Fill in the **Purposes and Datatypes**. There are examples for you to follow. 
 Remember to fill in the contact information for the person responsible for each system. This contact will receive a mail when somebody asks for request. 
@@ -40,14 +42,14 @@ Remember to fill in the contact information for the person responsible for each 
 2. What you really need to identify your systems, which types of personal data are in those systems and what purposes gives you the right to have the personal data.
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-GDPR%20setup%20data.PNG" width="650" height="370">
 
-## 2.2 Uploading file to portal
+## 2.3 Uploading file to portal
 
 1. Navigate to **GDPR** in the left column. 
 
 2. **Upload** the GDPR setup data Excel file after you have filled inn the necessary information. 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-upload.PNG" width="650" height="370">
 
-## 2.3 Customize your portal
+## 2.4 Customize your portal
 
 You can customize you portal by **uploading your own logo** if you want to. 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/yourcompany.png" width="650" height="370">
@@ -55,6 +57,9 @@ You can customize you portal by **uploading your own logo** if you want to.
 That's it! Your GDPR portal is all set.
 ***
 # 3 Data access request
+
+## 3.1 Request data
+
 1. **The data subject can now log in** to your portal to request their data.
 
 The URL will be the one you chose in the setup process, for example yourcompany.sesamdata.com
@@ -66,7 +71,7 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 3. The data subject can now request their data or ask to be deleted
 ![](https://github.com/simenjorgensen/training/blob/master/GDPR/Request-for-GDPR_Data.PNG)
 
-## 3.1 Request handling by system owner
+## 3.2 Request handling by system owner
 
 1. The **system owners** specified in the GDPR Excel setup will receive an email about the request made by the data subject.
 ***
@@ -88,7 +93,7 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/Email_GDPR_result_available_2.PNG" width="600" height="200">
 
 ***
-## 3.2 Data subject can view data and execute their rights
+## 3.3 Data subject can view data and execute their rights
 When the data subject logs back in he or she can now **view their data** and **execute all their rights**.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/data_exposed.png" width="600" height="420">
