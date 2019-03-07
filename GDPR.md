@@ -81,35 +81,32 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/access-request-gdpr.png" width="670" height="350">
 
-4. **Upload** the filled-in Request template in the portal. The access request is now handeled.
+4. **Upload** the filled-in Request template in the portal. The access request is now handled.
 
-## Data subject can view data and execute their rights
-
-1. The data subject will now be informed via email or text message that the data is available.
+5. The data subject will now be informed via email or text message that the data is available.
 ***
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/Email_GDPR_result_available_2.PNG" width="600" height="200">
 
 ***
-
-2. When the data subject logs back in he or she can now **view their data** and **execute all their rights**.
-
--Right of access (art. 15)
-
--Consent (art. 7)
-
--Right to be forgotten (art. 17)
-
--Right to rectification (art. 16)
-
--Right to data portability (art. 20)
-
--Breach notification (art. 34)
-
--Right to object (art. 21)
-
--Right to not be subject to automated decision-making (art. 22)
-
--Right to restriction of processing (art. 18)
-
+## Data subject can view data and execute their rights
+When the data subject logs back in he or she can now **view their data** and **execute all their rights**.
 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/data_exposed.png" width="600" height="420">
+
+- Right of access (art. 15)
+
+- Consent (art. 7)
+
+- Right to be forgotten (art. 17)
+
+- Right to rectification (art. 16)
+
+- Right to data portability (art. 20)
+
+- Breach notification (art. 34)
+
+- Right to object (art. 21)
+
+- Right to not be subject to automated decision-making (art. 22)
+
+- Right to restriction of processing (art. 18)
