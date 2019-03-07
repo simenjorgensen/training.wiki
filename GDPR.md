@@ -1,8 +1,8 @@
 # Getting started with GDPR
 
-# 1 Table of contents
+# 1. Table of contents
 
-# 2 Portal setup
+# 2. Portal setup
 
 ## 2.1 Setting up
 
@@ -56,7 +56,7 @@ You can customize you portal by **uploading your own logo** if you want to.
 
 That's it! Your GDPR portal is all set.
 ***
-# 3 Data access request
+# 3. Data access request
 
 ## 3.1 Request data
 
