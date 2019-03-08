@@ -122,13 +122,15 @@ If we have an automatic version of the GDPR platform we can set it up so that it
 
 To set up this automation we need to take care of a few things:
 - Create input pipes from our data systems to the datahub of the GDPR platform
-- Refer to the input pipes in our "GDPR setup data automated"
+- Refer to the input pipes in our "GDPR setup data automated" excel sheet
 - Update two pre-built pipes
 
 ## Create input pipes
-We have to copy all the data from our source systems that contain data that could be served to our data subjects. If you are unsure of how to configure pipes in Sesam, take a look at our [Getting started with Sesam](https://github.com/sesam-community/wiki/wiki/Getting-started) guide. We have pre-made a few pipe configurations with embedded test data. We can use these pipes to setup and test the automation.
+We have to copy all the data from our source systems that contain data that could be served to our data subjects. If you are unsure of how to configure pipes in Sesam, take a look at our [Getting started with Sesam](https://github.com/sesam-community/wiki/wiki/Getting-started) guide.
 
-Create a new pipe and paste the configuration provided in the following links for each of these four pipes: 
+We have pre-made a few pipe configurations with embedded test data. We can use these pipes to setup and test the automation.
+
+Create four new pipes and paste the configurations provided in the links below. We change the values of the first entity of the embedded data in these configs to match our own email address so that we can test the platform as a data subject ourselves.
 
 - [salesforce-contact](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-contact.json?raw=true)
 - [salesforce-eventrelation](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-eventrelation.json?raw=true)
@@ -137,14 +139,14 @@ Create a new pipe and paste the configuration provided in the following links fo
 
 
 ## Purposes and data types
-As you fill in the excel sheet of purposes and data types you now also have to specify from which dataset the data is pulled. To do this you need to match the **rdf:type** in the pipes with the **TypeID** the excel file. As you can see in the picture below. 
+As we fill in the excel sheet with purposes and data types we now also have to specify from which dataset the data is pulled. To do this we need to match the **rdf:type** in the pipes with the **TypeID** column in the excel file, like shown in the picture below:
 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/gdpr-automated-setup.png" width="720" height="210">
 
-You also need to specify the identifiers in the Excel file. These identifiers are what connects the data in the datasets and the data subject which is requesting their data. As you can see we have chosen **EmailAddress** in this example, but it could be almost anything. It could also be multiple identifiers separated by comma.
+We also need to specify the identifiers in the Excel file. These identifiers are what connects the data in the datasets to the data subject that is requesting their data. As you can see we have chosen **EmailAddress** in this example, but it could be almost anything. It could also be multiple identifiers separated by comma (no spaces).
 
 ## Update pre-build pipes
-1. Open pre-built pipe **custom-subject-data** and  update this pipe with all your input datasets. Here we add four datasets **salesforce-contact**, **salesforce-eventrelation**, **salesforce-lead** and **salesforce-task** as our sources. After updating the pipe it should look like this:
+1. Open pre-built pipe **custom-subject-data** and update this pipe with all our input datasets. Here we add four datasets **salesforce-contact**, **salesforce-eventrelation**, **salesforce-lead** and **salesforce-task** as our sources. After updating the pipe it should look like this:
 
 ```{
   "_id": "custom-subject-data",
@@ -159,6 +161,6 @@ You also need to specify the identifiers in the Excel file. These identifiers ar
   }
 ```
 
-2. Now you can open another pre-built pipe **gdpr-subject-data-update** (make sure, you have removed the "user" filter to see complete list of pre-built pipes). Check the output of this pipe and you should see all the entities from all four datasets. These entities will eventually go into data subject as per his or her request.
+2. Now we can open another pre-built pipe **gdpr-subject-data-update** (remove the "user" filter to see the complete list of pipes). Check the output of this pipe and you should see all the entities from all four datasets. These entities will eventually go into data subject as per his or her data access request.
 
-3. You are done now! Please make a request using your brand new GDPR portal to see the related data stored with company.
+3. That's it! Please make a request using your brand new GDPR portal to see the related data stored with company.
