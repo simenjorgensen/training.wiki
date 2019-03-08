@@ -1,510 +1,137 @@
-# Getting started with
-![<sesam logo](https://github.com/simenjorgensen/training/blob/master/sesamlogo.png)
+# Getting started with GDPR
+
+# 1. Table of contents
+
+# 2. Portal setup
+
+## 2.1 Setting up
+
+1. Go to [https://portal.sesam.io](https://portal.sesam.io) and click on sign up.
+
+2. Once you have signed up click on **New GDPR portal**.
+
+3. Fill in your contact and payment information.
+
+4. You will then see your GDPR portal on the dashboard. From here you can add members to your site and administrate your subscription as shown in the picture below. 
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/DashBoard.PNG" width="650" height="370">
+
+
+
+5. When inside settings, set **name** of your GDPR portal and add a **description** that will be seen by the data subject. 
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/name_descr_gdpr.png" width="650" height="370">
+
+
+
+6. Select **GDPR** in the left column navigator and fill in your domain name.
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/yourcompanydomain.png" width="650" height="370">
+
+The domain name is the internet address (DNS name) where your GDPR data access portal should be available to the users (data subjects in GDPR lingo). You can choose any name you want, as long as it's not already in use by someone else. Your GDPR data access portal will then be available on the web (e.g. https://your-selected-name.sesamdata.com).
+
+
+7. Click on [Learn more](https://docs.sesam.io/gdpr-data-types-purposes-configuration.html) and download the Excel file. 
+
+![GDPR excel](https://github.com/simenjorgensen/training/blob/master/GDPR_download_excel.gif)
+
+
+
+## 2.2 Filling out the Excel template
+
+1. Fill in the **Purposes and Datatypes**. There are examples for you to follow. 
+Remember to fill in the contact information for the person responsible for each system. This contact will receive a mail when somebody asks for request. 
+
+2. What you really need to identify your systems, which types of personal data are in those systems and what purposes gives you the right to have the personal data.
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-GDPR%20setup%20data.PNG" width="650" height="370">
+
+## 2.3 Uploading file to portal
+
+1. Navigate to **GDPR** in the left column. 
+
+2. **Upload** the GDPR setup data Excel file after you have filled-in the necessary information. 
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-upload.PNG" width="650" height="370">
+
+## 2.4 Customize your portal
+
+You can customize you portal by **uploading your own logo** if you want to. 
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/yourcompany.png" width="650" height="370">
+
+That's it! Your GDPR portal is all set.
 ***
-## Table of contents 
-#### [1. Introduction](https://github.com/simenjorgensen/training/wiki/Home#Introduction)
-#### [2. Glossary](https://github.com/simenjorgensen/training/wiki/Home#Glossary)
-#### [3. Prerequisite for Installation](https://github.com/simenjorgensen/training/wiki/Home#Prerequisite-for-Installation)
-#### [4. Setting up your Sesam](https://github.com/simenjorgensen/training/wiki/Home#Setting-up-your-Sesam)
-- [4.1 Sign up](https://github.com/simenjorgensen/training/wiki#sign-up)
-- [4.2 Import data](https://github.com/simenjorgensen/training/wiki#import-data)
-#### [5. Create your first pipe](https://github.com/simenjorgensen/training/wiki/Home#creating-your-first-pipe)
-- [5.1 Lab 1](https://github.com/simenjorgensen/training/wiki#check-out-the-lab)
-#### [6. Understanding of some basic functions](https://github.com/simenjorgensen/training/wiki/Home#Understanding-of-some-basic-functions)
-- [6.1 Transformation](https://github.com/simenjorgensen/training/wiki/Home#transformation)
-- [6.1.1 Labs 2 and 3](https://github.com/simenjorgensen/training/wiki#more-labtime)
-- [6.2 Merge](https://github.com/simenjorgensen/training/wiki/Home#merge)
-- [6.2.1 Merging sources](https://github.com/simenjorgensen/training/wiki#merging-sources)
-- [6.2.1.1 Namespace identifiers](https://github.com/simenjorgensen/training/wiki#Namespace-identifiers)
-- [6.2.1.2 Labs 4](https://github.com/simenjorgensen/training/wiki#labs-4)
-- [6.2.3 Merging with DTL](https://github.com/simenjorgensen/training/wiki#merging-with-dtl)
-- [6.3 Hops](https://github.com/simenjorgensen/training/wiki/Home#hops)
-- [6.3.2 Labs 5](https://github.com/simenjorgensen/training/wiki#labs-5)
-- [6.4 Apply-hops](https://github.com/simenjorgensen/training/wiki/Home#apply-hops)
-- [6.4.1 Labs 6](https://github.com/simenjorgensen/training/wiki#labs-6)
-- [6.4.2 Add or merge apply-hops?](https://github.com/simenjorgensen/training/wiki#should-i-add-or-merge-an-apply-hops)
-- [6.5 Sinks](https://github.com/simenjorgensen/training/wiki/Home#sinks)
-- [6.5.1 CSV endpoint sink](https://github.com/simenjorgensen/training/wiki/Home#CSV-endpoint-sink)
-- [6.5.2 Labs 7 and 8](https://github.com/simenjorgensen/training/wiki#labs-7-and-8)
+# 3. Data access request
+
+## 3.1 Request data
+
+1. **The data subject can now log in** to your portal to request their data.
+
+The URL will be the one you chose in the setup process, for example yourcompany.sesamdata.com
+
+![](https://github.com/simenjorgensen/training/blob/master/GDPR/login-GDPR.PNG)
+
+2. The data subject can log in with their email or phone number. This is a two-factor secure login that requires the subject to confirm a one-time password. **Test logging in yourself!**
+
+3. The data subject can now request their data or ask to be deleted
+![](https://github.com/simenjorgensen/training/blob/master/GDPR/Request-for-GDPR_Data.PNG)
+
+## 3.2 Request handling by system owner
+
+1. The **system owners** specified in the GDPR Excel setup will receive an email about the request made by the data subject.
 ***
-## Introduction
-Welcome to this introduction to Sesam! This is meant as a basic course and will guide you through what Sesam is, what it does and how it works.
-
-Sesam is an Integration Platform that uses a unique Datahub approach for collection, connecting and sharing data. The platform is optimized for collecting or receiving data from source systems, transforming data and pushing or providing data to target systems.
-
-If you want to jump straight into Sesam and get hands-on you can go right to the set of exercises on this page and try them out. If you feel like you need some information before getting started you're on the right page. We'll link you to the exercises as we go along learning Sesam.
-## Glossary
-**Datasets**   \: Sesam stores its data as datasets that consist of entities. Datasets are used as sources for data transformation and stored as new datasets and sources for delivering data to target systems (endpoints).\
-**Entity**     \: Sesam uses an entity data model as the core representation of data. Each entity is a dictionary of key-value pairs. Each key is a string and the value can be either a literal value, a list or another dictionary.\
-**Pipe**         \: A pipe consists of a source, a list of transformations and a sink. In addition every pipe has a pump that is scheduled to run at selected intervals and pull data entities from the source, through the transformations and put the results into the sink.\
-**Pumps**         \:A scheduler handles the mechanics of 'pumping' data from a source to a sink. It runs periodically or on a 'cron' schedule and reads entities from a data source and writes them to a data sink.\
-**Sink**          \:Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.\
-**Sources**       \:  Sources consist of data entities and they come in many different formats. A source can provide data as datasets, SQL databases, CSV-files, RDF files such as XML, JSON data, REST APIs and others.\
-**System**         \: A system component represents a computer system that can provide data entities. Its task is to provide common properties and services that can be used by several data sources, such as connection pooling, authentication settings, communication protocol settings and so on.\
-**Transformation**\: These are described using the Data Transformation Language (DTL). It is here you transform your data from many datasets to construct new entities into new datasets.
-
-## Prerequisite for Installation
-  You must sign up using the Sesam Portal to install Sesam. The default installation type is a cloud based installation, but it's also possible to install Sesam on-premise or in a local cloud environment. This document assumes a cloud based installation.You can also access an existing Sesam installation by registering in the [Sesam Portal](https://portal.sesam.io/) and obtaining an invitation from someone with management permissions for the existing installation.
-
-## Setting up your Sesam 
-
-### Sign up
-
-1. Go to https://portal.sesam.io/ and click on sign up.
-
-
-
-2. Once you've signed up you'll see this page.
-<img src="https://github.com/simenjorgensen/training/blob/master/dashboard%20view.PNG" height="200" width="650"> 
-
-3. Click on Request private trail.
-
-4. Once you get the access from the Sesam team you'll get your own Dev Node card in the Dashboard. 
-
-### Import data
-
-1. The first thing you need to do is to download the Training Node - config.json file from [here](https://github.com/simenjorgensen/training).
-
-2. Go into you Dev Node. Click on **Datahub** in the left menu, and select the **Tools** tab.
-
-<img src="https://github.com/simenjorgensen/training/blob/master/importdata.png" height="290" width="650"> 
-
-3. Upload the file. Remember to check the box **"Force upload (ignore validation errors)"**.
-Because the data is password encrypted and we need to fix that. Go to **Variables** tab and paste the code below inside the curly brackets.
-```json
-  "azure-person:original-or-hardcoded": "hardcoded",
-  "crm-person:original-or-hardcoded": "hardcoded",
-  "firebase-person:original-or-hardcoded": "hardcoded"
-```
-
-4. Select **Pipes** in the menu on the left. Select the ```crm-person``` pipe and go to the **Config** tab. Run the pipe by hitting "ctrl + Enter". In the top right corner press **Start** then **Refresh**. It should look like the picture below. Do the same for the ```azure-person```, ```firebase-person``` and ```salesforce-userprofile```.
-
-<img src="https://github.com/simenjorgensen/training/blob/master/CreateDatasets.png" height="370" width="700"> 
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/EmailRequest-for-GDPR_Data.PNG" width="500" height="150">
 
 ***
+2. **Download** Request template for handling the access request
 
-## Creating your first pipe
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/GDPR-AccessRequest.PNG" width="600" height="350">
 
-1. Go into your new Sesam node
+3. **Fill in** the Request template for the specific data subject. You can use field names that you find fitting and add as many columns as needed. Then **save** the Excel document.
 
-2. Navigate to the "Pipes" view and click "New pipe"
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/access-request-gdpr.png" width="670" height="350">
 
-![Pipe creation](https://github.com/simenjorgensen/training/blob/master/pipe%20config%20first%20pipe.PNG)
+4. **Upload** the filled-in Request template in the portal. The access request is now handled.
 
-3. Select System "system:sesam-node" and Provider "crm-person", then click "Replace" to add a pipe configuration from template
-
-4. Change the value of the ```"_id"``` property in the pipe config to "crm-person-myfirstpipe" in the pipe config
-
-5. Click "Add DTL transform" to add a transform property to your config
-
-6. Hit "ctrl + Enter" to preview the result of the config and observe that the ´´´"_id"``` of the entity seen in the "Source data" is the same as the one in in the "Result" 
-
-7. Click "Save"
-
-We have now made our first pipe! Feel free to browse the different tabs of this pipe and explore. We can always find the pipe in the pipe list in our "Pipes" view.
-
-If you click "start" on the pipe it will run with the config you have created. After this you can find all the resulting entities in the "Output" tab of the pipe.
-
-### Check out the Lab
-The [Labs page](https://github.com/simenjorgensen/training/wiki/Labs) let's you get more hands on with Sesam. Head over there and do the first task to get more experience creating a fresh pipe.
+5. The data subject will now be informed via email or text message that the data is available.
 ***
-
-
-## Understanding of some basic functions
-### Transformation
-
-```json
-"transform": {
-    "type": "dtl",
-    "rules": {
-      "default": [
-        ["copy", "*"],
-        ["add", "Type", "customer"],
-        ["add", "Fullname",
-        	["concat","_S.FirstName"," ","_S.LastName"]],
-        ["add","Firstname-lower",
-        	["lower","_S.FirstName"]],
-        ["add", "part-of-string",
-        	["substring",0,4,"_S.FirstName"]],
-        ["add", "fullname-lower-case",
-                ["concat","_T.Firstname-lower"," ","_S.LastName"]],
-        ["remove", "Username"]
-      ]
-    }
-  }
-```
-Here we have the same system setup as before, but we have added some functions inside the transform. 
-- The ```["copy","*"]``` copies everything from the dataset into the sink.
-- The first ```["add"]``` creates a new property named ```"Type"``` that has the value ```"customer"```.
-- The second ```["add"]``` creates a new property named ```"Firstname"``` which is constructed by using the function  concatenate (```["concat"]```).
-- The third ```["add"]``` uses the function ```["lower"]``` to make all characters lower case.
-- The fourth ```["add"]``` uses the function ```["substring"]``` to make a substring of the ```"FirstName"```.
-- The fifth ```["add"]``` uses the function ```["concat"]``` to combine the lower cased first name with the last name.
-- The ```["remove"]``` function removes the selected property. 
-
-Notice the ```"_S.[property1]"``` and ```"_T.[property2]"```. The ```_S``` and ```_T``` are called variables and refer to the source and the target respectively. 
-
-### More labtime 
-Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#Labs-2) to get try transforming data through tasks 2 and 3.
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/Email_GDPR_result_available_2.PNG" width="600">
 
 ***
-## Merge
+## 3.3 Data subject can view data and execute their rights
+When the data subject logs back in he or she can now **view their data** and **execute all their rights**.
 
-Merging gives us an aggregated representation of two or more datasets​​.
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/data_exposed.png" width="600" height="420">
 
-### Merging sources
+- Right of access (art. 15)
 
-We can create an aggregated dataset source that contains all the data from multiple dataset through using source type ```"merge"```. With this merge type we will join datasets through properties that have corresponding values across different datasets. The resulting aggregated dataset will contain entities with all the properties from the different datasets.
+- Consent (art. 7)
 
-![Database tables showing that only entities with some identical parameter value will combine into the same entity in our merged dataset](https://github.com/simenjorgensen/training/blob/master/db%20table%20after%20merge.PNG)
-When merging datasets we need to combine entities through identical values across datasets. In the image above we merge datasets A and B through their "lastname" properties and B and C through their "email" properties. As we can see, the resulting dataset will have "null" values in the fields that can not be populated through entities with matching values.
+- Right to be forgotten (art. 17)
 
-This way you can for example combine a customer dataset with an order dataset through the ```"customer_id"``` and work with entities that contain both the customer info and that customer’s orders as seen below.
-```json
-  "source": {
-	"type": "merge",
-	"datasets": ["store-customer c", "store-orders o"],
-	"equality": [
-  	["eq", "c.id", "o.customer_id"]
-	],
-	"identity": "first",
-	"version": 2
-  }
-```
-With the ```“equality”``` property of the source we set the joining condition for the merge. The join expression ```["eq", "c.id", "o.customer_id"]``` will combine entities where the id from ```”store-customer”``` matches the ```”customer_id”```from ```"store-orders”```. Our source dataset will after the merge contain entities with data for both the customer and the orders registered to that customer.
+- Right to rectification (art. 16)
 
-The ```“identity”``` property specifies the ID of the resulting entity. Set to ```“first”``` it will use a single ID value from one dataset. This ID will be copied from the first dataset that contains one, in the order that the datasets are listed in the ```“source”``` property. Set to ```“composite”``` it will instead make a custom id composed of all the different IDs in the datasets.
+- Right to data portability (art. 20)
 
-The ```”version”``` property refers to the version of the merge source. The default value is 1, but version 1 is deprecated. Set this to ```2```.
+- Breach notification (art. 34)
 
-In the configuration above we have given the datasets aliases in the source config for easy referencing later in the source configuration. As we added the ```store-customer``` dataset as ```“store-customer c”``` we can then later reference the ID of that dataset simply as ```“c.id”```.
+- Right to object (art. 21)
 
-***
+- Right to not be subject to automated decision-making (art. 22)
 
-#### Namespace identifiers
+- Right to restriction of processing (art. 18)
+## 3.3 Automation of GDPR data
+once you are done with required datasets creation in your GDPR node , you need to follow below steps to complete the automation process.
+1. Open in-built pipe **custom-subject-data** and  update this pipe with all your relevant datasets .Here,we are adding four datasets **salesforce-contact** , **salesforce-eventrelation**, **salesforce-lead** and **salesforce-task**.Make sure,pipe should look like below, after updation.
 
-A namespaced identifier consists of two parts; a namespace and an identifier. The namespace part can consist of any character, including colons. The identifier part can consist of any character except colons (:).
-
-Example of an entity with namespaces:
-```json
-{
-  "_id": "users:123",
-  "user:username": "erica",
-  "user:first_name": "Erica",
-  "user:manager": "~:users:101"
-}
-```
-NI(Namespace identifier) helps us or even a recommended way for merging or referring datasets for matching properties during transformations.For example,if you have three datasets and you want to merge on some common or matching properties like e-mail,SSN...etc, we should use NI.Below code will create a two namespace identifiers, based on common SSN properties for datasets "crm-person" and "firebase-person" inside DTL of third dataset "azure-person"(same way, we need to create NI inside "crm-person" and "firebase-person" datasets so that we can join).
-```json
-    ["add", "SSN-ni",
-          ["list",
-            ["ni", "crm-person", "_S.SSN"],
-            ["ni", "firebase-person", "_S.SSN"]
-          ]
-        ]
-```
-you will get below output after run:
-```
-         "azure-person:SSN-ni": [
-         "~:crm-person:14032547069",
-         "~:firebase-person:14032547069"
-  ],
-```
-Now, you have unique namespace identifiers based on SSN ,which you can refer while merging (let's say in Global pipe named as "global-person" in below code).
-``` json
-{
-  "_id": "global-person",
+```{
+  "_id": "custom-subject-data",
   "type": "pipe",
   "source": {
     "type": "merge",
-    "datasets": ["crm-person cp", "azure-person ap", "firebase-person fp"],
-    "equality": [
-      ["eq", "cp.SSN-ni", "ap.$ids"],
-      ["eq", "cp.SSN-ni", "fp.$ids"]
-    ],
+    "datasets": ["salesforce-contact sc", "salesforce-eventrelation se", "salesforce-lead sl", "salesforce-task st"],
+    "equality": [],
     "identity": "first",
+    "strategy": "compact",
     "version": 2
-  },
-```
-
-*** 
-
-#### Labs 4
-Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-4) and do Labs 4.
-
-### Merging with DTL
-
-We can merge entities in the transform section (DTL) with the ```["merge"]``` as a function. This will combine its input properties(for example Age, cellNumber and salary) into target dataset .
-```
-    ["merge",
-            ["list", {
-              "Age": 40
-            }, {
-              "CellNumber": 7854216,
-              "Salary": 400000
-           }]
-    ]
-```
-We will later see  the use of the ```["merge"]``` function in combination with functions that fetch entities from other datasets.
-***
-
-
-
-
-## Hops
-The ```["hops"]``` joins two datasets and return the records from first and matched with second dataset.
-```json
-"transform": {​
-    "type": "dtl",​
-    "rules": {​
-      "default": [​
-        ["copy", "*"],​
-        ["add", "order-data"​
-          ["hops", {​
-            "datasets": ["global-orders glo"],​
-            "where": [​
-                ["eq", "_S.custno", "glo.custno"]​
-            ]​
-          }
-        ]​
-      ]​
-    }
-  }​
-```
-In this transform we first copy everything from the dataset into the target. To do a ```["hops"]``` you first add a now property to the dataset. Then, in that ```["add"]``` you call on the ```["hops"]``` function. 
-
-### Labs 5
-Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-5) and do Labs 5.
-
-## Apply-hops
-
-We also have another function called ```["apply-hops"]```. This is a combined ```["apply"]``` and ```["hops"]``` function. You can read more about the ```["apply"]``` function [here](https://docs.sesam.io/DTLReferenceGuide.html#nested-transformations).
-
-```json
-"rules": {
-    "default": [
-        ["copy", "*"],
-        ["merge",
-            ["apply-hops", "order", {
-            "datasets": ["orders o"],
-            "where": ["eq", "_S._id", "o.cust_id"]
-            }
-            ]
-        ]
-      ],
-      "order": [
-          ["add","ID","_S._id"]
-      ]
-}
-```
-This will retrieve orders from the hops expression and then transform them using the order transformation rule. The output is the transformed order entities.
-
-### Labs 6
-Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-6) and do Labs 6.
-***
-
-### Should I "add" or "merge" an apply-hops?
-
-As you can see in the examples below we want to add the "City" and "Municipality" from another dataset to the source. In the two examples we have the same source but the difference lie in how we use the ```["apply-hops"]```.
-In the first case we ```["add"]``` a new property called ```"order-data"``` which you can see in the results creates a dictionary containing "City" and "Municipality" in ```"order-data"```. 
-```json
-  "transform": {
-    "type": "dtl",
-    "rules": {
-      "default": [
-        ["copy", "*"],
-        ["add","order-data",
-          ["apply-hops", "foobar", {
-            "datasets": ["difi-postnummer dip"],
-            "where": [
-              ["eq", "_S.ZipCode", "dip.postnummer"]
-            ]
-          }]
-        ],
-        ["add", "baz", "_T.foo.postnummer-ni"]
-      ],
-      "foobar": [
-        ["add", "Municipality", "_S.kommunenavn"],
-        ["add", "City", "_S.poststed"]
-      ]
-    }
   }
-}
-```
-Results:
-![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-07%20at%2012.00.51.png)
-***
-In the second example, instead of adding the ```["apply-hops"]```, we use ```["merge"]```. This will add the "City" and "Municipality" as properties in the source. 
+}```
 
+2. now, you can open the one more in-built pipe ** gdpr-subject-data-update ** (make sure, you have removed the "user" filter to see complete list of in-buit pipes).check the output of this pipe and you should see all the entities from all your about four datsets .These entities will eventually goes to data-subject as per his/her request.
 
-```json
-  "transform": {
-    "type": "dtl",
-    "rules": {
-      "default": [
-        ["copy", "*"],
-        ["merge",
-          ["apply-hops", "foobar", {
-            "datasets": ["difi-postnummer dip"],
-            "where": [
-              ["eq", "_S.ZipCode", "dip.postnummer"]
-            ]
-          }]
-        ],
-        ["add", "baz", "_T.foo.postnummer-ni"]
-      ],
-      "foobar": [
-        ["add", "Municipality", "_S.kommunenavn"],
-        ["add", "City", "_S.poststed"]
-      ]
-    }
-  }
-}
-```
-Results:
-![](https://github.com/simenjorgensen/training/blob/master/Screenshot%202019-02-07%20at%2012.01.11.png)
-
-***
-## Sinks
-Sinks are at the receiving end of pipes and are responsible for writing entities into a internal dataset or a target system.
-
-Sinks can support batching by implementing specific methods and accumulating entities in a buffer before writing the batch. The size of each batch can be specified using the batch_size property on the pipe. See the section on batching for more information. We also recommend that you read about the [sinks](https://docs.sesam.io/configuration.html#sinks) in the documentation.
-
-### CSV endpoint sink
-We will first look at setting up a sink to expose the output for a .csv (comma separated values) file. The CSV endpoint sink does not support pumping and the batching explained above. The only way to have entities flow through the pipe is by requesting the output as explained below.
-```
-"sink": {
-  "type": "csv_endpoint",
-  "columns": ["_id", "lastname", address"],
-}
-```
-The sink config can include more parameters, but their default values are OK for our example and do not need to be listed and changed. For example ```"delimiter"```is set as ```","``` by default. Look up other parameters in the documentation if needed. The values listed in ```"columns"``` correspond to values in the output of the DTL.
-
-After creating a pipe with a CSV endpoint sink you can go to the "Output" tab of the pipe. Here you can download the entity output. Select the number of entities you want to include and click "Download" to get a .csv file with the same name as the pipe. This can be viewed in a text editor to see the result, or you can open the file in e.g. Microsoft Excel. In Excel open a document, go to the "Data" tab and click "From Text/CSV".
-
-You can also download the output by copying the cURL and creating your .csv file in a CLI like curl or Git Bash. Paste the cURL into you CLI and add " > my_file.csv" at the end. This will create the file at your current location. You can remove the entity limit and get all entities by removing "?limit=X" from the curl.
-
-### Example configuration of a sink that outputs to an SQL-database.
-
-The outermost object would be your pipe configuration, which is omitted here for brevity:
-```json
-{
-    "sink": {
-        "type": "sql",
-        "system": "my-sql-system",
-        "table": "customers"
-    }
-}
-```
-
-
-Each object is on the form:
-```json
-{
-    "source_property": "name_of_property",
-    "name": "name_of_column",
-    "type": "string|integer|decimal|float|bytes|datetime|date|time|uuid|boolean",
-    "max_size|max_value": 1234,
-    "min_size|min_value": 1234,
-    "precision": 10,
-    "scale": 2,
-    "allow_null": true|false,
-    "primary_key": true|false,
-    "index": true|false,
-    "default": "default-value"
-}
-```
-
-Let's look at an example:
-```json
-{
-  "_id": "store-crm-endpoint",
-  "type": "pipe",
-  "source": {
-    "type": "dataset",
-    "dataset": "crm-store-zipfix"
-  },
-  "sink": {
-    "type": "sql",
-    "system": "crm",
-    "batch_size": 50,
-    "blacklist": ["type", "_hash", "_ts", "_previous", "_updated", "_deleted", "_id"],
-    "bulk_operation_queue_size": 3,
-    "bulk_operation_timeout": 600,
-    "create_table_if_missing": true,
-    "keep_failed_bulk_operation_files": false,
-    "primary_key": ["SerialNumber"],
-    "schema": "dbo",
-    "schema_definition": [{
-      "type": "integer",
-      "name": "SerialNumber",
-      "default": 1,
-      "allow_null": false,
-      "index": false,
-      "max_value": 1000,
-      "min_value": -1,
-      "precision": 10,
-      "primary_key": true,
-      "scale": 2,
-      "source_property": "SerialNumber"
-    }, {
-      "type": "string",
-      "name": "zip-code",
-      "default": "0000",
-      "allow_null": true,
-      "index": false,
-      "max_size": 5,
-      "min_size": 0,
-      "precision": 10,
-      "primary_key": false,
-      "scale": 2,
-      "source_property": "zip-code"
-    },{
-    ....
-    ....
-    },{
-      "type": "string",
-      "name": "StoreName",
-      "default": "",
-      "allow_null": true,
-      "index": false,
-      "max_size": 50,
-      "min_size": 0,
-      "precision": 10,
-      "primary_key": false,
-      "scale": 2,
-      "source_property": "StoreName"
-    }],
-    "table": "storedetails_enriched",
-    "timestamp": "time_added",
-    "truncate_table_on_first_run": false,
-    "use_bulk_operations": false,
-    "whitelist": ["zip-code", "SerialNumber", "StoreName"]
-  },
-  "transform": {
-    "type": "dtl",
-    "rules": {
-      "default": [
-        ["copy",
-          ["list", "zip-code", "SerialNumber", "StoreName"]
-        ]
-      ]
-    }
-  },
-  "pump": {
-    "cron_expression": "0 0 * * ?",
-  },
-  "remove_namespaces": true
-}
-```
-In this example we want to create a SQL dataset containing data from the ```"crm-store-zipfix"``` dataset. As you can see in the sink, we use the functions ```["blacklist"]``` and ```["whitelist"]```. These functions remove the properties we don't want in the sink and selects the ones we want, respectively. 
-
-### Labs 7 and 8
-Go to the [Labs page](https://github.com/simenjorgensen/training/wiki/Labs#lab-7) and do the last two tasks, 7 and 8.
-
-***
-
-## CSV source to CSV sink
-We can also use other sources that the embedded data used previously. Let's have a look at how we can use a CSV-file as the source, do something with the data, then push it back out to a CSV.
-
-<img src="https://github.com/simenjorgensen/training/blob/master/MSproject.PNG" height="200" width="650"> 
+3. you are done now ! please make a request using your brand new GDPR portal to see the your related data stored with company.
