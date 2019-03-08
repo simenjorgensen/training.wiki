@@ -163,4 +163,4 @@ We also need to specify the identifiers in the Excel file. These identifiers are
 
 2. Now we can open another pre-built pipe **gdpr-subject-data-update** (remove the "user" filter to see the complete list of pipes). Check the output of this pipe and you should see all the entities from all four datasets. These entities will eventually go into data subject as per his or her data access request.
 
-3. That's it! Please make a request using your brand new GDPR portal to see the related data stored with company.
+3. That's it! We can now make a request as a data subject using our GDPR portal for the related data stored with the company.
