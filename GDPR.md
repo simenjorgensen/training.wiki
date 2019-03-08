@@ -119,8 +119,7 @@ When the data subject logs back in he or she can now **view their data** and **e
 
 
 
-
-
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/gdpr-automated-setup.png" width="720" height="210">
 
 Embedded data:
 - [salesforce-contact](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-contact.json?raw=true)
