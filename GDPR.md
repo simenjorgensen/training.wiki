@@ -117,12 +117,19 @@ When the data subject logs back in he or she can now **view their data** and **e
 - Right to restriction of processing (art. 18)
 
 
-
-
-<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/gdpr-automated-setup.png" width="720" height="210">
+## input pipes
 
 Embedded data:
 - [salesforce-contact](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-contact.json?raw=true)
 - [salesforce-eventrelation](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-eventrelation.json?raw=true)
 - [salesforce-lead](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-lead.json?raw=true)
 - [salesforce-task](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-task.json?raw=true)
+
+
+## excel
+In the excel file  you now have to specify from which dataset the data is pulled. To do this you need to match the **rdf:type** in the pipes with the **TypeID** the excel file. As you can see in the picture below. 
+
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/gdpr-automated-setup.png" width="720" height="210">
+
+You also need to specify the identifiers in the Excel file. These identifiers are what connects the data in the datasets and the data subject which is requesting their data. As you can see we have chosen **EmailAddress** in this example, but it could be almost anything. It could also be multiple identifiers separated by comma.
+
