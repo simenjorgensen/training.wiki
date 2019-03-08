@@ -9,4 +9,6 @@ To set up this automation we need to take care of a few things:
 - 
 
 ## Create input pipes
-We have to copy all the data from our source systems that contain data that could be served to our data subjects. If you are unsure of how to configure pipes in Sesam, take a look at our [Getting started with Sesam](https://github.com/sesam-community/wiki/wiki/Getting-started) guide. We have pre-made a few pipe configurations with embedded test data. We can use these pipes to setup and test the automation. Create a new pipe and paste the configuration provided for each of these four pipes: 
+We have to copy all the data from our source systems that contain data that could be served to our data subjects. If you are unsure of how to configure pipes in Sesam, take a look at our [Getting started with Sesam](https://github.com/sesam-community/wiki/wiki/Getting-started) guide. We have pre-made a few pipe configurations with embedded test data. We can use these pipes to setup and test the automation.
+
+Create a new pipe and paste the configuration provided in the following links for each of these four pipes: 
