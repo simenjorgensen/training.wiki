@@ -116,7 +116,7 @@ When the data subject logs back in he or she can now **view their data** and **e
 
 - Right to restriction of processing (art. 18)
 ## 3.3 Automation of GDPR data
-once you are done with required datasets creation in your GDPR node , you need to follow below steps to complete the automation process.
+Once you are done with required datasets creation in your GDPR node , you need to follow below steps to complete the automation process.
 1. Open in-built pipe **custom-subject-data** and  update this pipe with all your relevant datasets .Here,we are adding four datasets **salesforce-contact** , **salesforce-eventrelation**, **salesforce-lead** and **salesforce-task**.Make sure,pipe should look like below, after updation.
 
 ```{
@@ -132,6 +132,6 @@ once you are done with required datasets creation in your GDPR node , you need t
   }
 }```
 
-2. now, you can open the one more in-built pipe ** gdpr-subject-data-update ** (make sure, you have removed the "user" filter to see complete list of in-buit pipes).check the output of this pipe and you should see all the entities from all your about four datsets .These entities will eventually goes to data-subject as per his/her request.
+2.Now, you can open the one more in-built pipe ** gdpr-subject-data-update ** (make sure, you have removed the "user" filter to see complete list of in-buit pipes).check the output of this pipe and you should see all the entities from all your about four datsets .These entities will eventually goes to data-subject as per his/her request.
 
-3. you are done now ! please make a request using your brand new GDPR portal to see the your related data stored with company.
+3.You are done now ! please make a request using your brand new GDPR portal to see the your related data stored with company.
