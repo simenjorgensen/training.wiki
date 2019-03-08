@@ -159,7 +159,7 @@ Once you are done with required datasets creation in your GDPR node , you need t
     "strategy": "compact",
     "version": 2
   }
-}```
+```
 
 2.Now, you can open the one more in-built pipe ** gdpr-subject-data-update ** (make sure, you have removed the "user" filter to see complete list of in-buit pipes).check the output of this pipe and you should see all the entities from all your about four datsets .These entities will eventually goes to data-subject as per his/her request.
 
