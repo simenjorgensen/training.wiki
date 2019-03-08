@@ -116,7 +116,7 @@ When the data subject logs back in he or she can now **view their data** and **e
 
 - Right to restriction of processing (art. 18)
 
-# Setting up automated data request handling
+# Automation of data request handling
 
 If we have an automatic version of the GDPR platform we can set it up so that it handles data access requests automatically. The data will be delivered to the data subject without human intervention.
 
