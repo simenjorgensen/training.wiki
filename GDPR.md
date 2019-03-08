@@ -160,6 +160,6 @@ You also need to specify the identifiers in the Excel file. These identifiers ar
   }
 ```
 
-2. Now you can open another pre-built pipe **gdpr-subject-data-update** (make sure, you have removed the "user" filter to see complete list of pre-built pipes). Check the output of this pipe and you should see all the entities from all four datasets. These entities will eventually go into data-subject as per his or her request.
+2. Now you can open another pre-built pipe **gdpr-subject-data-update** (make sure, you have removed the "user" filter to see complete list of pre-built pipes). Check the output of this pipe and you should see all the entities from all four datasets. These entities will eventually go into data subject as per his or her request.
 
 3. You are done now! Please make a request using your brand new GDPR portal to see the related data stored with company.
