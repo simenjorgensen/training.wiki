@@ -145,7 +145,7 @@ As you fill in the excel sheet of purposes and data types you now also have to s
 You also need to specify the identifiers in the Excel file. These identifiers are what connects the data in the datasets and the data subject which is requesting their data. As you can see we have chosen **EmailAddress** in this example, but it could be almost anything. It could also be multiple identifiers separated by comma.
 
 ## Update "custom-subject-data" pipe
-1. Open pre-built pipe **custom-subject-data** and  update this pipe with all your input datasets. Here we add four datasets **salesforce-contact** , **salesforce-eventrelation**, **salesforce-lead** and **salesforce-task** as our sources. After updating the pipe it should look like this:
+1. Open pre-built pipe **custom-subject-data** and  update this pipe with all your input datasets. Here we add four datasets **salesforce-contact**, **salesforce-eventrelation**, **salesforce-lead** and **salesforce-task** as our sources. After updating the pipe it should look like this:
 
 ```{
   "_id": "custom-subject-data",
@@ -160,6 +160,6 @@ You also need to specify the identifiers in the Excel file. These identifiers ar
   }
 ```
 
-2. Now you can open another pre-built pipe **gdpr-subject-data-update** (make sure, you have removed the "user" filter to see complete list of in-buit pipes).check the output of this pipe and you should see all the entities from all your about four datsets .These entities will eventually goes to data-subject as per his/her request.
+2. Now you can open another pre-built pipe **gdpr-subject-data-update** (make sure, you have removed the "user" filter to see complete list of pre-built pipes). Check the output of this pipe and you should see all the entities from all four datasets. These entities will eventually go into data-subject as per his or her request.
 
-3.You are done now ! please make a request using your brand new GDPR portal to see the your related data stored with company.
+3. You are done now! Please make a request using your brand new GDPR portal to see the related data stored with company.
