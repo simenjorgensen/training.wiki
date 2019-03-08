@@ -123,8 +123,7 @@ If we have an automatic version of the GDPR platform we can set it up so that it
 To set up this automation we need to take care of a few things:
 - Create input pipes from our data systems to the datahub of the GDPR platform
 - Refer to the input pipes in our "GDPR setup data automated"
-- 
-- 
+- Update two pre-built pipes
 
 ## Create input pipes
 We have to copy all the data from our source systems that contain data that could be served to our data subjects. If you are unsure of how to configure pipes in Sesam, take a look at our [Getting started with Sesam](https://github.com/sesam-community/wiki/wiki/Getting-started) guide. We have pre-made a few pipe configurations with embedded test data. We can use these pipes to setup and test the automation.
@@ -144,7 +143,7 @@ As you fill in the excel sheet of purposes and data types you now also have to s
 
 You also need to specify the identifiers in the Excel file. These identifiers are what connects the data in the datasets and the data subject which is requesting their data. As you can see we have chosen **EmailAddress** in this example, but it could be almost anything. It could also be multiple identifiers separated by comma.
 
-## Update "custom-subject-data" pipe
+## Update pre-build pipes
 1. Open pre-built pipe **custom-subject-data** and  update this pipe with all your input datasets. Here we add four datasets **salesforce-contact**, **salesforce-eventrelation**, **salesforce-lead** and **salesforce-task** as our sources. After updating the pipe it should look like this:
 
 ```{
