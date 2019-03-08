@@ -115,3 +115,51 @@ When the data subject logs back in he or she can now **view their data** and **e
 - Right to not be subject to automated decision-making (art. 22)
 
 - Right to restriction of processing (art. 18)
+
+
+
+```json
+{
+  "_id": "salesforce-contact",
+  "type": "pipe",
+  "source": {
+    "type": "embedded",
+    "entities": [{
+      "_id": "0",
+      "EmailAddress": "pal.a@bouvet.no",
+      "SSN": 44434333333,
+      "Username": "hallohallo",
+      "phone_number": 2343462
+    }, {
+      "_id": "1",
+      "EmailAddress": "ravish.ranjan@bouvet.no",
+      "SSN": 32222222,
+      "Username": "hadethadet",
+      "phone_number": 77373563
+    }, {
+      "_id": "2",
+      "EmailAddress": "simen.jorgensen@bouvet.no",
+      "SSN": 1111111111,
+      "Username": "heihei",
+      "phone_number": 8633773773
+    }]
+  },
+  "transform": {
+    "type": "dtl",
+    "rules": {
+      "default": [
+        ["copy", "*"],
+        ["add", "rdf:type",
+          ["ni", "salesforce", "lead"]
+        ]
+      ]
+    }
+  },
+  "pump": {
+    "cron_expression": "0 0 1 1 ?"
+  },
+  "metadata": {
+    "tags": ["lead", "embedded"]
+  }
+}
+```
