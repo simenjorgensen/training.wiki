@@ -46,7 +46,7 @@ Remember to fill in the contact information for the person responsible for each 
 
 1. Navigate to **GDPR** in the left column. 
 
-2. **Upload** the GDPR setup data Excel file after you have filled inn the necessary information. 
+2. **Upload** the GDPR setup data Excel file after you have filled-in the necessary information. 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/excel-upload.PNG" width="650" height="370">
 
 ## 2.4 Customize your portal
