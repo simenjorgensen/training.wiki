@@ -90,7 +90,7 @@ The URL will be the one you chose in the setup process, for example yourcompany.
 
 5. The data subject will now be informed via email or text message that the data is available.
 ***
-<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/Email_GDPR_result_available_2.PNG" width="600" height="200">
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/Email_GDPR_result_available_2.PNG" width="600">
 
 ***
 ## 3.3 Data subject can view data and execute their rights
