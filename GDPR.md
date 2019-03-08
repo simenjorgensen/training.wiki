@@ -123,7 +123,7 @@ When the data subject logs back in he or she can now **view their data** and **e
 
 
 Embedded data:
-- [salesforce-contact](https://raw.github.com/simenjorgensen/training/blob/master/GDPR/salesforce-contact.json)
-- [salesforce-eventrelation](https://raw.github.com/simenjorgensen/training/blob/master/GDPR/salesforce-eventrelation.json)
-- [salesforce-lead](https://raw.github.com/simenjorgensen/training/blob/master/GDPR/salesforce-lead.json)
-- [salesforce-task](https://raw.github.com/simenjorgensen/training/blob/master/GDPR/salesforce-task.json)
+- [salesforce-contact](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-contact.json)
+- [salesforce-eventrelation](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-eventrelation.json)
+- [salesforce-lead](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-lead.json)
+- [salesforce-task](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-task.json)
