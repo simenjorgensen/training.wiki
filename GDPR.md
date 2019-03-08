@@ -137,16 +137,15 @@ Create a new pipe and paste the configuration provided in the following links fo
 - [salesforce-task](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-task.json?raw=true)
 
 
-## excel
-In the excel file  you now have to specify from which dataset the data is pulled. To do this you need to match the **rdf:type** in the pipes with the **TypeID** the excel file. As you can see in the picture below. 
+## Purposes and data types
+As you fill in the excel sheet of purposes and data types you now also have to specify from which dataset the data is pulled. To do this you need to match the **rdf:type** in the pipes with the **TypeID** the excel file. As you can see in the picture below. 
 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/gdpr-automated-setup.png" width="720" height="210">
 
 You also need to specify the identifiers in the Excel file. These identifiers are what connects the data in the datasets and the data subject which is requesting their data. As you can see we have chosen **EmailAddress** in this example, but it could be almost anything. It could also be multiple identifiers separated by comma.
 
-
-Once you are done with required datasets creation in your GDPR node , you need to follow below steps to complete the automation process.
-1. Open in-built pipe **custom-subject-data** and  update this pipe with all your relevant datasets .Here,we are adding four datasets **salesforce-contact** , **salesforce-eventrelation**, **salesforce-lead** and **salesforce-task**.Make sure,pipe should look like below, after updation.
+## Update "custom-subject-data" pipe
+1. Open pre-built pipe **custom-subject-data** and  update this pipe with all your input datasets. Here we add four datasets **salesforce-contact** , **salesforce-eventrelation**, **salesforce-lead** and **salesforce-task** as our sources. After updating the pipe it should look like this:
 
 ```{
   "_id": "custom-subject-data",
@@ -161,6 +160,6 @@ Once you are done with required datasets creation in your GDPR node , you need t
   }
 ```
 
-2.Now, you can open the one more in-built pipe ** gdpr-subject-data-update ** (make sure, you have removed the "user" filter to see complete list of in-buit pipes).check the output of this pipe and you should see all the entities from all your about four datsets .These entities will eventually goes to data-subject as per his/her request.
+2. Now you can open another pre-built pipe **gdpr-subject-data-update** (make sure, you have removed the "user" filter to see complete list of in-buit pipes).check the output of this pipe and you should see all the entities from all your about four datsets .These entities will eventually goes to data-subject as per his/her request.
 
 3.You are done now ! please make a request using your brand new GDPR portal to see the your related data stored with company.
