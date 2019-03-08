@@ -1,59 +1,12 @@
-## Data subject logs in and can request data
-1. **The data subject can now log in** to your portal to request their data.
+# Setting up automated data request handling
 
-The URL will be the one you chose in the setup process, for example yourcompany.sesamdata.com
+If we have an automatic version of the GDPR platform we can set it up so that it handles data access requests automatically. The data will be delivered to the data subject without human intervention.
 
-[pic of companyname.sesamdata.com]
+To set up this automation we need to take care of a few things:
+- Create input pipes from our data systems to the datahub of the GDPR platform
+- Refer to the input pipes in our "GDPR setup data automated"
+- 
+- 
 
-2. The data subject can log in with their email or phone number. This is a two-factor secure login that requires the subject to confirm a one-time password. **Test logging in yourself!**
-
-[pic of login screen for enduser]
-
-3. The data subject can now request their data or ask to be deleted
-
-[pic of delete/request buttons]
-
-## Request handling by admin
-
-4. The **system owners** specified in the GDPR Excel setup will receive an email about the request made by the data subject.
-
-[pic of email received]
-
-5. **Download** Request template for handling the access request
-
-[pic of download template after clicking link in email]
-
-6. **Fill in** the Request template for the specific data subject. You can use field names that you find fitting and add as many columns as needed. Then **save** the Excel document.
-
-[pic of excel doc with data about a subject]
-
-7. **Upload** the filled-in Request template in the portal. The access request is now handeled.
-
-## Data subject can view data and execute their rights
-
-8. The data subject will now be informed via email or text message that the data is available.
-
-[pic of sms that data is available]
-
-9. When the data subject logs back in he or she can now **view their data** and **execute all their rights**.
-
-
--Right of access (art. 15)
-
--Consent (art. 7)
-
--Right to be forgotten (art. 17)
-
--Right to rectification (art. 16)
-
--Right to data portability (art. 20)
-
--Breach notification (art. 34)
-
--Right to object (art. 21)
-
--Right to not be subject to automated decision-making (art. 22)
-
--Right to restriction of processing (art. 18)
-
-[PIC of data and options in the portal]
+## Create input pipes
+We have to copy all the data from our source systems that contain data that could be served to our data subjects. If you are unsure of how to configure pipes in Sesam, take a look at our [Getting started with Sesam](https://github.com/sesam-community/wiki/wiki/Getting-started) guide. We have pre-made a few pipe configurations with embedded test data. We can use these pipes to setup and test the automation. Create a new pipe and paste the configuration provided for each of these four pipes: 
