@@ -167,12 +167,12 @@ We also need to specify the identifiers in the Excel file. These identifiers are
 
 
 ### Working with "Related" data type levels:
-1. Until now , we are able to fetch data based on "Personal" data type level for corresponding identifier.
-Now, we will see , how does any related data also gets fetch using  "Related" data type level.
-To test this functionality , we have now added new row for "Related" data type level in our excel sheet as showing below.
+1. Until now we are able to fetch data based on "Personal" data type level for corresponding identifier.
+Now we will see how related data also gets fetched using "Related" data type level.
+To test this functionality, we have now added a new row for "Related" data type level in our excel sheet as showing below.
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/gdpr-excel-related.png" width="720" height="210">
 
-2. Save this excel file and upload to sesam GDPR node.
+2. Save this excel file and upload to Sesam GDPR node.
 
 3. Create the new pipe for "Related" level called **salesforce-attendee** in GDPR node.
 - [salesforce-attendee.json](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-attendee.json?raw=true)
@@ -192,4 +192,4 @@ To test this functionality , we have now added new row for "Related" data type l
   }
 }
 ```
-4. That's it. you can now make the request and will be able to see all the personal data as well as related data. Make sure,you have run all the pipes after re-setting it to get latest change. 
+4. That's it. You can now make the request and will be able to see all the personal data as well as related data. Make sure you run all the pipes after resetting it to get latest change. 
