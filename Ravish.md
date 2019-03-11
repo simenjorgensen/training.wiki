@@ -163,6 +163,6 @@ To test this functionality , we have now added new row for "Related" data type l
 ```
 4. That's it. you can now make the request and will be able to see the all the personal data as well as related data.
 																																																																																																																																																																																																																																																																																																															
- ### GDPR unstructured data support
+ ### GDPR unstructured data Handling
 As of now, we were working with "structured" data however it is not going to be always structured in real world. Fortunately ,Sesam GDPR node also supports handling of  GDPR unstructured data.Go to 
-[Read](https://docs.sesam.io/gdpr-platform-developer-docs.html#gdpr-unstructured-data) to know more about this. 
+[GDPR unstructured data support](https://docs.sesam.io/gdpr-platform-developer-docs.html#gdpr-unstructured-data) to know more about this. 
