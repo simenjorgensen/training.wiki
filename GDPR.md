@@ -194,6 +194,15 @@ To test this functionality, we have now added a new row for "Related" data type 
 ```
 4. That's it. You can now make the request and will be able to see all the personal data as well as related data. Make sure you run all the pipes after resetting it to get latest change. 
 
-### GDPR unstructured data handling
+# Deletion or change requests
+
+The data subject has the right to be forgotten (deleted) or have their data rectified (changed). To support rectification of data you will have to set up the GDPR data access portal to allow for it. You can read about how to do that in the [databrowser guide](https://docs.sesam.io/databrowser-guide.html).
+
+When a deletion or change request is submitted to a manually updated GDPR platform, an email will be sent to the address(es) listed as "Contact" in our uploaded "Purposes and Data types" excel sheet for the relevant data type(s). This recipient of this email needs to be a user in the Sesam portal assigned the "GDPR operations" role. The recipient of the request will then have to manually update the source systems as per the request. Then the GDPR operator will have to reupload a an excel sheet as if a new data access request has been submitted to reflect the changes.
+
+For an automated GDPR platform it is possible to process change and deletion requests automatically by triggering changes or deletions directly in the source systems. See the [GDPR platform developer documentation](automatically by triggering changes or deletions directly in the source systems. See the GDPR platform developer documentation for information about automation and the APIs offered for implementing such a mechanism.) for information about automation and the APIs offered for implementing such a mechanism.
+
+# GDPR unstructured data handling
+
 As of now, we were working with "structured" data however it is not going to be always structured in real world. Fortunately ,Sesam GDPR node also supports handling of  GDPR unstructured data. Go to 
-[GDPR unstructured data support](https://docs.sesam.io/gdpr-platform-developer-docs.html#gdpr-unstructured-data) to know more about this. 
+[GDPR unstructured data support](https://docs.sesam.io/gdpr-platform-developer-docs.html#gdpr-unstructured-data) to know more about this.
