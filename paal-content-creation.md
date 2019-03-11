@@ -1,14 +1,7 @@
-# Setting up automated data request handling
+# Deletion or change requests
 
-If we have an automatic version of the GDPR platform we can set it up so that it handles data access requests automatically. The data will be delivered to the data subject without human intervention.
+The data subject has the right to be forgotten (deleted) or have their data rectified (changed). To support rectification of data you will have to set up the GDPR data access portal to allow for it. You can read about how to do that in the [databrowser guide](https://docs.sesam.io/databrowser-guide.html).
 
-To set up this automation we need to take care of a few things:
-- Create input pipes from our data systems to the datahub of the GDPR platform
-- Refer to the input pipes in our "GDPR setup data automated"
-- 
-- 
+When a deletion or change request is submitted to a manually updated GDPR platform, an email will be sent to the address(es) listed as "Contact" in our uploaded "Purposes and Data types" excel sheet for the relevant data type(s). This recipient of this email needs to be a user in the Sesam portal assigned the "GDPR operations" role. The recipient of the request will then have to manually update the source systems as per the request. Then the GDPR operator will have to reupload a an excel sheet as if a new data access request has been submitted to reflect the changes.
 
-## Create input pipes
-We have to copy all the data from our source systems that contain data that could be served to our data subjects. If you are unsure of how to configure pipes in Sesam, take a look at our [Getting started with Sesam](https://github.com/sesam-community/wiki/wiki/Getting-started) guide. We have pre-made a few pipe configurations with embedded test data. We can use these pipes to setup and test the automation.
-
-Create a new pipe and paste the configuration provided in the following links for each of these four pipes: 
+For an automated GDPR platform it is possible to process change and deletion requests automatically by triggering changes or deletions directly in the source systems. See the [GDPR platform developer documentation](automatically by triggering changes or deletions directly in the source systems. See the GDPR platform developer documentation for information about automation and the APIs offered for implementing such a mechanism.) for information about automation and the APIs offered for implementing such a mechanism.
