@@ -139,9 +139,9 @@ Create four new pipes and paste the configurations provided in the links below. 
 
 
 ## Purposes and data types
-As we fill in the excel sheet with purposes and data types we now also have to specify from which dataset the data is pulled. To do this we need to match the **rdf:type** in the pipes with the **TypeID** column in the excel file, like shown in the picture below:
+As we fill in the [excel sheet](https://docs.sesam.io/_downloads/GDPR%20setup%20data%20automated.xlsx) with purposes and data types we now also have to specify from which dataset the data is pulled. To do this we need to match the **rdf:type** in the pipes with the **TypeID** column in the excel file, like shown in the picture below:
 
-<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/gdpr-automated-setup.png" width="720" height="210">
+<img src="https://github.com/simenjorgensen/training/blob/master/GDPR/gdpr-excel-automated.png" width="720" height="210">
 
 We also need to specify the identifiers in the Excel file. These identifiers are what connects the data in the datasets to the data subject that is requesting their data. As you can see we have chosen **EmailAddress** in this example, but it could be almost anything. It could also be multiple identifiers separated by comma (no spaces).
 
