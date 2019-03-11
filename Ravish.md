@@ -135,3 +135,13 @@ Once you are done with required datasets creation in your GDPR node , you need t
 2.Now, you can open the one more in-built pipe **gdpr-subject-data-update** (make sure, you have removed the "user" filter to see complete list of in-buit pipes).check the output of this pipe and you should see all the entities from all your about four datsets .These entities will eventually goes to data-subject as per his/her request.
 
 3.You are done now ! please make a request using your brand new GDPR portal to see the your related data stored with company.
+
+
+**********************
+working with "Related" data type levels:
+1. Until now , we are able to fetch data based on "Personal" data type level for corresponding identifier.
+Now, we will see , how does any related data also gets fetch using  "Related" data type level.
+To test this functionality , we have now added new row for ""Related" data type level in our excel sheet as showing below.
+ 
+																																																																																																																																																																																																																																																																																																																
+ 
