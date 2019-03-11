@@ -147,7 +147,8 @@ To test this functionality , we have now added new row for "Related" data type l
 2. Save this excel file and upload to sesam GDPR node.
 
 3. Create the new pipe for "Related" level called **salesforce-attendee** in GDPR node and add this data set entry info to pre-built pipe **custom-subject-data**.
-```json{
+```json
+{
   "_id": "custom-subject-data",
   "type": "pipe",
   "source": {
