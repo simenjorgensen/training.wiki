@@ -130,6 +130,7 @@ Once you are done with required datasets creation in your GDPR node , you need t
     "strategy": "compact",
     "version": 2
   } 
+}
 ```
 
 2.Now, you can open the one more in-built pipe **gdpr-subject-data-update** (make sure, you have removed the "user" filter to see complete list of in-buit pipes).check the output of this pipe and you should see all the entities from all your about four datsets .These entities will eventually goes to data-subject as per his/her request.
@@ -138,12 +139,27 @@ Once you are done with required datasets creation in your GDPR node , you need t
 
 
 **********************
-Working with "Related" data type levels:
+### Working with "Related" data type levels:
 1. Until now , we are able to fetch data based on "Personal" data type level for corresponding identifier.
 Now, we will see , how does any related data also gets fetch using  "Related" data type level.
 To test this functionality , we have now added new row for "Related" data type level in our excel sheet as showing below.
- 
+
 2. Save this excel file and upload to sesam GDPR node.
-3. Create the new pipe "" and update the pipe with matching properties "Phone_number".
-4. That's it. you can now make the request and will be able to see the all the personal data as well as 																																																																																																																																																																																																																																																																																																															
+
+3. Create the new pipe for "Related" level called **salesforce-attendee** in GDPR node and add this data set entry info to pre-built pipe **custom-subject-data**.
+```json{
+  "_id": "custom-subject-data",
+  "type": "pipe",
+  "source": {
+    "type": "merge",
+    "datasets": ["salesforce-contact sc", "salesforce-eventrelation se", "salesforce-lead sl", "salesforce-task st", "salesforce-attendee sa"],
+    "equality": [],
+    "identity": "first",
+    "strategy": "compact",
+    "version": 2
+  }
+}
+```
+4. That's it. you can now make the request and will be able to see the all the personal data as well as related data.
+																																																																																																																																																																																																																																																																																																															
  
