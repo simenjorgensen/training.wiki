@@ -121,13 +121,13 @@ When the data subject logs back in he or she can now **view their data** and **e
 If we have an automatic version of the GDPR platform we can set it up so that it handles data access requests automatically. The data will be delivered to the data subject without human intervention. We can do this because we use the Sesam integration platform with our GDPR platform. Using the Sesam integration platform means we make a copy of all the data we want to make available for the GDPR platform into its Sesam datahub. Once the data is available in the datahub, the system can serve data access requests on it's own.
 
 To set up this automation we need to take care of a few things:
-- Import our data from our data systems to the datahub of the GDPR platform
+- Import data from our data systems to the datahub of the GDPR platform
 - Refer to the input pipes of our GDPR platform in our "GDPR setup data automated" excel sheet
 - Update a pre-built pipe
 
-## Create input pipes
+## Import data
 
-We have to copy all the data from our source systems that contain data that could be served to our data subjects. We can import this data from different types of sources like databases, APIs, CSV- or XML-files. We do this by creating "input pipes" that copy all the data from a source. The pipes connect to external sources through "systems" in Sesam, which serve connection strings, connection pooling, authentication etc. Take a look at our [Getting started with Sesam](https://github.com/sesam-community/wiki/wiki/Getting-started) guide to learn how to set up pipes and systems to connect to external data sources.
+We have to copy all the data from our source systems that contain data that could be served to our data subjects. We can import this data from different types of sources like databases, APIs, CSV- or XML-files. We do this by creating "input pipes" that copy all the data from a source. The pipes connect to external sources through "systems" in Sesam, which serve connection strings, connection pooling, authentication etc. Take a look at our [Getting started with Sesam](https://github.com/sesam-community/wiki/wiki/Getting-started) guide to learn how to configure pipes and systems to connect to external data sources.
 
 For testing purposes We have pre-made a few pipe configurations with embedded test data. We can use these pipes to setup and test the automation with some dummy data before connecting to our real data sources.
 
