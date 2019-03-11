@@ -138,10 +138,12 @@ Once you are done with required datasets creation in your GDPR node , you need t
 
 
 **********************
-working with "Related" data type levels:
+Working with "Related" data type levels:
 1. Until now , we are able to fetch data based on "Personal" data type level for corresponding identifier.
 Now, we will see , how does any related data also gets fetch using  "Related" data type level.
-To test this functionality , we have now added new row for ""Related" data type level in our excel sheet as showing below.
+To test this functionality , we have now added new row for "Related" data type level in our excel sheet as showing below.
  
-																																																																																																																																																																																																																																																																																																																
+2. Save this excel file and upload to sesam GDPR node.
+3. Create the new pipe "" and update the pipe with matching properties "Phone_number".
+4. That's it. you can now make the request and will be able to see the all the personal data as well as 																																																																																																																																																																																																																																																																																																															
  
