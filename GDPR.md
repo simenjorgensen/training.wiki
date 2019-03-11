@@ -145,7 +145,7 @@ As we fill in the [excel sheet](https://docs.sesam.io/_downloads/GDPR%20setup%20
 
 We also need to specify the identifiers in the Excel file. These identifiers are what connects the data in the datasets to the data subject that is requesting their data. As you can see we have chosen **EmailAddress** in this example, but it could be almost anything. It could also be multiple identifiers separated by comma (no spaces).
 
-## Update pre-build pipes
+## Update pre-build pipe
 1. Open pre-built pipe **custom-subject-data** and update this pipe with all our input datasets. Here we add four datasets **salesforce-contact**, **salesforce-eventrelation**, **salesforce-lead** and **salesforce-task** as our sources. After updating the pipe it should look like this:
 
 ```{
@@ -161,7 +161,7 @@ We also need to specify the identifiers in the Excel file. These identifiers are
   }
 ```
 
-2. Now we can open another pre-built pipe **gdpr-subject-data-update** (remove the "user" filter to see the complete list of pipes). Check the output of this pipe and you should see all the entities from all four datasets. These entities will eventually go into data subject as per his or her data access request.
+2. Now we can check the output of another pre-built pipe **gdpr-subject-data-update** (remove the "user" filter to see the complete list of pipes). Check the output of this pipe and you should see all the entities from all four datasets. These entities will eventually go into data subject as per his or her data access request.
 
 3. That's it! We can now make a request as a data subject using our GDPR portal for the related data stored with the company.
 
