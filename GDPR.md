@@ -165,6 +165,31 @@ We also need to specify the identifiers in the Excel file. These identifiers are
 
 3. That's it! We can now make a request as a data subject using our GDPR portal for the related data stored with the company.
 
+
+### Working with "Related" data type levels:
+1. Until now , we are able to fetch data based on "Personal" data type level for corresponding identifier.
+Now, we will see , how does any related data also gets fetch using  "Related" data type level.
+To test this functionality , we have now added new row for "Related" data type level in our excel sheet as showing below.
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/gdpr-excel-related.png" width="720" height="210">
 
+2. Save this excel file and upload to sesam GDPR node.
+
+3. Create the new pipe for "Related" level called **salesforce-attendee** in GDPR node.
 - [salesforce-attendee.json](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-attendee.json?raw=true)
+
+4. Add this dataset entry info to pre-built pipe **custom-subject-data**.
+```json
+{
+  "_id": "custom-subject-data",
+  "type": "pipe",
+  "source": {
+    "type": "merge",
+    "datasets": ["salesforce-contact sc", "salesforce-eventrelation se", "salesforce-lead sl", "salesforce-task st", "salesforce-attendee sa"],
+    "equality": [],
+    "identity": "first",
+    "strategy": "compact",
+    "version": 2
+  }
+}
+```
+4. That's it. you can now make the request and will be able to see all the personal data as well as related data.
