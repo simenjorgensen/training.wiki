@@ -192,4 +192,4 @@ To test this functionality , we have now added new row for "Related" data type l
   }
 }
 ```
-4. That's it. you can now make the request and will be able to see all the personal data as well as related data.
+4. That's it. you can now make the request and will be able to see all the personal data as well as related data. Make sure,you have run all the pipes after re-setting it to get latest change. 
