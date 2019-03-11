@@ -132,10 +132,10 @@ We have pre-made a few pipe configurations with embedded test data. We can use t
 
 Create four new pipes and paste the configurations provided in the links below. We change the values of the first entity of the embedded data in these configs to match our own email address so that we can test the platform as a data subject ourselves.
 
-- [salesforce-contact](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-contact.json?raw=true)
-- [salesforce-eventrelation](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-eventrelation.json?raw=true)
-- [salesforce-lead](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-lead.json?raw=true)
-- [salesforce-task](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-task.json?raw=true)
+- [salesforce-contact.json](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-contact.json?raw=true)
+- [salesforce-eventrelation.json](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-eventrelation.json?raw=true)
+- [salesforce-lead.json](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-lead.json?raw=true)
+- [salesforce-task.json](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-task.json?raw=true)
 
 
 ## Purposes and data types
@@ -167,4 +167,4 @@ We also need to specify the identifiers in the Excel file. These identifiers are
 
 <img src="https://github.com/simenjorgensen/training/blob/master/GDPR/gdpr-excel-related.png" width="720" height="210">
 
-- [salesforce-attendee](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-attendee.json?raw=true)
+- [salesforce-attendee.json](https://github.com/simenjorgensen/training/blob/master/GDPR/salesforce-attendee.json?raw=true)
