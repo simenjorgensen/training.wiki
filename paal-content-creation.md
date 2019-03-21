@@ -63,6 +63,7 @@ public class ApacheHttpClientGet {
         String entities = getEntities();
         System.out.println(entities);
     }
+
     private static String getEntities() throws IOException {
 
         try (CloseableHttpClient client = HttpClientBuilder.create().build()) {
