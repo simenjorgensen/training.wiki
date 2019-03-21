@@ -1,6 +1,7 @@
 # Retrieving data from Sesam with HTTP Get-request
 We can expose the entities of a dataset in Sesam through an HTTP-endpoint and fetch them with a get-request.
 
+
 ## Exposing datasets in Sesam
 To expose a dataset from Sesam we create an HTTP-endpoint pipe in our Sesam node. Below is the configuration for a pipe called "person-crm-endpoint", which exposes the dataset 'person-crm'.
 
@@ -19,8 +20,10 @@ To expose a dataset from Sesam we create an HTTP-endpoint pipe in our Sesam node
 }
 ```
 
+
 ## Client side data fetching
 To get hold of the data we have exposed in our HTTP-endpoint we send HTTP Get-requests from our client. Provided below are templates for implementing this in Python, Java or C# .Net.
+
 
 ### Python
 ```
@@ -35,6 +38,7 @@ entities = r.text
 print(entities)
 ```
 
+
 ### Java
 We will use Apache HttpClient to create a GET request and will need the following Maven dependency:
 ```
@@ -44,7 +48,7 @@ We will use Apache HttpClient to create a GET request and will need the followin
     <version>4.5.4</version>
 </dependency>
 ```
-Java code:
+Java class:
 ```
 package sesam;
 
@@ -88,6 +92,7 @@ public class ApacheHttpClientGet {
 }
 ```
 
+
 ### C# .Net
 ```
 using System;
@@ -130,6 +135,7 @@ namespace Sesam
    }
 }
 ```
+
 
 ### Adaptation
 To make these code implementations work with our HTTP endpoint we have to replace the capitalized parts of the URL and the JWT-token creation.
