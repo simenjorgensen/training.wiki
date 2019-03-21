@@ -39,10 +39,10 @@ print(entities)
 We will use Apache HttpClient to create a GET request and will need the following Maven dependency:
 ```
 <dependency>
-            <groupId>org.apache.httpcomponents</groupId>
-            <artifactId>httpclient</artifactId>
-            <version>4.5.4</version>
-        </dependency>
+    <groupId>org.apache.httpcomponents</groupId>
+    <artifactId>httpclient</artifactId>
+    <version>4.5.4</version>
+</dependency>
 ```
 Our Java code:
 ```
