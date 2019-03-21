@@ -151,4 +151,4 @@ To make these code implementations work with our HTTP endpoint we have to replac
 
 The complete URL could look like this: https://datahub-425aagcte.sesam.cloud/api/publishers/person-crm-httpendpoint/entities?since=255
 
-All of these templates provide the data from the HTTP endpoint as a JSON-formatted string in the ```entities``` variable. We can now replace the printing of this variable with our own implementation to make use of the data.
+All of these templates provide the data from the HTTP endpoint as a JSON-formatted string object named ```entities```. We can now replace the printing of this string with our own implementation to make use of the data.
