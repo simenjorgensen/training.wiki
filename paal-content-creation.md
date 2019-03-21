@@ -75,8 +75,7 @@ public class ApacheHttpClientGet {
             HttpResponse response = client.execute(request);
 
             if (response.getStatusLine().getStatusCode() != 200) {
-                System.out.println("boo "+response.getStatusLine().getStatusCode()+" "+response.getStatusLine().getReasonPhrase());
-                return null;
+                // handle as preferred
             }
 
             BufferedReader bufReader = new BufferedReader(new InputStreamReader(
@@ -131,14 +130,14 @@ namespace Sesam
 }
 ```
 
-### Adaptations
+### Adaptation
 To make these code implementations work with our HTTP endpoint we have to replace the capitalized parts of the URL and the JWT-token creation.
 
-1. Replace "DATAHUB-URL" with the URL of our Sesam datahub. This URL is found just below the Sesam logo at the top-left corner of the page when logged into our node in the Sesam portal.
+1. **Replace** "DATAHUB-URL" with the URL of our Sesam datahub. This URL is found just below the Sesam logo at the top-left corner of the page when logged into our node in the Sesam portal.
 
-2. Replace the "ENDPOINT-ID" part of the URL with the ```"_id"``` of the endpoint pipe we want data from.
+2. **Replace** the "ENDPOINT-ID" part of the URL with the ```"_id"``` of the endpoint pipe we want data from.
 
-3. Replace "YOUR-JWT-TOKEN" with a JWT-token from our Sesam subscription. This is to provide authorization to access the HTTP-endpoint. The token is not retrievable through Sesam, but we might have already stored it somewhere for later use. We can find our JWT-token inside our .syncconfig-files if we have previously created these to support storing Sesam-configs locally. If we don't have access to our existing JWTs, we can create a new one in the Sesam portal under "Subscription" -> "JWT".
+3. **Replace** "YOUR-JWT-TOKEN" with a JWT-token from our Sesam subscription. This is to provide authorization to access the HTTP-endpoint. The token is not retrievable through Sesam, but we might have already stored it somewhere for later use. We can find our JWT-token inside our .syncconfig-files if we have previously created these to support storing Sesam-configs locally. If we don't have access to our existing JWTs, we can create a new one in the Sesam portal under "Subscription" -> "JWT".
 
 - Optionally we can add "?limit=x" or "?since=x" to the end of the URL in our get-call. **Limit** specifies the maximum number of entities to get. Adding **since** will give you only the entities that have a higher value of "_updated" than the value you give **since**.
 
