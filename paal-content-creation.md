@@ -28,13 +28,6 @@ import requests
 r = requests.get('https://your-sesam-datahub-url/api/publishers/person-crm-endpoint/entities', headers={'Authorization': 'bearer your-JWT-token'})
 print(r.text)
 ```
-In this code we have to replace "your-sesam-datahub-url" with the URL of our Sesam datahub. This URL is found just below the sesam logo at the top-left corner of your browser when logged into your node in the Sesam portal. Then we replace the "person-crm-endpoint" part of the URL with the _id of the endpoint pipe we want data from. 
-
-We also need to provide authorization to access the data in the HTTP-endpoint. Replace "your-JWT-token" with your JWT-token from your Sesam subscription. This token is not retrievable through Sesam, but you might have already stored it somewhere for later use. We can find our JWT-token inside our .syncconfig-files if we have previously created these to support storing Sesam-configs locally. If we don't have access to our existing JWTs, we can create a new one in the Sesam portal under "Subscription" -> "JWT".
-
-Optionally we can add "?limit=x" or "?since=x" to the end of the URL in our get-call (e.g. https://your-sesam-datahub-url/api/publishers/person-crm-endpoint/entities?since=255). Limit specifies the maximum nuber of entities to get. Adding "since" will give you only the entities that have a higher value of "_updated" than the value you give "since".
-
-Running this Python-script will store the entities from the endpoint in our request-object's text attribute as a json-formatted string. Replace "print(r.text)" with your own implementation to make use of the data.
 
 ### Java
 ```
@@ -77,6 +70,69 @@ public class ApacheHttpClientGet {
 ```
 
 ### C# .Net
+```
+using System;
+using System.Net.Http;
+using System.Net.Http.Headers;
+using System.Threading.Tasks;
+
+namespace Sesam
+{
+   class Program
+   {
+       static void Main(string[] args)
+       {
+           //Call the method
+           var document = GetEntities().Result;
+           Console.WriteLine($"Entities: {document}");
+           Console.ReadLine();
+
+       }
+
+       private static async Task<String> GetEntities()
+       {
+           var url = "https://datahub-URL.sesam.cloud/";
+           var apiUrl = $"/api/publishers/sesam-pipe-data-endpoint/entities";
+
+           string jwt = "your-JWT-token";
+
+           //With the JWT we can make calls to the rest service
+           using (var client = new HttpClient() { BaseAddress = new Uri(url) })
+           {
+               client.BaseAddress = new Uri(url);
+               client.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
+               client.DefaultRequestHeaders.Add("Authorization", $"Bearer {jwt}");
+
+               using (var response = await client.GetAsync(apiUrl))
+               {
+                   if (response.StatusCode == System.Net.HttpStatusCode.OK)
+                       return await response.Content.ReadAsStringAsync();
+
+                   else return null;
+               }
+           }
+       }
+   }
+}
+```
+
+### Adaptations
+In this code we have to replace "your-sesam-datahub-url" with the URL of our Sesam datahub. This URL is found just below the sesam logo at the top-left corner of your browser when logged into your node in the Sesam portal. Then we replace the "person-crm-endpoint" part of the URL with the _id of the endpoint pipe we want data from. 
+
+We also need to provide authorization to access the data in the HTTP-endpoint. Replace "your-JWT-token" with your JWT-token from your Sesam subscription. This token is not retrievable through Sesam, but you might have already stored it somewhere for later use. We can find our JWT-token inside our .syncconfig-files if we have previously created these to support storing Sesam-configs locally. If we don't have access to our existing JWTs, we can create a new one in the Sesam portal under "Subscription" -> "JWT".
+
+Optionally we can add "?limit=x" or "?since=x" to the end of the URL in our get-call (e.g. https://your-sesam-datahub-url/api/publishers/person-crm-endpoint/entities?since=255). Limit specifies the maximum nuber of entities to get. Adding "since" will give you only the entities that have a higher value of "_updated" than the value you give "since".
+
+Running this Python-script will store the entities from the endpoint in our request-object's text attribute as a json-formatted string. Replace "print(r.text)" with your own implementation to make use of the data.
+
+
+
+DELETED
+
+/* Please enter your sesam-api URL from sesam datahub.
+           In this code you have to replace "datahub-URL.sesam.cloud" with the URL of our sesam datahub.
+           This URL is found below the sesam logo at the top-left corner of your browser when logged into your node in the Sesam portal("api" text will go in next line).
+           Then we replace the "sesam-pipe-data-endpoint" part of the URL with the _id of the endpoint pipe we want data from */
 ```
 using System;
 using System.Net.Http;
