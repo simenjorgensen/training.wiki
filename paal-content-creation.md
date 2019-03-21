@@ -1,4 +1,4 @@
-# Getting data exposed from Sesam
+# Retrieving data from Sesam with HTTP Get-request
 We can expose the entities of a dataset in Sesam through an HTTP-endpoint and fetch them with a get-request.
 
 ## Exposing datasets in Sesam
