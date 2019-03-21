@@ -26,9 +26,13 @@ Requests for the entities exposed through the HTTP-endpoint can be done with Pyt
 ```
 import requests
 
-r = requests.get('https://your-sesam-datahub-url/api/publishers/person-crm-endpoint/entities', headers={'Authorization': 'bearer your-JWT-token'})
+url = "https://datahub-**URL**.sesam.cloud/api/publishers/**person-crm-endpoint**/entities"
+JWT = "**your-JWT-token**"
 
-print(r.text)
+r = requests.get(url, headers={'Authorization': 'bearer '+JWT})
+entities = r.text
+
+print(entities)
 ```
 
 ### Java
@@ -47,25 +51,29 @@ public class ApacheHttpClientGet {
 
     public static void main(String[] args) throws IOException {
 
+        String entities = getEntities();
+        System.out.println(entities);
+    }
+    private static String getEntities() throws IOException {
+
         try (CloseableHttpClient client = HttpClientBuilder.create().build()) {
 
-            HttpGet request = new HttpGet("https://datahub-117dceaa.sesam.cloud/api/publishers/person-crm-httpendpoint/entities");
-            request.addHeader("Authorization", "bearer your-JWT-token");
+            String url = "https://datahub-**URL**.sesam.cloud/api/publishers/**person-crm-httpendpoint**/entities";
+            String JWT = "**your-JWT-token**";
+
+            HttpGet request = new HttpGet(url);
+            request.addHeader("Authorization", "Bearer "+JWT);
             HttpResponse response = client.execute(request);
+
+            if (response.getStatusLine().getStatusCode() != 200) {
+                System.out.println("boo "+response.getStatusLine().getStatusCode()+" "+response.getStatusLine().getReasonPhrase());
+                return null;
+            }
 
             BufferedReader bufReader = new BufferedReader(new InputStreamReader(
                     response.getEntity().getContent()));
 
-            StringBuilder builder = new StringBuilder();
-
-            String line;
-
-            while ((line = bufReader.readLine()) != null) {
-                builder.append(line);
-                builder.append(System.lineSeparator());
-            }
-
-            System.out.println(builder);
+            return bufReader.readLine();
         }
     }
 }
@@ -84,21 +92,17 @@ namespace Sesam
    {
        static void Main(string[] args)
        {
-           //Call the method
            var document = GetEntities().Result;
            Console.WriteLine($"Entities: {document}");
            Console.ReadLine();
-
        }
 
        private static async Task<String> GetEntities()
        {
-           var url = "https://datahub-URL.sesam.cloud/";
-           var apiUrl = $"/api/publishers/sesam-pipe-data-endpoint/entities";
+           var url = "https://datahub-**URL**.sesam.cloud/";
+           var apiUrl = $"/api/publishers/**person-crm-endpoint**/entities";
+           string jwt = "**your-JWT-token**";
 
-           string jwt = "your-JWT-token";
-
-           //With the JWT we can make calls to the rest service
            using (var client = new HttpClient() { BaseAddress = new Uri(url) })
            {
                client.BaseAddress = new Uri(url);
