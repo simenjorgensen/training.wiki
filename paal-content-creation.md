@@ -81,6 +81,7 @@ public class ApacheHttpClientGet {
 
             if (response.getStatusLine().getStatusCode() != 200) {
                 // handle as preferred
+                return null;
             }
 
             BufferedReader bufReader = new BufferedReader(new InputStreamReader(
