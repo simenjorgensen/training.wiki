@@ -5,7 +5,7 @@ We can expose the entities of a dataset in Sesam through an HTTP-endpoint and fe
 ## Exposing datasets in Sesam
 To expose a dataset from Sesam we create an HTTP-endpoint pipe in our Sesam node. Below is the configuration for a pipe called "person-crm-endpoint", which exposes the dataset 'person-crm'.
 
-**Replace the dataset** in the source with the dataset you want data from and **name the pipe** accordingly in the ```"_id"```. We recommend setting the ```"_id"``` of the pipe as "name-of-dataset-endpoint".
+**Replace the dataset** in the ```"source"``` with the dataset you want data from and **name the pipe** accordingly in the ```"_id"```. We recommend setting the ```"_id"``` of the pipe as "name-of-dataset-endpoint".
 ```
 {
   "_id": "person-crm-endpoint",
