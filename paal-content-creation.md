@@ -1,5 +1,5 @@
 # Getting data exposed from Sesam
-We can expose the entities of a dataset in Sesam through a HTTP-endpoint and fetch them with a get-request.
+We can expose the entities of a dataset in Sesam through an HTTP-endpoint and fetch them with a get-request.
 
 ## Exposing datasets in Sesam
 To expose a dataset from Sesam we create an HTTP-endpoint pipe in our Sesam node. Below is the configuration for a pipe called "person-crm-endpoint", which exposes the dataset 'person-crm'. Replace the dataset in the source with the dataset you want data from. We recommend setting the ```_id``` of the pipe as "**name-of-dataset-endpoint**".
@@ -17,7 +17,10 @@ To expose a dataset from Sesam we create an HTTP-endpoint pipe in our Sesam node
 }
 ```
 
+## Client side data fetching
+To get hold of the data we exposed in our HTTP-endpoint we send HTTP Get-requests from our client. Provided below are templates for implementing this in Python, Java and C# .Net.
 
+### Python
 Requests for the entities exposed through the HTTP-endpoint can be done with Python's HTTP library Requests. We create a Python script that looks like this:
 
 ```
@@ -32,3 +35,94 @@ We also need to provide authorization to access the data in the HTTP-endpoint. R
 Optionally we can add "?limit=x" or "?since=x" to the end of the URL in our get-call (e.g. https://your-sesam-datahub-url/api/publishers/person-crm-endpoint/entities?since=255). Limit specifies the maximum nuber of entities to get. Adding "since" will give you only the entities that have a higher value of "_updated" than the value you give "since".
 
 Running this Python-script will store the entities from the endpoint in our request-object's text attribute as a json-formatted string. Replace "print(r.text)" with your own implementation to make use of the data.
+
+### Java
+```
+package sesam;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import org.apache.http.HttpResponse;
+import org.apache.http.client.methods.HttpGet;
+import org.apache.http.impl.client.CloseableHttpClient;
+import org.apache.http.impl.client.HttpClientBuilder;
+
+public class ApacheHttpClientGet {
+
+    public static void main(String[] args) throws IOException {
+
+        try (CloseableHttpClient client = HttpClientBuilder.create().build()) {
+
+            HttpGet request = new HttpGet("https://datahub-117dceaa.sesam.cloud/api/publishers/person-crm-httpendpoint/entities");
+            request.addHeader("Authorization", "bearer your-JWT-token");
+            HttpResponse response = client.execute(request);
+
+            BufferedReader bufReader = new BufferedReader(new InputStreamReader(
+                    response.getEntity().getContent()));
+
+            StringBuilder builder = new StringBuilder();
+
+            String line;
+
+            while ((line = bufReader.readLine()) != null) {
+                builder.append(line);
+                builder.append(System.lineSeparator());
+            }
+
+            System.out.println(builder);
+        }
+    }
+}
+```
+
+### C# .Net
+```
+using System;
+using System.Net.Http;
+using System.Net.Http.Headers;
+using System.Threading.Tasks;
+
+namespace Sesam
+{
+   class Program
+   {
+       static void Main(string[] args)
+       {
+           //Call the metehod
+           var document = GetEntities().Result;
+           Console.WriteLine($"Entities: {document}");
+           Console.ReadLine();
+
+       }
+
+       private static async Task<String> GetEntities()
+       {
+           /* Please enter your sesam-api URL from sesam datahub.
+           In this code you have to replace "datahub-URL.sesam.cloud" with the URL of our sesam datahub.
+           This URL is found below the sesam logo at the top-left corner of your browser when logged into your node in the Sesam portal("api" text will go in next line).
+           Then we replace the "sesam-pipe-data-endpoint" part of the URL with the _id of the endpoint pipe we want data from */
+           var url = "https://datahub-URL.sesam.cloud/";
+           var apiUrl = $"/api/publishers/sesam-pipe-data-endpoint/entities";
+
+           string jwt = "your-JWT-token"; //Replace "your-JWT-token" with your JWT-token from your Sesam subscription.
+
+           //With the JWT we can make calls to the rest service
+           using (var client = new HttpClient() { BaseAddress = new Uri(url) })
+           {
+               client.BaseAddress = new Uri(url);
+               client.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
+               client.DefaultRequestHeaders.Add("Authorization", $"Bearer {jwt}");
+
+               using (var response = await client.GetAsync(apiUrl))
+               {
+                   if (response.StatusCode == System.Net.HttpStatusCode.OK)
+                       return await response.Content.ReadAsStringAsync();
+
+                   else return null;
+               }
+           }
+       }
+   }
+}
+```
