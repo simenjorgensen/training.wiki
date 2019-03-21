@@ -25,7 +25,9 @@ Requests for the entities exposed through the HTTP-endpoint can be done with Pyt
 
 ```
 import requests
+
 r = requests.get('https://your-sesam-datahub-url/api/publishers/person-crm-endpoint/entities', headers={'Authorization': 'bearer your-JWT-token'})
+
 print(r.text)
 ```
 
