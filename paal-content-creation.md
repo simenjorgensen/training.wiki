@@ -20,7 +20,7 @@ To expose a dataset from Sesam we create an HTTP-endpoint pipe in our Sesam node
 ```
 
 ## Client side data fetching
-To get hold of the data we have exposed in our HTTP-endpoint we send HTTP Get-requests from our client. Provided below are templates for implementing this in Python, Java and C# .Net.
+To get hold of the data we have exposed in our HTTP-endpoint we send HTTP Get-requests from our client. Provided below are templates for implementing this in Python, Java or C# .Net.
 
 ### Python
 ```
