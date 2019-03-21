@@ -147,7 +147,7 @@ To make these code implementations work with our HTTP endpoint we have to replac
 
 3. **Replace** ```YOUR-JWT-TOKEN``` with a JWT-token from our Sesam subscription. This is to provide authorization to access the HTTP-endpoint. The token is not retrievable through Sesam, but we might have already stored it somewhere for later use. We can find our JWT-token inside our .syncconfig-files if we have previously created these to support storing Sesam-configs locally. If we don't have access to our existing JWTs, we can create a new one in the Sesam portal under "Subscription" -> "JWT".
 
-- Optionally we can add ```?limit=x``` or ```?since=x``` to the end of the URL in our get-call. _Limit_ specifies the maximum number of entities to get. Adding _since_ will give you only the entities that have a higher value of "_updated" than the value you give _since_.
+- Optionally we can add ```?limit=x``` or ```?since=x``` to the end of the URL in our get-call. _Limit_ has to be an integer and specifies the maximum number of entities to get. Adding _since_ will give you only the entities that have a higher value of "_updated" than the value you give _since_. The "_updated" property of the entities are either an integer or a timestamp, but _since_ is treated as a string. When using _since_ to only fetch entities that have been added since our previous request, we need to keep track the "_updated" value of the last entity fetched client side to have it available for the next call.
 
 The complete URL could look like this: https://datahub-425aagcte.sesam.cloud/api/publishers/person-crm-httpendpoint/entities?since=255
 
