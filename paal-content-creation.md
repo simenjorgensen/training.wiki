@@ -130,12 +130,16 @@ namespace Sesam
 ```
 
 ### Adaptations
-1. Replace "DATAHUB-URL" with the URL of our Sesam datahub. This URL is found just below the Sesam logo at the top-left corner of your browser when logged into your node in the Sesam portal.
+To make these code implementations work with our HTTP endpoint we have to replace the capitalized parts of the URL and the JWT-token creation.
 
-2. Replace the "ENDPOINT-ID" part of the URL with the ```"_id"``` of the endpoint pipe we want data from (e.g. "person-crm-endpoint"). 
+1. Replace "DATAHUB-URL" with the URL of our Sesam datahub. This URL is found just below the Sesam logo at the top-left corner of the page when logged into our node in the Sesam portal.
 
-3. Provide authorization to access the data in the HTTP-endpoint. Replace "YOUR-JWT-TOKEN" with your JWT-token from your Sesam subscription. This token is not retrievable through Sesam, but you might have already stored it somewhere for later use. We can find our JWT-token inside our .syncconfig-files if we have previously created these to support storing Sesam-configs locally. If we don't have access to our existing JWTs, we can create a new one in the Sesam portal under "Subscription" -> "JWT".
+2. Replace the "ENDPOINT-ID" part of the URL with the ```"_id"``` of the endpoint pipe we want data from.
 
-- Optionally we can add "?limit=x" or "?since=x" to the end of the URL in our get-call (e.g. https://your-sesam-datahub-url/api/publishers/person-crm-endpoint/entities?since=255). Limit specifies the maximum nuber of entities to get. Adding "since" will give you only the entities that have a higher value of "_updated" than the value you give "since".
+3. Replace "YOUR-JWT-TOKEN" with a JWT-token from our Sesam subscription. This is to provide authorization to access the HTTP-endpoint. The token is not retrievable through Sesam, but we might have already stored it somewhere for later use. We can find our JWT-token inside our .syncconfig-files if we have previously created these to support storing Sesam-configs locally. If we don't have access to our existing JWTs, we can create a new one in the Sesam portal under "Subscription" -> "JWT".
 
-Running this Python-script will store the entities from the endpoint in our request-object's text attribute as a json-formatted string. Replace "print(r.text)" with your own implementation to make use of the data.
+- Optionally we can add "?limit=x" or "?since=x" to the end of the URL in our get-call. **Limit** specifies the maximum number of entities to get. Adding **since** will give you only the entities that have a higher value of "_updated" than the value you give **since**.
+
+The complete URL could look like this: "https://datahub-425aagcte.sesam.cloud/api/publishers/person-crm-httpendpoint/entities?since=255"
+
+All of these templates provide the data from the HTTP endpoint as a JSON-formatted string in the **entities** variable. We can now replace the printing of this variable with our own implementation to make use of the data.
