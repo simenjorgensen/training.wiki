@@ -26,6 +26,7 @@ To get hold of the data we have exposed in our HTTP-endpoint we send HTTP Get-re
 
 
 ### Python
+We will use Python's HTTP library Requests. This can be installed by running ```pip install requests``` in our Python interpreter.
 ```
 import requests
 
