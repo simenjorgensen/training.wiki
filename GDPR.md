@@ -146,7 +146,7 @@ As we fill in the [excel sheet](https://docs.sesam.io/_downloads/GDPR%20setup%20
 
 We also need to specify the identifiers in the Excel file. These identifiers are what connects the data in the datasets to the data subject that is requesting their data. As you can see we have chosen **EmailAddress** in this example, but it could be almost anything. It could also be multiple identifiers separated by comma (no spaces).
 
-## Update pre-build pipe
+## Update pre-built pipe
 1. Open pre-built pipe **custom-subject-data** and update this pipe with all our input datasets. Here we add four datasets **salesforce-contact**, **salesforce-eventrelation**, **salesforce-lead** and **salesforce-task** as our sources. After updating the pipe it should look like this:
 
 ```{
@@ -205,5 +205,4 @@ For an automated GDPR platform it is possible to process change and deletion req
 
 # GDPR unstructured data handling
 
-As of now, we were working with "structured" data however it is not going to be always structured in real world. Fortunately ,Sesam GDPR node also supports handling of  GDPR unstructured data. Go to 
-[GDPR unstructured data support](https://docs.sesam.io/gdpr-platform-developer-docs.html#gdpr-unstructured-data) to know more about this.
+Up to this point we have been working with "structured" data. However, data is not always going to be structured in the real world. Fortunately, Sesam GDPR node also supports handling of GDPR unstructured data. Visit [GDPR unstructured data support](https://docs.sesam.io/gdpr-platform-developer-docs.html#gdpr-unstructured-data) to learn more about this.
